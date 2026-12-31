@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-820001-nossa-senhora-de-fatima-lm-330085143",
+  "slug": "nossa-senhora-de-fatima-lm-330085143",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/macau/macau/nossa-senhora-de-fatima",
+  "adcode": "820001",
+  "name": "海濱花園 Edifício Jardim Hoi Pan",
+  "nameEn": "Fátima Parish Urban Landmark (330085143)",
+  "category": "cylindrical_tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.55482,
+    "lat": 22.207366,
+    "baseAltM": 28.69,
+    "yawDeg": -42.99,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      330085143
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "海濱花園 Edifício Jardim Hoi Pan",
+    "officialNameEn": "Fátima Parish Urban Landmark (330085143)",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 42.6,
+    "architecturalHeightM": 44.8,
+    "floors": 11,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "360° 外向法线校验圆柱渐收玻璃幕墙摩天楼（直径 132.6m × 高 44.8m，绝无单侧背向剔除空洞）",
+      "环形商业裙房 + 多道金属避难层环箍 + 折面玻璃塔冠与夜景环形光晕"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/330085143",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+      "https://www.skyscrapercenter.com/city/macau"
+    ],
+    "photoReferences": [
+      {
+        "title": "海濱花園 Edifício Jardim Hoi Pan — Architectural & Footprint Verification (way/330085143)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+        "sourceUrl": "https://www.openstreetmap.org/way/330085143",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 海濱花園 Edifício Jardim Hoi Pan at (113.55482°E, 22.20737°N), height 44.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "海濱花園 Edifício Jardim Hoi Pan — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 海濱花園 Edifício Jardim Hoi Pan.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/nossa-senhora-de-fatima-lm-330085143.glb",
+    "regionPath": "asia/china/macau/macau/nossa-senhora-de-fatima/landmarks/nossa-senhora-de-fatima-lm-330085143.glb",
+    "sha256": "a1d525d8376642533211526af6702f48f31cd9773dc71f767be44c8553261996",
+    "bytes": 80000,
+    "vertices": 1328,
+    "triangles": 1832,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_teal",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Macau SAR Subagent",
+    "generator": "pipeline/city_builder_common.py (cylindrical_tower OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:21:16Z"
+  }
+}

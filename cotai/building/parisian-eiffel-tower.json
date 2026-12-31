@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-820007-parisian-eiffel-tower",
+  "slug": "parisian-eiffel-tower",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/macau/macau/cotai",
+  "adcode": "820007",
+  "name": "澳门巴黎人铁塔与酒店",
+  "nameEn": "The Parisian Macao & Macau Eiffel Tower",
+  "category": "landmark",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.56195,
+    "lat": 22.14363,
+    "baseAltM": 2.52,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 125.0,
+    "replacesOsmIds": [
+      442462674,
+      442462676,
+      442462677
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "澳门巴黎人铁塔与酒店",
+    "officialNameEn": "The Parisian Macao & Macau Eiffel Tower",
+    "architect": " Bergman Walls & Associates (2016)",
+    "structuralHeightM": 152.3,
+    "architecturalHeightM": 162.0,
+    "floors": 38,
+    "structuralSystem": "162.0米半比例抛物线四腿镂空钢桁架埃菲尔铁塔（底部四座半圆装饰钢拱 + 三层观景台 + 玻璃空中连廊）+ 150米法式孟莎斜坡灰岩屋顶X翼酒店与鎏金圆顶中庭",
+    "keyFeaturesVerified": [
+      "162.0米半比例澳门巴黎铁塔：四根抛物线内收钢格构角柱、底部半圆花式拱门、X形交叉斜撑桁架、1/2/37层三座观景台及塔尖航标",
+      "西侧150米法式奥斯曼古典石材X形四翼酒店大楼（深灰孟莎陡坡屋顶与铜饰屋脊、鎏金圆顶入口大厅及凡尔赛几何园林）"
+    ],
+    "nightLighting": {
+      "signature": "标志性天际线塔冠泛光 + 建筑立面轮廓灯带 + 首层礼仪广场暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/442462674",
+      "https://commons.wikimedia.org/wiki/Category:The_Parisian_Macao",
+      "https://www.openstreetmap.org/way/442462677"
+    ],
+    "photoReferences": [
+      {
+        "title": "澳门巴黎人铁塔与酒店 — Architectural & Footprint Verification (way/442462674)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:The_Parisian_Macao",
+        "sourceUrl": "https://www.openstreetmap.org/way/442462674",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 澳门巴黎人铁塔与酒店 at (113.56195°E, 22.14363°N), height 162.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "澳门巴黎人铁塔与酒店 — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.openstreetmap.org/way/442462677",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 澳门巴黎人铁塔与酒店.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/parisian-eiffel-tower.glb",
+    "regionPath": "asia/china/macau/macau/cotai/landmarks/parisian-eiffel-tower.glb",
+    "sha256": "bc9d5d06f004d40bcc38f5c5a1e8f0e3394781c18e40c4ca94e21723c2406bd2",
+    "bytes": 511964,
+    "vertices": 12763,
+    "triangles": 7090,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_curtain_sky",
+      "mat_glass_curtain_gold",
+      "mat_glass_curtain_charcoal",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_steel_structural_dark",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Macau SAR Subagent",
+    "generator": "pipeline/build_macau_city.py (Bespoke Hero LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:21:16Z"
+  }
+}

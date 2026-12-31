@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v6-d9ec52986828",
+  "id": "asia/china/macau/macau/santo-antonio",
+  "adcode": "820002",
+  "name": "圣安多尼堂区/花王堂区（大三巴 · 大炮台 · 新桥）",
+  "nameEn": "Santo António Parish (Ruins of St. Paul's · Monte Fort · Patane)",
+  "description": "世界文化遗产核心圣安多尼堂区（花王堂区）：涵盖大三巴牌坊68级花岗岩阶梯与五层巴洛克石雕立面、大炮台、哪吒庙、白鸽巢与内港海擎天超高层群。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 113.5408,
+    "lat": 22.1982,
+    "altM": 0.0
+  },
+  "bounds": [
+    113.526,
+    22.187,
+    113.55798,
+    22.21573
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "圣安多尼堂区/花王堂区（大三巴 · 大炮台 · 新桥）天际线总览",
+      "lon": 113.5408,
+      "lat": 22.1982,
+      "altM": 460.0,
+      "headingDeg": 35,
+      "pitchDeg": -22
+    },
+    "walk": {
+      "name": "核心街区漫步",
+      "lon": 113.5408,
+      "lat": 22.1982,
+      "altM": 6.5,
+      "headingDeg": 45,
+      "pitchDeg": 4
+    },
+    "drone": {
+      "name": "低空FPV穿越",
+      "lon": 113.5408,
+      "lat": 22.1982,
+      "altM": 125.0,
+      "headingDeg": 60,
+      "pitchDeg": -10
+    },
+    "drive": {
+      "name": "城市主干道巡航",
+      "lon": 113.5408,
+      "lat": 22.1982,
+      "altM": 7.0,
+      "headingDeg": 0,
+      "pitchDeg": -4
+    },
+    "cruise": {
+      "name": "水岸观景巡航",
+      "lon": 113.5408,
+      "lat": 22.1982,
+      "altM": 14.5,
+      "headingDeg": 120,
+      "pitchDeg": 3
+    }
+  },
+  "stats": {
+    "buildingsCount": 3259,
+    "buildingsMidCount": 3059,
+    "landmarkCutouts": 200,
+    "landmarksCount": 200,
+    "landmarkBuildingsCount": 200,
+    "unmodeledOver100mCount": 0,
+    "heightSources": {
+      "osm": 2038,
+      "dsm": 33,
+      "typology": 1188
+    },
+    "buildingArchetypes": {
+      "modern_curtain_tower": 900,
+      "residential_balcony_tower": 1504,
+      "academic_campus": 546,
+      "jiangnan_heritage": 109
+    },
+    "maxBuildingHeightM": 224.3,
+    "elevationRangeM": [
+      -0.55,
+      90.15
+    ],
+    "bytes": {
+      "terrainLow": 535140,
+      "terrainMid": 3645956,
+      "water": 586340,
+      "roads": 1632716,
+      "buildingsLow": 4043508,
+      "buildingsMid": 9376612
+    },
+    "triangles": {
+      "terrainLow": 15470,
+      "terrainMid": 106594,
+      "water": 19294,
+      "roads": 24448,
+      "buildingsLow": 41767,
+      "buildingsMid": 124037
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+  "attribution": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 3,260 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-macau-macau",
+      "notes": "100% >100m towers (19) and city-representative landmarks refined to LoD3."
+    }
+  ]
+}

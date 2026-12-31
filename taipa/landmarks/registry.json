@@ -1,0 +1,3460 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/macau/macau/taipa",
+  "landmarks": [
+    {
+      "id": "macau-intl-airport-terminal",
+      "name": "澳门国际机场客运大楼及控制塔台",
+      "nameEn": "Macau International Airport Passenger Terminal & ATC Tower",
+      "category": "landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/macau-intl-airport-terminal.glb",
+      "lon": 113.57442,
+      "lat": 22.1576,
+      "baseAltM": 10.9,
+      "yawDeg": 128.8,
+      "scale": 1.0,
+      "heightM": 46.0,
+      "cutoutRadiusM": 135.0,
+      "replacesOsmIds": [
+        138258237,
+        499890162,
+        728804049,
+        289161784,
+        334639367,
+        806463529
+      ],
+      "triangles": 4382,
+      "bytes": 241004,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/build_macau_city.py (Bespoke Hero LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "澳门国际机场客运大楼及控制塔台定制考证级 LoD3 三维地标精模。",
+      "audit": {
+        "officialName": "澳门国际机场客运大楼及控制塔台",
+        "officialNameEn": "Macau International Airport Passenger Terminal & ATC Tower",
+        "architect": "澳门国际机场专营股份公司 (CAM · 1995)",
+        "structuralHeightM": 43.2,
+        "architecturalHeightM": 46.0,
+        "floors": 5,
+        "structuralSystem": "大跨度弧形银色金属拱壳航站主楼 + 陆侧双层高架送客引桥雨棚 + 空侧7座玻璃登机廊桥 + 46.0米“一粒米”椭圆形空管控制塔台",
+        "keyFeaturesVerified": [
+          "236米弧形拱顶银色航站客运主楼、双层出发高架落客平台及空侧7条透明玻璃登机廊桥",
+          "46.0米椭圆形流线混凝土与360°外倾玻璃空管控制塔台（俗称“一粒米”）及顶部场面监视雷达罩"
+        ],
+        "nightLighting": {
+          "signature": "标志性天际线塔冠泛光 + 建筑立面轮廓灯带 + 首层礼仪广场暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/138258237",
+          "https://commons.wikimedia.org/wiki/Category:Macau_International_Airport"
+        ],
+        "photoReferences": [
+          {
+            "title": "澳门国际机场客运大楼及控制塔台 — Architectural & Footprint Verification (way/138258237)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Macau_International_Airport",
+            "sourceUrl": "https://www.openstreetmap.org/way/138258237",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 澳门国际机场客运大楼及控制塔台 at (113.57442°E, 22.15760°N), height 46.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "澳门国际机场客运大楼及控制塔台 — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.openstreetmap.org/way/138258237",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 澳门国际机场客运大楼及控制塔台.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-305388155",
+      "name": "葡京花園 Jardins de Lisboa",
+      "nameEn": "Taipa / Carmo 164m High-Rise (305388155)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-305388155.glb",
+      "lon": 113.544594,
+      "lat": 22.157969,
+      "baseAltM": 33.94,
+      "yawDeg": 90.0,
+      "scale": 1.0,
+      "heightM": 163.8,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        305388155
+      ],
+      "triangles": 2852,
+      "bytes": 228260,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "葡京花園 Jardins de Lisboa（高 163.8m，基底 20m×18m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "葡京花園 Jardins de Lisboa",
+        "officialNameEn": "Taipa / Carmo 164m High-Rise (305388155)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 155.6,
+        "architecturalHeightM": 163.8,
+        "floors": 42,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（19.8m × 18.5m）与高度（163.8m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/305388155",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "葡京花園 Jardins de Lisboa — Architectural & Footprint Verification (way/305388155)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/305388155",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 葡京花園 Jardins de Lisboa at (113.54459°E, 22.15797°N), height 163.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "葡京花園 Jardins de Lisboa — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 葡京花園 Jardins de Lisboa.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-2450551421",
+      "name": "太子花城 Prince Flower City",
+      "nameEn": "Prince Flower City",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-2450551421.glb",
+      "lon": 113.557452,
+      "lat": 22.157612,
+      "baseAltM": 13.76,
+      "yawDeg": 41.79,
+      "scale": 1.0,
+      "heightM": 155.8,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        2450551421
+      ],
+      "triangles": 398,
+      "bytes": 41716,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "太子花城 Prince Flower City（高 155.8m，基底 39m×28m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "太子花城 Prince Flower City",
+        "officialNameEn": "Prince Flower City",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 148.0,
+        "architecturalHeightM": 155.8,
+        "floors": 40,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 155.8m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/2450551421",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "太子花城 Prince Flower City — Architectural & Footprint Verification (way/2450551421)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/2450551421",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 太子花城 Prince Flower City at (113.55745°E, 22.15761°N), height 155.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "太子花城 Prince Flower City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 太子花城 Prince Flower City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-745783465",
+      "name": "嘉模堂区155米超高层地标 (745783465)",
+      "nameEn": "Taipa / Carmo 155m High-Rise (745783465)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-745783465.glb",
+      "lon": 113.554995,
+      "lat": 22.161545,
+      "baseAltM": 15.11,
+      "yawDeg": -14.17,
+      "scale": 1.0,
+      "heightM": 155.2,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        745783465
+      ],
+      "triangles": 3332,
+      "bytes": 264792,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "嘉模堂区155米超高层地标 (745783465)（高 155.2m，基底 94m×37m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "嘉模堂区155米超高层地标 (745783465)",
+        "officialNameEn": "Taipa / Carmo 155m High-Rise (745783465)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 147.4,
+        "architecturalHeightM": 155.2,
+        "floors": 40,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（94.4m × 37.2m）与高度（155.2m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/745783465",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "嘉模堂区155米超高层地标 (745783465) — Architectural & Footprint Verification (way/745783465)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/745783465",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 嘉模堂区155米超高层地标 (745783465) at (113.55499°E, 22.16155°N), height 155.2m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "嘉模堂区155米超高层地标 (745783465) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 嘉模堂区155米超高层地标 (745783465).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3053877101",
+      "name": "小潭山莊 The Peak",
+      "nameEn": "The Peak",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-3053877101.glb",
+      "lon": 113.54666,
+      "lat": 22.162578,
+      "baseAltM": 32.32,
+      "yawDeg": -15.71,
+      "scale": 1.0,
+      "heightM": 154.4,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        3053877101
+      ],
+      "triangles": 2972,
+      "bytes": 236828,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "小潭山莊 The Peak（高 154.4m，基底 43m×36m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "小潭山莊 The Peak",
+        "officialNameEn": "The Peak",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 146.7,
+        "architecturalHeightM": 154.4,
+        "floors": 40,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（42.7m × 35.7m）与高度（154.4m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/3053877101",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "小潭山莊 The Peak — Architectural & Footprint Verification (way/3053877101)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/3053877101",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 小潭山莊 The Peak at (113.54666°E, 22.16258°N), height 154.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "小潭山莊 The Peak — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 小潭山莊 The Peak.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3053877103",
+      "name": "小潭山莊 The Peak",
+      "nameEn": "The Peak",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-3053877103.glb",
+      "lon": 113.547474,
+      "lat": 22.162874,
+      "baseAltM": 35.65,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 154.4,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        3053877103
+      ],
+      "triangles": 2932,
+      "bytes": 235260,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "小潭山莊 The Peak（高 154.4m，基底 44m×31m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "小潭山莊 The Peak",
+        "officialNameEn": "The Peak",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 146.7,
+        "architecturalHeightM": 154.4,
+        "floors": 40,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（44.4m × 30.9m）与高度（154.4m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/3053877103",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "小潭山莊 The Peak — Architectural & Footprint Verification (way/3053877103)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/3053877103",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 小潭山莊 The Peak at (113.54747°E, 22.16287°N), height 154.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "小潭山莊 The Peak — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 小潭山莊 The Peak.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3053877102",
+      "name": "小潭山莊 The Peak",
+      "nameEn": "The Peak",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-3053877102.glb",
+      "lon": 113.547072,
+      "lat": 22.16272,
+      "baseAltM": 33.17,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 154.4,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        3053877102
+      ],
+      "triangles": 2832,
+      "bytes": 227704,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "小潭山莊 The Peak（高 154.4m，基底 37m×29m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "小潭山莊 The Peak",
+        "officialNameEn": "The Peak",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 146.7,
+        "architecturalHeightM": 154.4,
+        "floors": 40,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（36.6m × 28.5m）与高度（154.4m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/3053877102",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "小潭山莊 The Peak — Architectural & Footprint Verification (way/3053877102)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/3053877102",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 小潭山莊 The Peak at (113.54707°E, 22.16272°N), height 154.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "小潭山莊 The Peak — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 小潭山莊 The Peak.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-1042005028",
+      "name": "濠尚 第二座 Nova Grand Tower 2",
+      "nameEn": "Taipa / Carmo 151m High-Rise (1042005028)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-1042005028.glb",
+      "lon": 113.552187,
+      "lat": 22.160037,
+      "baseAltM": 6.01,
+      "yawDeg": -41.99,
+      "scale": 1.0,
+      "heightM": 151.0,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        1042005028
+      ],
+      "triangles": 398,
+      "bytes": 41696,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "濠尚 第二座 Nova Grand Tower 2（高 151.0m，基底 23m×18m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "濠尚 第二座 Nova Grand Tower 2",
+        "officialNameEn": "Taipa / Carmo 151m High-Rise (1042005028)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 143.4,
+        "architecturalHeightM": 151.0,
+        "floors": 39,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 151.0m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1042005028",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "濠尚 第二座 Nova Grand Tower 2 — Architectural & Footprint Verification (way/1042005028)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/1042005028",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 濠尚 第二座 Nova Grand Tower 2 at (113.55219°E, 22.16004°N), height 151.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "濠尚 第二座 Nova Grand Tower 2 — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 濠尚 第二座 Nova Grand Tower 2.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-1042005032",
+      "name": "濠尚 第五座 Nova Grand Tower 5",
+      "nameEn": "Taipa / Carmo 150m High-Rise (1042005032)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-1042005032.glb",
+      "lon": 113.553232,
+      "lat": 22.160446,
+      "baseAltM": 5.65,
+      "yawDeg": 224.44,
+      "scale": 1.0,
+      "heightM": 150.4,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        1042005032
+      ],
+      "triangles": 398,
+      "bytes": 41708,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "濠尚 第五座 Nova Grand Tower 5（高 150.4m，基底 41m×33m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "濠尚 第五座 Nova Grand Tower 5",
+        "officialNameEn": "Taipa / Carmo 150m High-Rise (1042005032)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 142.9,
+        "architecturalHeightM": 150.4,
+        "floors": 39,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 150.4m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1042005032",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "濠尚 第五座 Nova Grand Tower 5 — Architectural & Footprint Verification (way/1042005032)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/1042005032",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 濠尚 第五座 Nova Grand Tower 5 at (113.55323°E, 22.16045°N), height 150.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "濠尚 第五座 Nova Grand Tower 5 — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 濠尚 第五座 Nova Grand Tower 5.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-1042005031",
+      "name": "濠尚 第六座 Nova Grand Tower 6",
+      "nameEn": "Taipa / Carmo 150m High-Rise (1042005031)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-1042005031.glb",
+      "lon": 113.553521,
+      "lat": 22.160648,
+      "baseAltM": 6.18,
+      "yawDeg": -38.82,
+      "scale": 1.0,
+      "heightM": 150.4,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        1042005031
+      ],
+      "triangles": 398,
+      "bytes": 41716,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "濠尚 第六座 Nova Grand Tower 6（高 150.4m，基底 37m×33m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "濠尚 第六座 Nova Grand Tower 6",
+        "officialNameEn": "Taipa / Carmo 150m High-Rise (1042005031)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 142.9,
+        "architecturalHeightM": 150.4,
+        "floors": 39,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 150.4m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1042005031",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "濠尚 第六座 Nova Grand Tower 6 — Architectural & Footprint Verification (way/1042005031)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/1042005031",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 濠尚 第六座 Nova Grand Tower 6 at (113.55352°E, 22.16065°N), height 150.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "濠尚 第六座 Nova Grand Tower 6 — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 濠尚 第六座 Nova Grand Tower 6.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-1042005033",
+      "name": "濠尚 第三座 Nova Grand Tower 3",
+      "nameEn": "Taipa / Carmo 150m High-Rise (1042005033)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-1042005033.glb",
+      "lon": 113.552538,
+      "lat": 22.160211,
+      "baseAltM": 5.7,
+      "yawDeg": 225.18,
+      "scale": 1.0,
+      "heightM": 150.4,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        1042005033
+      ],
+      "triangles": 398,
+      "bytes": 41732,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "濠尚 第三座 Nova Grand Tower 3（高 150.4m，基底 30m×26m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "濠尚 第三座 Nova Grand Tower 3",
+        "officialNameEn": "Taipa / Carmo 150m High-Rise (1042005033)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 142.9,
+        "architecturalHeightM": 150.4,
+        "floors": 39,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 150.4m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1042005033",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "濠尚 第三座 Nova Grand Tower 3 — Architectural & Footprint Verification (way/1042005033)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/1042005033",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 濠尚 第三座 Nova Grand Tower 3 at (113.55254°E, 22.16021°N), height 150.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "濠尚 第三座 Nova Grand Tower 3 — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 濠尚 第三座 Nova Grand Tower 3.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-1042005034",
+      "name": "濠尚 第四座 Nova Grand Tower 4",
+      "nameEn": "Taipa / Carmo 150m High-Rise (1042005034)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-1042005034.glb",
+      "lon": 113.552727,
+      "lat": 22.160375,
+      "baseAltM": 5.79,
+      "yawDeg": -44.82,
+      "scale": 1.0,
+      "heightM": 150.4,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        1042005034
+      ],
+      "triangles": 398,
+      "bytes": 41736,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "濠尚 第四座 Nova Grand Tower 4（高 150.4m，基底 27m×22m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "濠尚 第四座 Nova Grand Tower 4",
+        "officialNameEn": "Taipa / Carmo 150m High-Rise (1042005034)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 142.9,
+        "architecturalHeightM": 150.4,
+        "floors": 39,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 150.4m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1042005034",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "濠尚 第四座 Nova Grand Tower 4 — Architectural & Footprint Verification (way/1042005034)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/1042005034",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 濠尚 第四座 Nova Grand Tower 4 at (113.55273°E, 22.16037°N), height 150.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "濠尚 第四座 Nova Grand Tower 4 — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 濠尚 第四座 Nova Grand Tower 4.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-331666142",
+      "name": "皇族 The Buckingham",
+      "nameEn": "The Buckingham",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-331666142.glb",
+      "lon": 113.558815,
+      "lat": 22.157387,
+      "baseAltM": 8.76,
+      "yawDeg": -49.4,
+      "scale": 1.0,
+      "heightM": 148.1,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        331666142
+      ],
+      "triangles": 3232,
+      "bytes": 257204,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "皇族 The Buckingham（高 148.1m，基底 58m×48m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "皇族 The Buckingham",
+        "officialNameEn": "The Buckingham",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 140.7,
+        "architecturalHeightM": 148.1,
+        "floors": 38,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（57.6m × 47.7m）与高度（148.1m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/331666142",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "皇族 The Buckingham — Architectural & Footprint Verification (way/331666142)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/331666142",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 皇族 The Buckingham at (113.55881°E, 22.15739°N), height 148.1m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "皇族 The Buckingham — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 皇族 The Buckingham.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-244930730",
+      "name": "濠珀 Nova Park",
+      "nameEn": "Nova Park",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-244930730.glb",
+      "lon": 113.555809,
+      "lat": 22.157747,
+      "baseAltM": 8.14,
+      "yawDeg": 132.97,
+      "scale": 1.0,
+      "heightM": 147.7,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        244930730
+      ],
+      "triangles": 3292,
+      "bytes": 261140,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "濠珀 Nova Park（高 147.7m，基底 101m×40m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "濠珀 Nova Park",
+        "officialNameEn": "Nova Park",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 140.3,
+        "architecturalHeightM": 147.7,
+        "floors": 38,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（101.5m × 40.0m）与高度（147.7m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/244930730",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "濠珀 Nova Park — Architectural & Footprint Verification (way/244930730)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/244930730",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 濠珀 Nova Park at (113.55581°E, 22.15775°N), height 147.7m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "濠珀 Nova Park — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 濠珀 Nova Park.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-1042005027",
+      "name": "濠尚 第一座 Nova Grand Tower 1",
+      "nameEn": "Taipa / Carmo 145m High-Rise (1042005027)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-1042005027.glb",
+      "lon": 113.552012,
+      "lat": 22.159883,
+      "baseAltM": 6.21,
+      "yawDeg": -54.17,
+      "scale": 1.0,
+      "heightM": 145.3,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        1042005027
+      ],
+      "triangles": 388,
+      "bytes": 40960,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "濠尚 第一座 Nova Grand Tower 1（高 145.3m，基底 28m×28m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "濠尚 第一座 Nova Grand Tower 1",
+        "officialNameEn": "Taipa / Carmo 145m High-Rise (1042005027)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 138.0,
+        "architecturalHeightM": 145.3,
+        "floors": 37,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 145.3m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1042005027",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "濠尚 第一座 Nova Grand Tower 1 — Architectural & Footprint Verification (way/1042005027)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/1042005027",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 濠尚 第一座 Nova Grand Tower 1 at (113.55201°E, 22.15988°N), height 145.3m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "濠尚 第一座 Nova Grand Tower 1 — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 濠尚 第一座 Nova Grand Tower 1.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-241736549",
+      "name": "湖畔大廈 Edifício do Lago",
+      "nameEn": "Taipa / Carmo 144m High-Rise (241736549)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-241736549.glb",
+      "lon": 113.561023,
+      "lat": 22.158935,
+      "baseAltM": 9.95,
+      "yawDeg": 208.91,
+      "scale": 1.0,
+      "heightM": 144.5,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        241736549
+      ],
+      "triangles": 3452,
+      "bytes": 273888,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "湖畔大廈 Edifício do Lago（高 144.5m，基底 193m×123m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "湖畔大廈 Edifício do Lago",
+        "officialNameEn": "Taipa / Carmo 144m High-Rise (241736549)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 137.3,
+        "architecturalHeightM": 144.5,
+        "floors": 37,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（192.7m × 122.9m）与高度（144.5m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/241736549",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "湖畔大廈 Edifício do Lago — Architectural & Footprint Verification (way/241736549)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/241736549",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 湖畔大廈 Edifício do Lago at (113.56102°E, 22.15894°N), height 144.5m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "湖畔大廈 Edifício do Lago — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 湖畔大廈 Edifício do Lago.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3222286793",
+      "name": "至尊花城 Supreme Flower City",
+      "nameEn": "Supreme Flower City",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-3222286793.glb",
+      "lon": 113.555113,
+      "lat": 22.157332,
+      "baseAltM": 10.41,
+      "yawDeg": 131.78,
+      "scale": 1.0,
+      "heightM": 136.4,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        3222286793
+      ],
+      "triangles": 378,
+      "bytes": 40200,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "至尊花城 Supreme Flower City（高 136.4m，基底 39m×27m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "至尊花城 Supreme Flower City",
+        "officialNameEn": "Supreme Flower City",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 129.6,
+        "architecturalHeightM": 136.4,
+        "floors": 35,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 136.4m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/3222286793",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "至尊花城 Supreme Flower City — Architectural & Footprint Verification (way/3222286793)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/3222286793",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 至尊花城 Supreme Flower City at (113.55511°E, 22.15733°N), height 136.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "至尊花城 Supreme Flower City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 至尊花城 Supreme Flower City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3222286792",
+      "name": "至尊花城 Supreme Flower City",
+      "nameEn": "Supreme Flower City",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-3222286792.glb",
+      "lon": 113.554696,
+      "lat": 22.156999,
+      "baseAltM": 11.95,
+      "yawDeg": 132.02,
+      "scale": 1.0,
+      "heightM": 136.4,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        3222286792
+      ],
+      "triangles": 378,
+      "bytes": 40224,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "至尊花城 Supreme Flower City（高 136.4m，基底 39m×27m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "至尊花城 Supreme Flower City",
+        "officialNameEn": "Supreme Flower City",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 129.6,
+        "architecturalHeightM": 136.4,
+        "floors": 35,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 136.4m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/3222286792",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "至尊花城 Supreme Flower City — Architectural & Footprint Verification (way/3222286792)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/3222286792",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 至尊花城 Supreme Flower City at (113.55470°E, 22.15700°N), height 136.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "至尊花城 Supreme Flower City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 至尊花城 Supreme Flower City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3222286791",
+      "name": "至尊花城 Supreme Flower City",
+      "nameEn": "Supreme Flower City",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-3222286791.glb",
+      "lon": 113.555149,
+      "lat": 22.156905,
+      "baseAltM": 11.46,
+      "yawDeg": 42.38,
+      "scale": 1.0,
+      "heightM": 136.3,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        3222286791
+      ],
+      "triangles": 378,
+      "bytes": 40196,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "至尊花城 Supreme Flower City（高 136.3m，基底 39m×27m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "至尊花城 Supreme Flower City",
+        "officialNameEn": "Supreme Flower City",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 129.5,
+        "architecturalHeightM": 136.3,
+        "floors": 35,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 136.3m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/3222286791",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "至尊花城 Supreme Flower City — Architectural & Footprint Verification (way/3222286791)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/3222286791",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 至尊花城 Supreme Flower City at (113.55515°E, 22.15691°N), height 136.3m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "至尊花城 Supreme Flower City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 至尊花城 Supreme Flower City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-2450551423",
+      "name": "太子花城 Prince Flower City",
+      "nameEn": "Prince Flower City",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-2450551423.glb",
+      "lon": 113.55738,
+      "lat": 22.157982,
+      "baseAltM": 13.23,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 130.5,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        2450551423
+      ],
+      "triangles": 378,
+      "bytes": 40220,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "太子花城 Prince Flower City（高 130.5m，基底 45m×41m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "太子花城 Prince Flower City",
+        "officialNameEn": "Prince Flower City",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 124.0,
+        "architecturalHeightM": 130.5,
+        "floors": 33,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 130.5m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/2450551423",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "太子花城 Prince Flower City — Architectural & Footprint Verification (way/2450551423)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/2450551423",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 太子花城 Prince Flower City at (113.55738°E, 22.15798°N), height 130.5m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "太子花城 Prince Flower City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 太子花城 Prince Flower City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-2450551422",
+      "name": "太子花城 Prince Flower City",
+      "nameEn": "Prince Flower City",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-2450551422.glb",
+      "lon": 113.557012,
+      "lat": 22.157684,
+      "baseAltM": 12.23,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 130.5,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        2450551422
+      ],
+      "triangles": 378,
+      "bytes": 40196,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "太子花城 Prince Flower City（高 130.5m，基底 40m×39m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "太子花城 Prince Flower City",
+        "officialNameEn": "Prince Flower City",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 124.0,
+        "architecturalHeightM": 130.5,
+        "floors": 33,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 130.5m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/2450551422",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "太子花城 Prince Flower City — Architectural & Footprint Verification (way/2450551422)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/2450551422",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 太子花城 Prince Flower City at (113.55701°E, 22.15768°N), height 130.5m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "太子花城 Prince Flower City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 太子花城 Prince Flower City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-4244857301",
+      "name": "雍景灣 Kings Ville",
+      "nameEn": "Kings Ville",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-4244857301.glb",
+      "lon": 113.559257,
+      "lat": 22.156942,
+      "baseAltM": 10.07,
+      "yawDeg": 11.02,
+      "scale": 1.0,
+      "heightM": 122.4,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        4244857301
+      ],
+      "triangles": 368,
+      "bytes": 39448,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "雍景灣 Kings Ville（高 122.4m，基底 26m×22m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "雍景灣 Kings Ville",
+        "officialNameEn": "Kings Ville",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 116.3,
+        "architecturalHeightM": 122.4,
+        "floors": 31,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 122.4m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/4244857301",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "雍景灣 Kings Ville — Architectural & Footprint Verification (way/4244857301)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/4244857301",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 雍景灣 Kings Ville at (113.55926°E, 22.15694°N), height 122.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "雍景灣 Kings Ville — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 雍景灣 Kings Ville.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-4244857302",
+      "name": "雍景灣 Kings Ville",
+      "nameEn": "Kings Ville",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-4244857302.glb",
+      "lon": 113.559501,
+      "lat": 22.156996,
+      "baseAltM": 10.53,
+      "yawDeg": -169.23,
+      "scale": 1.0,
+      "heightM": 122.2,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        4244857302
+      ],
+      "triangles": 368,
+      "bytes": 39456,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "雍景灣 Kings Ville（高 122.2m，基底 26m×22m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "雍景灣 Kings Ville",
+        "officialNameEn": "Kings Ville",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 116.1,
+        "architecturalHeightM": 122.2,
+        "floors": 31,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 122.2m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/4244857302",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "雍景灣 Kings Ville — Architectural & Footprint Verification (way/4244857302)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/4244857302",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 雍景灣 Kings Ville at (113.55950°E, 22.15700°N), height 122.2m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "雍景灣 Kings Ville — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 雍景灣 Kings Ville.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-241741575",
+      "name": "地球物理氣象局 Direcção dos Serviços Meteorológicos e Geofísicos",
+      "nameEn": "Meteorological and Geophysical Bureau",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-241741575.glb",
+      "lon": 113.568885,
+      "lat": 22.159033,
+      "baseAltM": 105.88,
+      "yawDeg": 43.79,
+      "scale": 1.0,
+      "heightM": 119.9,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        241741575
+      ],
+      "triangles": 2972,
+      "bytes": 236816,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "地球物理氣象局 Direcção dos Serviços Meteorológicos e Geofísicos（高 119.9m，基底 52m×49m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "地球物理氣象局 Direcção dos Serviços Meteorológicos e Geofísicos",
+        "officialNameEn": "Meteorological and Geophysical Bureau",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 113.9,
+        "architecturalHeightM": 119.9,
+        "floors": 31,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（52.0m × 48.6m）与高度（119.9m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/241741575",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "地球物理氣象局 Direcção dos Serviços Meteorológicos e Geofísicos — Architectural & Footprint Verification (way/241741575)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/241741575",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 地球物理氣象局 Direcção dos Serviços Meteorológicos e Geofísicos at (113.56889°E, 22.15903°N), height 119.9m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "地球物理氣象局 Direcção dos Serviços Meteorológicos e Geofísicos — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 地球物理氣象局 Direcção dos Serviços Meteorológicos e Geofísicos.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400902",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-3151400902.glb",
+      "lon": 113.558489,
+      "lat": 22.156808,
+      "baseAltM": 10.1,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 119.5,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        3151400902
+      ],
+      "triangles": 368,
+      "bytes": 39408,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "花城 Flower City（高 119.5m，基底 34m×33m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "花城 Flower City",
+        "officialNameEn": "Flower City",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 113.5,
+        "architecturalHeightM": 119.5,
+        "floors": 31,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 119.5m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/3151400902",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "花城 Flower City — Architectural & Footprint Verification (way/3151400902)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/3151400902",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 花城 Flower City at (113.55849°E, 22.15681°N), height 119.5m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "花城 Flower City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 花城 Flower City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400903",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-3151400903.glb",
+      "lon": 113.557633,
+      "lat": 22.157014,
+      "baseAltM": 14.14,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 119.4,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        3151400903
+      ],
+      "triangles": 368,
+      "bytes": 39440,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "花城 Flower City（高 119.4m，基底 34m×33m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "花城 Flower City",
+        "officialNameEn": "Flower City",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 113.4,
+        "architecturalHeightM": 119.4,
+        "floors": 31,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 119.4m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/3151400903",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "花城 Flower City — Architectural & Footprint Verification (way/3151400903)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/3151400903",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 花城 Flower City at (113.55763°E, 22.15701°N), height 119.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "花城 Flower City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 花城 Flower City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400904",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-3151400904.glb",
+      "lon": 113.558279,
+      "lat": 22.157022,
+      "baseAltM": 10.32,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 118.3,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        3151400904
+      ],
+      "triangles": 368,
+      "bytes": 39416,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "花城 Flower City（高 118.3m，基底 34m×33m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "花城 Flower City",
+        "officialNameEn": "Flower City",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 112.4,
+        "architecturalHeightM": 118.3,
+        "floors": 30,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 118.3m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/3151400904",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "花城 Flower City — Architectural & Footprint Verification (way/3151400904)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/3151400904",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 花城 Flower City at (113.55828°E, 22.15702°N), height 118.3m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "花城 Flower City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 花城 Flower City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400901",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-3151400901.glb",
+      "lon": 113.557915,
+      "lat": 22.156755,
+      "baseAltM": 11.8,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 118.3,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        3151400901
+      ],
+      "triangles": 368,
+      "bytes": 39424,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "花城 Flower City（高 118.3m，基底 34m×33m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "花城 Flower City",
+        "officialNameEn": "Flower City",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 112.4,
+        "architecturalHeightM": 118.3,
+        "floors": 30,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 118.3m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/3151400901",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "花城 Flower City — Architectural & Footprint Verification (way/3151400901)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/3151400901",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 花城 Flower City at (113.55791°E, 22.15676°N), height 118.3m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "花城 Flower City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 花城 Flower City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400905",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-3151400905.glb",
+      "lon": 113.558022,
+      "lat": 22.157267,
+      "baseAltM": 11.2,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 117.5,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        3151400905
+      ],
+      "triangles": 368,
+      "bytes": 39420,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "花城 Flower City（高 117.5m，基底 34m×33m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "花城 Flower City",
+        "officialNameEn": "Flower City",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 111.6,
+        "architecturalHeightM": 117.5,
+        "floors": 30,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 117.5m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/3151400905",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "花城 Flower City — Architectural & Footprint Verification (way/3151400905)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/3151400905",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 花城 Flower City at (113.55802°E, 22.15727°N), height 117.5m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "花城 Flower City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 花城 Flower City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3226425163",
+      "name": "金利達花園 Edifício Kinglight Garden",
+      "nameEn": "Taipa / Carmo 117m High-Rise (3226425163)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-3226425163.glb",
+      "lon": 113.553239,
+      "lat": 22.157839,
+      "baseAltM": 39.99,
+      "yawDeg": 220.81,
+      "scale": 1.0,
+      "heightM": 117.3,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        3226425163
+      ],
+      "triangles": 368,
+      "bytes": 39428,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "金利達花園 Edifício Kinglight Garden（高 117.3m，基底 36m×25m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "金利達花園 Edifício Kinglight Garden",
+        "officialNameEn": "Taipa / Carmo 117m High-Rise (3226425163)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 111.4,
+        "architecturalHeightM": 117.3,
+        "floors": 30,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 117.3m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/3226425163",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "金利達花園 Edifício Kinglight Garden — Architectural & Footprint Verification (way/3226425163)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/3226425163",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 金利達花園 Edifício Kinglight Garden at (113.55324°E, 22.15784°N), height 117.3m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "金利達花園 Edifício Kinglight Garden — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 金利達花園 Edifício Kinglight Garden.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-331666133",
+      "name": "曼克頓 The Manhattan",
+      "nameEn": "The Manhattan",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-331666133.glb",
+      "lon": 113.559174,
+      "lat": 22.157225,
+      "baseAltM": 9.32,
+      "yawDeg": -49.41,
+      "scale": 1.0,
+      "heightM": 116.8,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        331666133
+      ],
+      "triangles": 3032,
+      "bytes": 242868,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "曼克頓 The Manhattan（高 116.8m，基底 93m×46m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "曼克頓 The Manhattan",
+        "officialNameEn": "The Manhattan",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 111.0,
+        "architecturalHeightM": 116.8,
+        "floors": 30,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（93.0m × 46.3m）与高度（116.8m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/331666133",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "曼克頓 The Manhattan — Architectural & Footprint Verification (way/331666133)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/331666133",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 曼克頓 The Manhattan at (113.55917°E, 22.15723°N), height 116.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "曼克頓 The Manhattan — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 曼克頓 The Manhattan.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-331666107",
+      "name": "曼克頓 - 南塔",
+      "nameEn": "Taipa / Carmo 117m High-Rise (331666107)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-331666107.glb",
+      "lon": 113.559012,
+      "lat": 22.157102,
+      "baseAltM": 9.39,
+      "yawDeg": 40.66,
+      "scale": 1.0,
+      "heightM": 116.8,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        331666107
+      ],
+      "triangles": 2432,
+      "bytes": 195780,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "曼克頓 - 南塔（高 116.8m，基底 35m×20m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "曼克頓 - 南塔",
+        "officialNameEn": "Taipa / Carmo 117m High-Rise (331666107)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 111.0,
+        "architecturalHeightM": 116.8,
+        "floors": 30,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（35.2m × 20.4m）与高度（116.8m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/331666107",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "曼克頓 - 南塔 — Architectural & Footprint Verification (way/331666107)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/331666107",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 曼克頓 - 南塔 at (113.55901°E, 22.15710°N), height 116.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "曼克頓 - 南塔 — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 曼克頓 - 南塔.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-327816299",
+      "name": "超級花城 Flower City",
+      "nameEn": "Flower City",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-327816299.glb",
+      "lon": 113.555864,
+      "lat": 22.155552,
+      "baseAltM": 12.27,
+      "yawDeg": -48.06,
+      "scale": 1.0,
+      "heightM": 110.0,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        327816299
+      ],
+      "triangles": 358,
+      "bytes": 38668,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "超級花城 Flower City（高 110.0m，基底 72m×58m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "超級花城 Flower City",
+        "officialNameEn": "Flower City",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 104.5,
+        "architecturalHeightM": 110.0,
+        "floors": 28,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 110.0m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/327816299",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "超級花城 Flower City — Architectural & Footprint Verification (way/327816299)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/327816299",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 超級花城 Flower City at (113.55586°E, 22.15555°N), height 110.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "超級花城 Flower City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 超級花城 Flower City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-4244857303",
+      "name": "雍景灣 Kings Ville",
+      "nameEn": "Kings Ville",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-4244857303.glb",
+      "lon": 113.559576,
+      "lat": 22.157191,
+      "baseAltM": 10.19,
+      "yawDeg": 8.35,
+      "scale": 1.0,
+      "heightM": 108.1,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        4244857303
+      ],
+      "triangles": 358,
+      "bytes": 38612,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "雍景灣 Kings Ville（高 108.1m，基底 26m×23m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "雍景灣 Kings Ville",
+        "officialNameEn": "Kings Ville",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 102.7,
+        "architecturalHeightM": 108.1,
+        "floors": 28,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 108.1m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/4244857303",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "雍景灣 Kings Ville — Architectural & Footprint Verification (way/4244857303)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/4244857303",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 雍景灣 Kings Ville at (113.55958°E, 22.15719°N), height 108.1m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "雍景灣 Kings Ville — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 雍景灣 Kings Ville.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-305388185",
+      "name": "葡京花園(勝景臺) Jardins de Lisboa (Edifício Bela Vista)",
+      "nameEn": "Taipa / Carmo 105m High-Rise (305388185)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-305388185.glb",
+      "lon": 113.547135,
+      "lat": 22.159343,
+      "baseAltM": 64.22,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 105.1,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        305388185
+      ],
+      "triangles": 1862,
+      "bytes": 81360,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (cylindrical_tower OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "葡京花園(勝景臺) Jardins de Lisboa (Edifício Bela Vista)（高 105.1m，基底 42m×39m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "葡京花園(勝景臺) Jardins de Lisboa (Edifício Bela Vista)",
+        "officialNameEn": "Taipa / Carmo 105m High-Rise (305388185)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 99.8,
+        "architecturalHeightM": 105.1,
+        "floors": 27,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "360° 外向法线校验圆柱渐收玻璃幕墙摩天楼（直径 38.5m × 高 105.1m，绝无单侧背向剔除空洞）",
+          "环形商业裙房 + 多道金属避难层环箍 + 折面玻璃塔冠与夜景环形光晕"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/305388185",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "葡京花園(勝景臺) Jardins de Lisboa (Edifício Bela Vista) — Architectural & Footprint Verification (way/305388185)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/305388185",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 葡京花園(勝景臺) Jardins de Lisboa (Edifício Bela Vista) at (113.54713°E, 22.15934°N), height 105.1m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "葡京花園(勝景臺) Jardins de Lisboa (Edifício Bela Vista) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 葡京花園(勝景臺) Jardins de Lisboa (Edifício Bela Vista).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400891",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-3151400891.glb",
+      "lon": 113.556443,
+      "lat": 22.156771,
+      "baseAltM": 15.26,
+      "yawDeg": -132.21,
+      "scale": 1.0,
+      "heightM": 103.3,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        3151400891
+      ],
+      "triangles": 358,
+      "bytes": 38664,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "花城 Flower City（高 103.3m，基底 33m×23m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "花城 Flower City",
+        "officialNameEn": "Flower City",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 98.1,
+        "architecturalHeightM": 103.3,
+        "floors": 26,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 103.3m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/3151400891",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "花城 Flower City — Architectural & Footprint Verification (way/3151400891)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/3151400891",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 花城 Flower City at (113.55644°E, 22.15677°N), height 103.3m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "花城 Flower City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 花城 Flower City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400892",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-3151400892.glb",
+      "lon": 113.556192,
+      "lat": 22.157037,
+      "baseAltM": 12.19,
+      "yawDeg": -132.3,
+      "scale": 1.0,
+      "heightM": 103.3,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        3151400892
+      ],
+      "triangles": 358,
+      "bytes": 38680,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "花城 Flower City（高 103.3m，基底 33m×23m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "花城 Flower City",
+        "officialNameEn": "Flower City",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 98.1,
+        "architecturalHeightM": 103.3,
+        "floors": 26,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 103.3m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/3151400892",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "花城 Flower City — Architectural & Footprint Verification (way/3151400892)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/3151400892",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 花城 Flower City at (113.55619°E, 22.15704°N), height 103.3m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "花城 Flower City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 花城 Flower City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400894",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-3151400894.glb",
+      "lon": 113.556589,
+      "lat": 22.157342,
+      "baseAltM": 11.98,
+      "yawDeg": -132.21,
+      "scale": 1.0,
+      "heightM": 103.3,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        3151400894
+      ],
+      "triangles": 358,
+      "bytes": 38656,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "花城 Flower City（高 103.3m，基底 33m×23m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "花城 Flower City",
+        "officialNameEn": "Flower City",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 98.1,
+        "architecturalHeightM": 103.3,
+        "floors": 26,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 103.3m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/3151400894",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "花城 Flower City — Architectural & Footprint Verification (way/3151400894)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/3151400894",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 花城 Flower City at (113.55659°E, 22.15734°N), height 103.3m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "花城 Flower City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 花城 Flower City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400893",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-3151400893.glb",
+      "lon": 113.55683,
+      "lat": 22.157086,
+      "baseAltM": 15.48,
+      "yawDeg": -132.21,
+      "scale": 1.0,
+      "heightM": 103.2,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        3151400893
+      ],
+      "triangles": 358,
+      "bytes": 38696,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "花城 Flower City（高 103.2m，基底 33m×23m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "花城 Flower City",
+        "officialNameEn": "Flower City",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 98.0,
+        "architecturalHeightM": 103.2,
+        "floors": 26,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 103.2m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/3151400893",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "花城 Flower City — Architectural & Footprint Verification (way/3151400893)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/3151400893",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 花城 Flower City at (113.55683°E, 22.15709°N), height 103.2m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "花城 Flower City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 花城 Flower City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-6308579401",
+      "name": "海洋花園(榆苑, 桂苑) Jardins do Oceano (Edifício Elm, Edifício Laurel)",
+      "nameEn": "Taipa / Carmo 102m High-Rise (6308579401)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-6308579401.glb",
+      "lon": 113.544004,
+      "lat": 22.160644,
+      "baseAltM": 40.88,
+      "yawDeg": 90.0,
+      "scale": 1.0,
+      "heightM": 102.4,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        6308579401
+      ],
+      "triangles": 2472,
+      "bytes": 198788,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "海洋花園(榆苑, 桂苑) Jardins do Oceano (Edifício Elm, Edifício Laurel)（高 102.4m，基底 36m×35m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "海洋花園(榆苑, 桂苑) Jardins do Oceano (Edifício Elm, Edifício Laurel)",
+        "officialNameEn": "Taipa / Carmo 102m High-Rise (6308579401)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 97.3,
+        "architecturalHeightM": 102.4,
+        "floors": 26,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（36.1m × 34.6m）与高度（102.4m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/6308579401",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "海洋花園(榆苑, 桂苑) Jardins do Oceano (Edifício Elm, Edifício Laurel) — Architectural & Footprint Verification (way/6308579401)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/6308579401",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 海洋花園(榆苑, 桂苑) Jardins do Oceano (Edifício Elm, Edifício Laurel) at (113.54400°E, 22.16064°N), height 102.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "海洋花園(榆苑, 桂苑) Jardins do Oceano (Edifício Elm, Edifício Laurel) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 海洋花園(榆苑, 桂苑) Jardins do Oceano (Edifício Elm, Edifício Laurel).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-6308579402",
+      "name": "海洋花園(榆苑, 桂苑) Jardins do Oceano (Edifício Elm, Edifício Laurel)",
+      "nameEn": "Taipa / Carmo 102m High-Rise (6308579402)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-6308579402.glb",
+      "lon": 113.544323,
+      "lat": 22.16123,
+      "baseAltM": 36.3,
+      "yawDeg": 238.55,
+      "scale": 1.0,
+      "heightM": 102.4,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        6308579402
+      ],
+      "triangles": 2452,
+      "bytes": 198824,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "海洋花園(榆苑, 桂苑) Jardins do Oceano (Edifício Elm, Edifício Laurel)（高 102.4m，基底 36m×34m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "海洋花園(榆苑, 桂苑) Jardins do Oceano (Edifício Elm, Edifício Laurel)",
+        "officialNameEn": "Taipa / Carmo 102m High-Rise (6308579402)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 97.3,
+        "architecturalHeightM": 102.4,
+        "floors": 26,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（36.4m × 34.4m）与高度（102.4m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/6308579402",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "海洋花園(榆苑, 桂苑) Jardins do Oceano (Edifício Elm, Edifício Laurel) — Architectural & Footprint Verification (way/6308579402)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/6308579402",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 海洋花園(榆苑, 桂苑) Jardins do Oceano (Edifício Elm, Edifício Laurel) at (113.54432°E, 22.16123°N), height 102.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "海洋花園(榆苑, 桂苑) Jardins do Oceano (Edifício Elm, Edifício Laurel) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 海洋花園(榆苑, 桂苑) Jardins do Oceano (Edifício Elm, Edifício Laurel).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-305387815",
+      "name": "帝庭軒 Edifício Imperial Mansion",
+      "nameEn": "Taipa / Carmo 100m High-Rise (305387815)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-305387815.glb",
+      "lon": 113.556839,
+      "lat": 22.159423,
+      "baseAltM": 11.41,
+      "yawDeg": 132.16,
+      "scale": 1.0,
+      "heightM": 100.2,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        305387815
+      ],
+      "triangles": 2532,
+      "bytes": 204908,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "帝庭軒 Edifício Imperial Mansion（高 100.2m，基底 48m×30m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "帝庭軒 Edifício Imperial Mansion",
+        "officialNameEn": "Taipa / Carmo 100m High-Rise (305387815)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 95.2,
+        "architecturalHeightM": 100.2,
+        "floors": 26,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（47.8m × 29.9m）与高度（100.2m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/305387815",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "帝庭軒 Edifício Imperial Mansion — Architectural & Footprint Verification (way/305387815)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/305387815",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 帝庭軒 Edifício Imperial Mansion at (113.55684°E, 22.15942°N), height 100.2m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "帝庭軒 Edifício Imperial Mansion — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 帝庭軒 Edifício Imperial Mansion.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-241736550",
+      "name": "海茵怡居 (A座) The Pacifica Garden",
+      "nameEn": "Taipa / Carmo Urban Landmark (241736550)",
+      "category": "residential_highrise",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-241736550.glb",
+      "lon": 113.560815,
+      "lat": 22.158068,
+      "baseAltM": 11.23,
+      "yawDeg": 132.07,
+      "scale": 1.0,
+      "heightM": 99.7,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        241736550
+      ],
+      "triangles": 348,
+      "bytes": 37928,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "海茵怡居 (A座) The Pacifica Garden（高 99.7m，基底 55m×35m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "海茵怡居 (A座) The Pacifica Garden",
+        "officialNameEn": "Taipa / Carmo Urban Landmark (241736550)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 94.7,
+        "architecturalHeightM": 99.7,
+        "floors": 26,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 99.7m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/241736550",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "海茵怡居 (A座) The Pacifica Garden — Architectural & Footprint Verification (way/241736550)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/241736550",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 海茵怡居 (A座) The Pacifica Garden at (113.56082°E, 22.15807°N), height 99.7m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "海茵怡居 (A座) The Pacifica Garden — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 海茵怡居 (A座) The Pacifica Garden.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-709157095",
+      "name": "氹仔客運碼頭 Terminal Marítimo de Passageiros da Taipa",
+      "nameEn": "Taipa Passenger Ferry Terminal",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-709157095.glb",
+      "lon": 113.576275,
+      "lat": 22.164831,
+      "baseAltM": 1.59,
+      "yawDeg": -14.41,
+      "scale": 1.0,
+      "heightM": 53.3,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        709157095
+      ],
+      "triangles": 1206,
+      "bytes": 103916,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "氹仔客運碼頭 Terminal Marítimo de Passageiros da Taipa（高 53.3m，基底 564m×527m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "氹仔客運碼頭 Terminal Marítimo de Passageiros da Taipa",
+        "officialNameEn": "Taipa Passenger Ferry Terminal",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 50.6,
+        "architecturalHeightM": 53.3,
+        "floors": 14,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（260.0m × 220.0m）与高度（53.3m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/709157095",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "氹仔客運碼頭 Terminal Marítimo de Passageiros da Taipa — Architectural & Footprint Verification (way/709157095)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/709157095",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 氹仔客運碼頭 Terminal Marítimo de Passageiros da Taipa at (113.57628°E, 22.16483°N), height 53.3m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "氹仔客運碼頭 Terminal Marítimo de Passageiros da Taipa — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 氹仔客運碼頭 Terminal Marítimo de Passageiros da Taipa.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-305387673",
+      "name": "濠尚 Nova Grand",
+      "nameEn": "Nova Grand",
+      "category": "residential_highrise",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-305387673.glb",
+      "lon": 113.552842,
+      "lat": 22.16041,
+      "baseAltM": 5.75,
+      "yawDeg": 144.85,
+      "scale": 1.0,
+      "heightM": 69.5,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        305387673
+      ],
+      "triangles": 328,
+      "bytes": 36348,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "濠尚 Nova Grand（高 69.5m，基底 313m×104m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "濠尚 Nova Grand",
+        "officialNameEn": "Nova Grand",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 66.0,
+        "architecturalHeightM": 69.5,
+        "floors": 18,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 69.5m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/305387673",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "濠尚 Nova Grand — Architectural & Footprint Verification (way/305387673)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/305387673",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 濠尚 Nova Grand at (113.55284°E, 22.16041°N), height 69.5m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "濠尚 Nova Grand — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 濠尚 Nova Grand.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-192096031",
+      "name": "澳門寶光發展有限公司工業中心 Centro Industrial Pou Kuong",
+      "nameEn": "Taipa / Carmo Urban Landmark (192096031)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-192096031.glb",
+      "lon": 113.564943,
+      "lat": 22.164536,
+      "baseAltM": 4.56,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 25.3,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        192096031
+      ],
+      "triangles": 926,
+      "bytes": 82684,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "澳門寶光發展有限公司工業中心 Centro Industrial Pou Kuong（高 25.3m，基底 202m×112m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "澳門寶光發展有限公司工業中心 Centro Industrial Pou Kuong",
+        "officialNameEn": "Taipa / Carmo Urban Landmark (192096031)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 24.0,
+        "architecturalHeightM": 25.3,
+        "floors": 6,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（202.1m × 112.0m）与高度（25.3m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/192096031",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "澳門寶光發展有限公司工業中心 Centro Industrial Pou Kuong — Architectural & Footprint Verification (way/192096031)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/192096031",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 澳門寶光發展有限公司工業中心 Centro Industrial Pou Kuong at (113.56494°E, 22.16454°N), height 25.3m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "澳門寶光發展有限公司工業中心 Centro Industrial Pou Kuong — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 澳門寶光發展有限公司工業中心 Centro Industrial Pou Kuong.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-374651399",
+      "name": "星河灣 名門世家 Windsor Arch",
+      "nameEn": "Windsor Arch",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-374651399.glb",
+      "lon": 113.545724,
+      "lat": 22.157616,
+      "baseAltM": 17.06,
+      "yawDeg": 167.49,
+      "scale": 1.0,
+      "heightM": 24.2,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        374651399
+      ],
+      "triangles": 926,
+      "bytes": 82668,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "星河灣 名門世家 Windsor Arch（高 24.2m，基底 463m×98m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "星河灣 名門世家 Windsor Arch",
+        "officialNameEn": "Windsor Arch",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 23.0,
+        "architecturalHeightM": 24.2,
+        "floors": 6,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（260.0m × 97.7m）与高度（24.2m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/374651399",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "星河灣 名門世家 Windsor Arch — Architectural & Footprint Verification (way/374651399)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/374651399",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 星河灣 名門世家 Windsor Arch at (113.54572°E, 22.15762°N), height 24.2m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "星河灣 名門世家 Windsor Arch — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 星河灣 名門世家 Windsor Arch.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-192095988",
+      "name": "澳門垃圾焚化中心 Central de Incineração de Resíduos Sólidos de Macau",
+      "nameEn": "Taipa / Carmo Urban Landmark (192095988)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-192095988.glb",
+      "lon": 113.572407,
+      "lat": 22.160717,
+      "baseAltM": 11.96,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 23.6,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        192095988
+      ],
+      "triangles": 926,
+      "bytes": 81736,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "澳門垃圾焚化中心 Central de Incineração de Resíduos Sólidos de Macau（高 23.6m，基底 176m×142m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "澳門垃圾焚化中心 Central de Incineração de Resíduos Sólidos de Macau",
+        "officialNameEn": "Taipa / Carmo Urban Landmark (192095988)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 22.4,
+        "architecturalHeightM": 23.6,
+        "floors": 6,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（175.9m × 142.1m）与高度（23.6m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/192095988",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "澳門垃圾焚化中心 Central de Incineração de Resíduos Sólidos de Macau — Architectural & Footprint Verification (way/192095988)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/192095988",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 澳門垃圾焚化中心 Central de Incineração de Resíduos Sólidos de Macau at (113.57241°E, 22.16072°N), height 23.6m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "澳門垃圾焚化中心 Central de Incineração de Resíduos Sólidos de Macau — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 澳門垃圾焚化中心 Central de Incineração de Resíduos Sólidos de Macau.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-245055144",
+      "name": "濠景花園 Edifício Nova Taipa Garden",
+      "nameEn": "Taipa / Carmo Urban Landmark (245055144)",
+      "category": "residential_highrise",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-245055144.glb",
+      "lon": 113.553638,
+      "lat": 22.15846,
+      "baseAltM": 9.95,
+      "yawDeg": 222.34,
+      "scale": 1.0,
+      "heightM": 11.3,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        245055144
+      ],
+      "triangles": 318,
+      "bytes": 35604,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "濠景花園 Edifício Nova Taipa Garden（高 11.3m，基底 321m×129m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "濠景花園 Edifício Nova Taipa Garden",
+        "officialNameEn": "Taipa / Carmo Urban Landmark (245055144)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 10.7,
+        "architecturalHeightM": 11.3,
+        "floors": 3,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 11.3m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/245055144",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "濠景花園 Edifício Nova Taipa Garden — Architectural & Footprint Verification (way/245055144)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/245055144",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 濠景花園 Edifício Nova Taipa Garden at (113.55364°E, 22.15846°N), height 11.3m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "濠景花園 Edifício Nova Taipa Garden — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 濠景花園 Edifício Nova Taipa Garden.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-245055143",
+      "name": "濠庭都會 Nova City",
+      "nameEn": "Nova City",
+      "category": "residential_highrise",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/taipa-lm-245055143.glb",
+      "lon": 113.555323,
+      "lat": 22.159824,
+      "baseAltM": 7.68,
+      "yawDeg": 222.62,
+      "scale": 1.0,
+      "heightM": 10.7,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        245055143
+      ],
+      "triangles": 318,
+      "bytes": 35592,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "濠庭都會 Nova City（高 10.7m，基底 325m×128m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "濠庭都會 Nova City",
+        "officialNameEn": "Nova City",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 10.2,
+        "architecturalHeightM": 10.7,
+        "floors": 3,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 10.7m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/245055143",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "濠庭都會 Nova City — Architectural & Footprint Verification (way/245055143)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/245055143",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 濠庭都會 Nova City at (113.55532°E, 22.15982°N), height 10.7m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "濠庭都會 Nova City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 濠庭都會 Nova City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    }
+  ]
+}

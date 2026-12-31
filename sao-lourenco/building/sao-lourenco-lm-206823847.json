@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-820005-sao-lourenco-lm-206823847",
+  "slug": "sao-lourenco-lm-206823847",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/macau/macau/sao-lourenco",
+  "adcode": "820005",
+  "name": "媽閣公務員大廈三座 Torres Habitacionais da Barra -Torre III",
+  "nameEn": "São Lourenço Urban Landmark (206823847)",
+  "category": "residential_highrise",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.530717,
+    "lat": 22.183239,
+    "baseAltM": 14.34,
+    "yawDeg": -122.26,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      206823847
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "媽閣公務員大廈三座 Torres Habitacionais da Barra -Torre III",
+    "officialNameEn": "São Lourenço Urban Landmark (206823847)",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 41.9,
+    "architecturalHeightM": 44.1,
+    "floors": 11,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "现代高层阳台住宅塔楼（高 44.1m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+      "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/206823847",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+      "https://www.skyscrapercenter.com/city/macau"
+    ],
+    "photoReferences": [
+      {
+        "title": "媽閣公務員大廈三座 Torres Habitacionais da Barra -Torre III — Architectural & Footprint Verification (way/206823847)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+        "sourceUrl": "https://www.openstreetmap.org/way/206823847",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 媽閣公務員大廈三座 Torres Habitacionais da Barra -Torre III at (113.53072°E, 22.18324°N), height 44.1m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "媽閣公務員大廈三座 Torres Habitacionais da Barra -Torre III — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 媽閣公務員大廈三座 Torres Habitacionais da Barra -Torre III.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/sao-lourenco-lm-206823847.glb",
+    "regionPath": "asia/china/macau/macau/sao-lourenco/landmarks/sao-lourenco-lm-206823847.glb",
+    "sha256": "baa4176abd2ec052c0d2f7c5ba2449703f7c7011b348681c1d59029badd2f488",
+    "bytes": 35596,
+    "vertices": 462,
+    "triangles": 318,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_facade_residential_modern",
+      "mat_glass_curtain_sky",
+      "mat_metal_anodized_silver",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Macau SAR Subagent",
+    "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:21:16Z"
+  }
+}

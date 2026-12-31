@@ -1,0 +1,200 @@
+{
+  "schemaVersion": "theworld.city-index/v1",
+  "cityId": "asia/china/macau/macau",
+  "name": "澳门特别行政区",
+  "nameEn": "Macau SAR",
+  "repo": "TheWorldTheDream/asia-china-macau-macau",
+  "updatedAt": "2026-12-31T17:21:16Z",
+  "summary": {
+    "districtsCount": 8,
+    "buildingsCount": 11682,
+    "landmarksCount": 782,
+    "unmodeledOver100mCount": 0
+  },
+  "districts": [
+    {
+      "id": "asia/china/macau/macau/nossa-senhora-de-fatima",
+      "district": "nossa-senhora-de-fatima",
+      "adcode": "820001",
+      "name": "花地玛堂区（关闸 · 青洲 · 黑沙环 · 港珠澳口岸）",
+      "nameEn": "Nossa Senhora de Fátima Parish (Portas do Cerco · Ilha Verde · Areia Preta · HZMB Port)",
+      "bounds": [
+        113.525,
+        22.191,
+        113.593,
+        22.225
+      ],
+      "origin": {
+        "lon": 113.5515,
+        "lat": 22.2082,
+        "altM": 0.0
+      },
+      "buildingsCount": 1288,
+      "landmarksCount": 105,
+      "landmarkBuildingsCount": 105,
+      "landmarkRatioPct": 8.15,
+      "unmodeledOver100mCount": 0
+    },
+    {
+      "id": "asia/china/macau/macau/santo-antonio",
+      "district": "santo-antonio",
+      "adcode": "820002",
+      "name": "圣安多尼堂区/花王堂区（大三巴 · 大炮台 · 新桥）",
+      "nameEn": "Santo António Parish (Ruins of St. Paul's · Monte Fort · Patane)",
+      "bounds": [
+        113.526,
+        22.187,
+        113.55798,
+        22.21573
+      ],
+      "origin": {
+        "lon": 113.5408,
+        "lat": 22.1982,
+        "altM": 0.0
+      },
+      "buildingsCount": 3259,
+      "landmarksCount": 200,
+      "landmarkBuildingsCount": 200,
+      "landmarkRatioPct": 6.14,
+      "unmodeledOver100mCount": 0
+    },
+    {
+      "id": "asia/china/macau/macau/sao-lazaro",
+      "district": "sao-lazaro",
+      "adcode": "820003",
+      "name": "望德堂区（东望洋山 · 塔石广场 · 荷兰园）",
+      "nameEn": "São Lázaro Parish (Guia Hill & Lighthouse · Tap Seac Square · Flora)",
+      "bounds": [
+        113.535,
+        22.18409,
+        113.58187,
+        22.21136
+      ],
+      "origin": {
+        "lon": 113.5488,
+        "lat": 22.1985,
+        "altM": 0.0
+      },
+      "buildingsCount": 817,
+      "landmarksCount": 53,
+      "landmarkBuildingsCount": 53,
+      "landmarkRatioPct": 6.49,
+      "unmodeledOver100mCount": 0
+    },
+    {
+      "id": "asia/china/macau/macau/se",
+      "district": "se",
+      "adcode": "820004",
+      "name": "大堂区（新葡京 · 南湾湖 · 澳门旅游塔 · 科学馆 · 外港）",
+      "nameEn": "Sé Parish (Grand Lisboa · Nam Van Lake · Macau Tower · Macao Science Center · Outer Harbour)",
+      "bounds": [
+        113.524,
+        22.166,
+        113.573,
+        22.20789
+      ],
+      "origin": {
+        "lon": 113.5445,
+        "lat": 22.1875,
+        "altM": 0.0
+      },
+      "buildingsCount": 1823,
+      "landmarksCount": 123,
+      "landmarkBuildingsCount": 122,
+      "landmarkRatioPct": 6.69,
+      "unmodeledOver100mCount": 0
+    },
+    {
+      "id": "asia/china/macau/macau/sao-lourenco",
+      "district": "sao-lourenco",
+      "adcode": "820005",
+      "name": "风顺堂区（妈阁庙 · 西湾湖 · 主教山）",
+      "nameEn": "São Lourenço Parish (A-Ma Temple · Sai Van Lake · Penha Hill)",
+      "bounds": [
+        113.52,
+        22.172,
+        113.549,
+        22.20446
+      ],
+      "origin": {
+        "lon": 113.5342,
+        "lat": 22.1878,
+        "altM": 0.0
+      },
+      "buildingsCount": 1885,
+      "landmarksCount": 117,
+      "landmarkBuildingsCount": 117,
+      "landmarkRatioPct": 6.21,
+      "unmodeledOver100mCount": 0
+    },
+    {
+      "id": "asia/china/macau/macau/taipa",
+      "district": "taipa",
+      "adcode": "820006",
+      "name": "嘉模堂区（氹仔官也街 · 龙环葡韵 · 澳门国际机场）",
+      "nameEn": "Nossa Senhora do Carmo / Taipa Parish (Cunha Street · Taipa Houses · Macau International Airport)",
+      "bounds": [
+        113.528,
+        22.141,
+        113.608,
+        22.183
+      ],
+      "origin": {
+        "lon": 113.5585,
+        "lat": 22.1595,
+        "altM": 0.0
+      },
+      "buildingsCount": 650,
+      "landmarksCount": 50,
+      "landmarkBuildingsCount": 50,
+      "landmarkRatioPct": 7.69,
+      "unmodeledOver100mCount": 0
+    },
+    {
+      "id": "asia/china/macau/macau/cotai",
+      "district": "cotai",
+      "adcode": "820007",
+      "name": "路氹填海区（金光大道 · 威尼斯人 · 巴黎人 · 摩珀斯 · 银河）",
+      "nameEn": "Cotai Reclamation Zone (Cotai Strip · The Venetian · The Parisian · Morpheus · Galaxy Macau)",
+      "bounds": [
+        113.53263,
+        22.11228,
+        113.6057,
+        22.162
+      ],
+      "origin": {
+        "lon": 113.5662,
+        "lat": 22.1465,
+        "altM": 0.0
+      },
+      "buildingsCount": 739,
+      "landmarksCount": 52,
+      "landmarkBuildingsCount": 52,
+      "landmarkRatioPct": 7.04,
+      "unmodeledOver100mCount": 0
+    },
+    {
+      "id": "asia/china/macau/macau/coloane",
+      "district": "coloane",
+      "adcode": "820008",
+      "name": "圣方济各堂区（路环市区 · 黑沙海滩 · 叠石塘山）",
+      "nameEn": "São Francisco Xavier / Coloane Parish (Coloane Village · Hac Sa Beach · Alto de Coloane)",
+      "bounds": [
+        113.54,
+        22.1,
+        113.603,
+        22.15068
+      ],
+      "origin": {
+        "lon": 113.5645,
+        "lat": 22.123,
+        "altM": 0.0
+      },
+      "buildingsCount": 1221,
+      "landmarksCount": 82,
+      "landmarkBuildingsCount": 82,
+      "landmarkRatioPct": 6.72,
+      "unmodeledOver100mCount": 0
+    }
+  ]
+}

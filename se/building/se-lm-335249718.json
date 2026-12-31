@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-820004-se-lm-335249718",
+  "slug": "se-lm-335249718",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/macau/macau/se",
+  "adcode": "820004",
+  "name": "南成大廈 Edifício Nam Seng",
+  "nameEn": "Sé Parish Urban Landmark (335249718)",
+  "category": "cylindrical_tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.548132,
+    "lat": 22.192603,
+    "baseAltM": 21.11,
+    "yawDeg": 90.0,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      335249718
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "南成大廈 Edifício Nam Seng",
+    "officialNameEn": "Sé Parish Urban Landmark (335249718)",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 85.5,
+    "architecturalHeightM": 90.0,
+    "floors": 23,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "360° 外向法线校验圆柱渐收玻璃幕墙摩天楼（直径 34.5m × 高 90.0m，绝无单侧背向剔除空洞）",
+      "环形商业裙房 + 多道金属避难层环箍 + 折面玻璃塔冠与夜景环形光晕"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/335249718",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+      "https://www.skyscrapercenter.com/city/macau"
+    ],
+    "photoReferences": [
+      {
+        "title": "南成大廈 Edifício Nam Seng — Architectural & Footprint Verification (way/335249718)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+        "sourceUrl": "https://www.openstreetmap.org/way/335249718",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 南成大廈 Edifício Nam Seng at (113.54813°E, 22.19260°N), height 90.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "南成大廈 Edifício Nam Seng — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 南成大廈 Edifício Nam Seng.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/se-lm-335249718.glb",
+    "regionPath": "asia/china/macau/macau/se/landmarks/se-lm-335249718.glb",
+    "sha256": "8ac6cb135b1bed5125e80b7ce8f4c76f5d0de3a5e6e2d0c64f082e91db55e53d",
+    "bytes": 79940,
+    "vertices": 1328,
+    "triangles": 1832,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_sky",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Macau SAR Subagent",
+    "generator": "pipeline/city_builder_common.py (cylindrical_tower OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:21:16Z"
+  }
+}

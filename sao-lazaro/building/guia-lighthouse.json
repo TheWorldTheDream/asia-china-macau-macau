@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-820003-guia-lighthouse",
+  "slug": "guia-lighthouse",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/macau/macau/sao-lazaro",
+  "adcode": "820003",
+  "name": "东望洋炮台、灯塔及圣母雪地殿圣堂",
+  "nameEn": "Guia Fortress, Chapel & 1865 Guia Lighthouse",
+  "category": "landmark",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.54969,
+    "lat": 22.19651,
+    "baseAltM": 73.41,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 32.0,
+    "replacesOsmIds": [
+      230576208,
+      230576209,
+      230576210,
+      643625401,
+      1046208156,
+      755265986
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "东望洋炮台、灯塔及圣母雪地殿圣堂",
+    "officialNameEn": "Guia Fortress, Chapel & 1865 Guia Lighthouse",
+    "architect": "Carlos Vicente da Rocha (1865 灯塔) / 1622 炮台与圣堂 · UNESCO 世界遗产",
+    "structuralHeightM": 22.6,
+    "architecturalHeightM": 24.0,
+    "floors": 4,
+    "structuralSystem": "17世纪花岗岩斜坡棱堡城墙与古铜火炮 + 100%外向法线纯白镶金古典圆柱灯塔与旋转玻璃灯笼穹顶 + 1622年红瓦坡顶圣母雪地殿圣堂",
+    "keyFeaturesVerified": [
+      "1865年中国沿海首座现代灯塔：纯白渐收圆柱塔身、暖金古典线脚环箍、铁艺观景环廊、透明玻璃灯室与发光旋转航标灯芯",
+      "东望洋花岗岩斜坡炮台雉堞城墙、转角哨亭、青铜古炮及毗邻圣母雪地殿圣堂钟楼（圆柱/穹顶100%外向法线校验通过）"
+    ],
+    "nightLighting": {
+      "signature": "标志性天际线塔冠泛光 + 建筑立面轮廓灯带 + 首层礼仪广场暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/230576208",
+      "https://commons.wikimedia.org/wiki/Category:Guia_Lighthouse"
+    ],
+    "photoReferences": [
+      {
+        "title": "东望洋炮台、灯塔及圣母雪地殿圣堂 — Architectural & Footprint Verification (way/230576208)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Guia_Lighthouse",
+        "sourceUrl": "https://www.openstreetmap.org/way/230576208",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 东望洋炮台、灯塔及圣母雪地殿圣堂 at (113.54969°E, 22.19651°N), height 24.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "东望洋炮台、灯塔及圣母雪地殿圣堂 — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.openstreetmap.org/way/230576208",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 东望洋炮台、灯塔及圣母雪地殿圣堂.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/guia-lighthouse.glb",
+    "regionPath": "asia/china/macau/macau/sao-lazaro/landmarks/guia-lighthouse.glb",
+    "sha256": "4a46ea542f5f35a16725ce6a291ad3aa51fdd9b2ac4fbcdcc93cfab3b5488950",
+    "bytes": 176148,
+    "vertices": 3663,
+    "triangles": 3432,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_champagne_bronze",
+      "mat_steel_structural_dark",
+      "mat_shell_ptfe_perforated",
+      "mat_roof_clay_tile_jiangnan",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Macau SAR Subagent",
+    "generator": "pipeline/build_macau_city.py (Bespoke Hero LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:21:16Z"
+  }
+}

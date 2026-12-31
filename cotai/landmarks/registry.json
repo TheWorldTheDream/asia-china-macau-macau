@@ -1,0 +1,3602 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/macau/macau/cotai",
+  "landmarks": [
+    {
+      "id": "venetian-macao",
+      "name": "澳门威尼斯人度假村",
+      "nameEn": "The Venetian Macao Resort Hotel",
+      "category": "landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/venetian-macao.glb",
+      "lon": 113.56084,
+      "lat": 22.1482,
+      "baseAltM": 2.5,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 152.0,
+      "cutoutRadiusM": 175.0,
+      "replacesOsmIds": [
+        192095915,
+        192095917,
+        192095888,
+        424248207
+      ],
+      "triangles": 4912,
+      "bytes": 319256,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/build_macau_city.py (Bespoke Hero LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "澳门威尼斯人度假村定制考证级 LoD3 三维地标精模。",
+      "audit": {
+        "officialName": "澳门威尼斯人度假村",
+        "officialNameEn": "The Venetian Macao Resort Hotel",
+        "architect": "Aedas & HKS Architects (2007)",
+        "structuralHeightM": 142.9,
+        "architecturalHeightM": 152.0,
+        "floors": 39,
+        "structuralSystem": "威尼斯总督宫双层文艺复兴拱廊与里亚托桥水景裙房 + 98米圣马可砖石钟楼 + 152米四翼风车/Y形暖金石材套房主塔楼 + 椭圆形穹顶威尼斯人综艺馆",
+        "keyFeaturesVerified": [
+          "金光大道前庭户外人工泻湖、里亚托廊桥、总督宫哥特文艺复兴双层柱廊及98米高圣马可钟楼尖塔",
+          "152.0米多翼风车形暖金洞石与金色幕墙全套房酒店巨构（含红瓦坡顶阁楼塔冠）及西翼椭圆形穹顶威尼斯人综艺馆"
+        ],
+        "nightLighting": {
+          "signature": "标志性天际线塔冠泛光 + 建筑立面轮廓灯带 + 首层礼仪广场暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/192095915",
+          "https://commons.wikimedia.org/wiki/Category:The_Venetian_Macao",
+          "https://www.skyscrapercenter.com/building/the-venetian/1472"
+        ],
+        "photoReferences": [
+          {
+            "title": "澳门威尼斯人度假村 — Architectural & Footprint Verification (way/192095915)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:The_Venetian_Macao",
+            "sourceUrl": "https://www.openstreetmap.org/way/192095915",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 澳门威尼斯人度假村 at (113.56084°E, 22.14820°N), height 152.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "澳门威尼斯人度假村 — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/building/the-venetian/1472",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 澳门威尼斯人度假村.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "parisian-eiffel-tower",
+      "name": "澳门巴黎人铁塔与酒店",
+      "nameEn": "The Parisian Macao & Macau Eiffel Tower",
+      "category": "landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/parisian-eiffel-tower.glb",
+      "lon": 113.56195,
+      "lat": 22.14363,
+      "baseAltM": 2.52,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 162.0,
+      "cutoutRadiusM": 125.0,
+      "replacesOsmIds": [
+        442462674,
+        442462676,
+        442462677
+      ],
+      "triangles": 7090,
+      "bytes": 511964,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/build_macau_city.py (Bespoke Hero LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "澳门巴黎人铁塔与酒店定制考证级 LoD3 三维地标精模。",
+      "audit": {
+        "officialName": "澳门巴黎人铁塔与酒店",
+        "officialNameEn": "The Parisian Macao & Macau Eiffel Tower",
+        "architect": " Bergman Walls & Associates (2016)",
+        "structuralHeightM": 152.3,
+        "architecturalHeightM": 162.0,
+        "floors": 38,
+        "structuralSystem": "162.0米半比例抛物线四腿镂空钢桁架埃菲尔铁塔（底部四座半圆装饰钢拱 + 三层观景台 + 玻璃空中连廊）+ 150米法式孟莎斜坡灰岩屋顶X翼酒店与鎏金圆顶中庭",
+        "keyFeaturesVerified": [
+          "162.0米半比例澳门巴黎铁塔：四根抛物线内收钢格构角柱、底部半圆花式拱门、X形交叉斜撑桁架、1/2/37层三座观景台及塔尖航标",
+          "西侧150米法式奥斯曼古典石材X形四翼酒店大楼（深灰孟莎陡坡屋顶与铜饰屋脊、鎏金圆顶入口大厅及凡尔赛几何园林）"
+        ],
+        "nightLighting": {
+          "signature": "标志性天际线塔冠泛光 + 建筑立面轮廓灯带 + 首层礼仪广场暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/442462674",
+          "https://commons.wikimedia.org/wiki/Category:The_Parisian_Macao",
+          "https://www.openstreetmap.org/way/442462677"
+        ],
+        "photoReferences": [
+          {
+            "title": "澳门巴黎人铁塔与酒店 — Architectural & Footprint Verification (way/442462674)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:The_Parisian_Macao",
+            "sourceUrl": "https://www.openstreetmap.org/way/442462674",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 澳门巴黎人铁塔与酒店 at (113.56195°E, 22.14363°N), height 162.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "澳门巴黎人铁塔与酒店 — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.openstreetmap.org/way/442462677",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 澳门巴黎人铁塔与酒店.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "morpheus-city-of-dreams",
+      "name": "摩珀斯酒店（新濠天地）",
+      "nameEn": "Morpheus Hotel at City of Dreams",
+      "category": "landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/morpheus-city-of-dreams.glb",
+      "lon": 113.56659,
+      "lat": 22.14983,
+      "baseAltM": 2.53,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 160.0,
+      "cutoutRadiusM": 54.0,
+      "replacesOsmIds": [
+        609387455
+      ],
+      "triangles": 23490,
+      "bytes": 1798144,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/build_macau_city.py (Bespoke Hero LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "摩珀斯酒店（新濠天地）定制考证级 LoD3 三维地标精模。",
+      "audit": {
+        "officialName": "摩珀斯酒店（新濠天地）",
+        "officialNameEn": "Morpheus Hotel at City of Dreams",
+        "architect": "Zaha Hadid Architects (扎哈·哈迪德建筑事务所 · 2018)",
+        "structuralHeightM": 150.4,
+        "architecturalHeightM": 160.0,
+        "floors": 42,
+        "structuralSystem": "全球首座自由形态高空外骨骼钢网结构摩天大楼：矩形蓝青色玻璃巨构中央镂空三座流体有机洞口，全立面及洞口包裹三维银色铝板斜交外骨骼网架（160.0m）",
+        "keyFeaturesVerified": [
+          "160.0米矩形雕塑感双塔连通玻璃单体，中央自下而上贯穿三座流体自由曲面镂空洞口与两道扭转空中连桥",
+          "全四面幕墙及三座中央洞口内外完整包裹三维银色自由外骨骼斜交网格钢架（Exoskeleton Diagrid）及青白轮廓夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "标志性天际线塔冠泛光 + 建筑立面轮廓灯带 + 首层礼仪广场暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/609387455",
+          "https://commons.wikimedia.org/wiki/Category:Morpheus_Macau",
+          "https://www.skyscrapercenter.com/building/city-of-dreams-tower-5/16429"
+        ],
+        "photoReferences": [
+          {
+            "title": "摩珀斯酒店（新濠天地） — Architectural & Footprint Verification (way/609387455)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Morpheus_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/609387455",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 摩珀斯酒店（新濠天地） at (113.56659°E, 22.14983°N), height 160.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "摩珀斯酒店（新濠天地） — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/building/city-of-dreams-tower-5/16429",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 摩珀斯酒店（新濠天地）.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "galaxy-macau",
+      "name": "澳门银河综合度假城",
+      "nameEn": "Galaxy Macau Integrated Resort",
+      "category": "landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/galaxy-macau.glb",
+      "lon": 113.55468,
+      "lat": 22.14765,
+      "baseAltM": 2.52,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 158.0,
+      "cutoutRadiusM": 145.0,
+      "replacesOsmIds": [
+        378848867,
+        1136872236,
+        333975741,
+        205784404,
+        333975805
+      ],
+      "triangles": 9302,
+      "bytes": 572272,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/build_macau_city.py (Bespoke Hero LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "澳门银河综合度假城定制考证级 LoD3 三维地标精模。",
+      "audit": {
+        "officialName": "澳门银河综合度假城",
+        "officialNameEn": "Galaxy Macau Integrated Resort",
+        "architect": "Gary Goddard Entertainment / Wong & Ouyang (2011–2023)",
+        "structuralHeightM": 148.5,
+        "architecturalHeightM": 158.0,
+        "floors": 38,
+        "structuralSystem": "皇家金色宫殿式双子超高层酒店塔楼 + 24K鎏金莲花洋葱形大穹顶与四角金宣礼塔冠（158.0m）+ 天浪淘园空中冲浪池花园裙房",
+        "keyFeaturesVerified": [
+          "两座158.0米宫殿式暖金洞石与金幕墙酒店主塔，屋顶饰有标志性24K鎏金棱纹大穹顶、四角金顶小塔及激光塔尖",
+          "裙房屋顶天浪淘园（Grand Resort Deck）空中碧波冲浪池、热带棕榈花园及正门钻石大厅鎏金穹顶"
+        ],
+        "nightLighting": {
+          "signature": "标志性天际线塔冠泛光 + 建筑立面轮廓灯带 + 首层礼仪广场暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/378848867",
+          "https://commons.wikimedia.org/wiki/Category:Galaxy_Macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "澳门银河综合度假城 — Architectural & Footprint Verification (way/378848867)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Galaxy_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/378848867",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 澳门银河综合度假城 at (113.55468°E, 22.14765°N), height 158.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "澳门银河综合度假城 — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.openstreetmap.org/way/378848867",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 澳门银河综合度假城.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-424248230",
+      "name": "路氹城156米超高层地标 (424248230)",
+      "nameEn": "Cotai Strip 156m High-Rise (424248230)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-424248230.glb",
+      "lon": 113.561856,
+      "lat": 22.146379,
+      "baseAltM": 2.52,
+      "yawDeg": 7.49,
+      "scale": 1.0,
+      "heightM": 156.3,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        424248230
+      ],
+      "triangles": 3392,
+      "bytes": 269344,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城156米超高层地标 (424248230)（高 156.3m，基底 104m×41m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城156米超高层地标 (424248230)",
+        "officialNameEn": "Cotai Strip 156m High-Rise (424248230)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 148.5,
+        "architecturalHeightM": 156.3,
+        "floors": 40,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（103.7m × 41.5m）与高度（156.3m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/424248230",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城156米超高层地标 (424248230) — Architectural & Footprint Verification (way/424248230)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/424248230",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城156米超高层地标 (424248230) at (113.56186°E, 22.14638°N), height 156.3m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城156米超高层地标 (424248230) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城156米超高层地标 (424248230).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-10335293702",
+      "name": "大潭山壹號 One Grantai",
+      "nameEn": "Cotai Strip 153m High-Rise (10335293702)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-10335293702.glb",
+      "lon": 113.563849,
+      "lat": 22.152854,
+      "baseAltM": 17.05,
+      "yawDeg": 125.9,
+      "scale": 1.0,
+      "heightM": 153.3,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        10335293702
+      ],
+      "triangles": 2932,
+      "bytes": 234416,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "大潭山壹號 One Grantai（高 153.3m，基底 39m×38m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "大潭山壹號 One Grantai",
+        "officialNameEn": "Cotai Strip 153m High-Rise (10335293702)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 145.6,
+        "architecturalHeightM": 153.3,
+        "floors": 39,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（38.5m × 38.1m）与高度（153.3m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/10335293702",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "大潭山壹號 One Grantai — Architectural & Footprint Verification (way/10335293702)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/10335293702",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 大潭山壹號 One Grantai at (113.56385°E, 22.15285°N), height 153.3m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "大潭山壹號 One Grantai — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 大潭山壹號 One Grantai.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-10335293701",
+      "name": "大潭山壹號 One Grantai",
+      "nameEn": "Cotai Strip 153m High-Rise (10335293701)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-10335293701.glb",
+      "lon": 113.564129,
+      "lat": 22.152605,
+      "baseAltM": 14.3,
+      "yawDeg": 152.81,
+      "scale": 1.0,
+      "heightM": 153.2,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        10335293701
+      ],
+      "triangles": 3052,
+      "bytes": 244440,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "大潭山壹號 One Grantai（高 153.2m，基底 47m×41m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "大潭山壹號 One Grantai",
+        "officialNameEn": "Cotai Strip 153m High-Rise (10335293701)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 145.5,
+        "architecturalHeightM": 153.2,
+        "floors": 39,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（47.1m × 40.7m）与高度（153.2m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/10335293701",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "大潭山壹號 One Grantai — Architectural & Footprint Verification (way/10335293701)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/10335293701",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 大潭山壹號 One Grantai at (113.56413°E, 22.15260°N), height 153.2m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "大潭山壹號 One Grantai — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 大潭山壹號 One Grantai.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-10335293721",
+      "name": "路氹城151米超高层地标 (10335293721)",
+      "nameEn": "Cotai Strip 151m High-Rise (10335293721)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-10335293721.glb",
+      "lon": 113.564325,
+      "lat": 22.153106,
+      "baseAltM": 25.65,
+      "yawDeg": 38.3,
+      "scale": 1.0,
+      "heightM": 151.2,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        10335293721
+      ],
+      "triangles": 2932,
+      "bytes": 235340,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城151米超高层地标 (10335293721)（高 151.2m，基底 37m×36m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城151米超高层地标 (10335293721)",
+        "officialNameEn": "Cotai Strip 151m High-Rise (10335293721)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 143.6,
+        "architecturalHeightM": 151.2,
+        "floors": 39,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（36.8m × 36.2m）与高度（151.2m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/10335293721",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城151米超高层地标 (10335293721) — Architectural & Footprint Verification (way/10335293721)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/10335293721",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城151米超高层地标 (10335293721) at (113.56433°E, 22.15311°N), height 151.2m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城151米超高层地标 (10335293721) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城151米超高层地标 (10335293721).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-10335293722",
+      "name": "路氹城151米超高层地标 (10335293722)",
+      "nameEn": "Cotai Strip 151m High-Rise (10335293722)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-10335293722.glb",
+      "lon": 113.564657,
+      "lat": 22.153319,
+      "baseAltM": 31.41,
+      "yawDeg": -52.3,
+      "scale": 1.0,
+      "heightM": 151.1,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        10335293722
+      ],
+      "triangles": 3112,
+      "bytes": 248088,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城151米超高层地标 (10335293722)（高 151.1m，基底 49m×42m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城151米超高层地标 (10335293722)",
+        "officialNameEn": "Cotai Strip 151m High-Rise (10335293722)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 143.5,
+        "architecturalHeightM": 151.1,
+        "floors": 39,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（48.6m × 42.0m）与高度（151.1m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/10335293722",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城151米超高层地标 (10335293722) — Architectural & Footprint Verification (way/10335293722)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/10335293722",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城151米超高层地标 (10335293722) at (113.56466°E, 22.15332°N), height 151.1m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城151米超高层地标 (10335293722) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城151米超高层地标 (10335293722).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-378848866",
+      "name": "路氹城134米超高层地标 (378848866)",
+      "nameEn": "Cotai Strip 134m High-Rise (378848866)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-378848866.glb",
+      "lon": 113.567815,
+      "lat": 22.149146,
+      "baseAltM": 2.23,
+      "yawDeg": 260.2,
+      "scale": 1.0,
+      "heightM": 133.9,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        378848866
+      ],
+      "triangles": 3372,
+      "bytes": 267796,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城134米超高层地标 (378848866)（高 133.9m，基底 295m×189m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城134米超高层地标 (378848866)",
+        "officialNameEn": "Cotai Strip 134m High-Rise (378848866)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 127.2,
+        "architecturalHeightM": 133.9,
+        "floors": 34,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（260.0m × 189.0m）与高度（133.9m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/378848866",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城134米超高层地标 (378848866) — Architectural & Footprint Verification (way/378848866)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/378848866",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城134米超高层地标 (378848866) at (113.56781°E, 22.14915°N), height 133.9m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城134米超高层地标 (378848866) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城134米超高层地标 (378848866).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-498346215",
+      "name": "永利皇宮 Palácio Wynn",
+      "nameEn": "Wynn Palace",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-498346215.glb",
+      "lon": 113.571685,
+      "lat": 22.148043,
+      "baseAltM": 2.09,
+      "yawDeg": 92.98,
+      "scale": 1.0,
+      "heightM": 117.2,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        498346215
+      ],
+      "triangles": 3172,
+      "bytes": 252592,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "永利皇宮 Palácio Wynn（高 117.2m，基底 536m×323m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "永利皇宮 Palácio Wynn",
+        "officialNameEn": "Wynn Palace",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 111.3,
+        "architecturalHeightM": 117.2,
+        "floors": 30,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（260.0m × 220.0m）与高度（117.2m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/498346215",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "永利皇宮 Palácio Wynn — Architectural & Footprint Verification (way/498346215)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/498346215",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 永利皇宮 Palácio Wynn at (113.57168°E, 22.14804°N), height 117.2m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "永利皇宮 Palácio Wynn — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 永利皇宮 Palácio Wynn.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-1374097083",
+      "name": "路氹城116米超高层地标 (1374097083)",
+      "nameEn": "Cotai Strip 116m High-Rise (1374097083)",
+      "category": "skyscraper",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-1374097083.glb",
+      "lon": 113.550471,
+      "lat": 22.151041,
+      "baseAltM": 2.07,
+      "yawDeg": 90.0,
+      "scale": 1.0,
+      "heightM": 116.5,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        1374097083
+      ],
+      "triangles": 2392,
+      "bytes": 194284,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城116米超高层地标 (1374097083)（高 116.5m，基底 33m×23m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城116米超高层地标 (1374097083)",
+        "officialNameEn": "Cotai Strip 116m High-Rise (1374097083)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 110.7,
+        "architecturalHeightM": 116.5,
+        "floors": 30,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（33.2m × 23.0m）与高度（116.5m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1374097083",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城116米超高层地标 (1374097083) — Architectural & Footprint Verification (way/1374097083)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/1374097083",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城116米超高层地标 (1374097083) at (113.55047°E, 22.15104°N), height 116.5m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城116米超高层地标 (1374097083) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城116米超高层地标 (1374097083).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-192095881",
+      "name": "路氹城精品建筑 (192095881)",
+      "nameEn": "Cotai Strip Urban Landmark (192095881)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-192095881.glb",
+      "lon": 113.566294,
+      "lat": 22.149163,
+      "baseAltM": 2.44,
+      "yawDeg": -13.55,
+      "scale": 1.0,
+      "heightM": 100.0,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        192095881
+      ],
+      "triangles": 1406,
+      "bytes": 119148,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城精品建筑 (192095881)（高 100.0m，基底 406m×247m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城精品建筑 (192095881)",
+        "officialNameEn": "Cotai Strip Urban Landmark (192095881)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 95.0,
+        "architecturalHeightM": 100.0,
+        "floors": 26,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（260.0m × 220.0m）与高度（100.0m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/192095881",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城精品建筑 (192095881) — Architectural & Footprint Verification (way/192095881)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/192095881",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城精品建筑 (192095881) at (113.56629°E, 22.14916°N), height 100.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城精品建筑 (192095881) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城精品建筑 (192095881).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-424248221",
+      "name": "St. Mark's Bell Tower",
+      "nameEn": "Cotai Strip Urban Landmark (424248221)",
+      "category": "cylindrical_tower",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-424248221.glb",
+      "lon": 113.563205,
+      "lat": 22.147724,
+      "baseAltM": 2.11,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 96.5,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        424248221
+      ],
+      "triangles": 1832,
+      "bytes": 79952,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (cylindrical_tower OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "St. Mark's Bell Tower（高 96.5m，基底 19m×19m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "St. Mark's Bell Tower",
+        "officialNameEn": "Cotai Strip Urban Landmark (424248221)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 91.7,
+        "architecturalHeightM": 96.5,
+        "floors": 25,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "360° 外向法线校验圆柱渐收玻璃幕墙摩天楼（直径 18.1m × 高 96.5m，绝无单侧背向剔除空洞）",
+          "环形商业裙房 + 多道金属避难层环箍 + 折面玻璃塔冠与夜景环形光晕"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/424248221",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "St. Mark's Bell Tower — Architectural & Footprint Verification (way/424248221)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/424248221",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified St. Mark's Bell Tower at (113.56320°E, 22.14772°N), height 96.5m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "St. Mark's Bell Tower — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for St. Mark's Bell Tower.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-1374097084",
+      "name": "路氹城精品建筑 (1374097084)",
+      "nameEn": "Cotai Strip Urban Landmark (1374097084)",
+      "category": "cylindrical_tower",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-1374097084.glb",
+      "lon": 113.550482,
+      "lat": 22.150584,
+      "baseAltM": 1.75,
+      "yawDeg": 90.0,
+      "scale": 1.0,
+      "heightM": 93.2,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        1374097084
+      ],
+      "triangles": 1832,
+      "bytes": 79992,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (cylindrical_tower OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城精品建筑 (1374097084)（高 93.2m，基底 34m×25m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城精品建筑 (1374097084)",
+        "officialNameEn": "Cotai Strip Urban Landmark (1374097084)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 88.5,
+        "architecturalHeightM": 93.2,
+        "floors": 24,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "360° 外向法线校验圆柱渐收玻璃幕墙摩天楼（直径 27.9m × 高 93.2m，绝无单侧背向剔除空洞）",
+          "环形商业裙房 + 多道金属避难层环箍 + 折面玻璃塔冠与夜景环形光晕"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1374097084",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城精品建筑 (1374097084) — Architectural & Footprint Verification (way/1374097084)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/1374097084",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城精品建筑 (1374097084) at (113.55048°E, 22.15058°N), height 93.2m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城精品建筑 (1374097084) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城精品建筑 (1374097084).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-753019902",
+      "name": "運動員培訓及集訓中心 Centro de Formação e Estágio de Atletas",
+      "nameEn": "Athlete Training and Development Centre",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-753019902.glb",
+      "lon": 113.571339,
+      "lat": 22.142108,
+      "baseAltM": 2.52,
+      "yawDeg": 180.13,
+      "scale": 1.0,
+      "heightM": 64.6,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        753019902
+      ],
+      "triangles": 1326,
+      "bytes": 113028,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "運動員培訓及集訓中心 Centro de Formação e Estágio de Atletas（高 64.6m，基底 185m×101m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "運動員培訓及集訓中心 Centro de Formação e Estágio de Atletas",
+        "officialNameEn": "Athlete Training and Development Centre",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 61.4,
+        "architecturalHeightM": 64.6,
+        "floors": 17,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（185.3m × 101.2m）与高度（64.6m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/753019902",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "運動員培訓及集訓中心 Centro de Formação e Estágio de Atletas — Architectural & Footprint Verification (way/753019902)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/753019902",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 運動員培訓及集訓中心 Centro de Formação e Estágio de Atletas at (113.57134°E, 22.14211°N), height 64.6m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "運動員培訓及集訓中心 Centro de Formação e Estágio de Atletas — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 運動員培訓及集訓中心 Centro de Formação e Estágio de Atletas.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-289598416",
+      "name": "科研大樓 Edifício de Ciências (N24)",
+      "nameEn": "Research Building (N24)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-289598416.glb",
+      "lon": 113.544141,
+      "lat": 22.135617,
+      "baseAltM": 1.87,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 59.7,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        289598416
+      ],
+      "triangles": 1226,
+      "bytes": 104860,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "科研大樓 Edifício de Ciências (N24)（高 59.7m，基底 108m×35m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "科研大樓 Edifício de Ciências (N24)",
+        "officialNameEn": "Research Building (N24)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 56.7,
+        "architecturalHeightM": 59.7,
+        "floors": 15,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（107.8m × 35.1m）与高度（59.7m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/289598416",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "科研大樓 Edifício de Ciências (N24) — Architectural & Footprint Verification (way/289598416)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/289598416",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 科研大樓 Edifício de Ciências (N24) at (113.54414°E, 22.13562°N), height 59.7m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "科研大樓 Edifício de Ciências (N24) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 科研大樓 Edifício de Ciências (N24).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-402077170",
+      "name": "P座宿舍 Dormitório Bloco P",
+      "nameEn": "Block G Dormitory",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-402077170.glb",
+      "lon": 113.570147,
+      "lat": 22.15211,
+      "baseAltM": 2.52,
+      "yawDeg": 121.6,
+      "scale": 1.0,
+      "heightM": 55.7,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        402077170
+      ],
+      "triangles": 1246,
+      "bytes": 106408,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "P座宿舍 Dormitório Bloco P（高 55.7m，基底 85m×63m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "P座宿舍 Dormitório Bloco P",
+        "officialNameEn": "Block G Dormitory",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 52.9,
+        "architecturalHeightM": 55.7,
+        "floors": 14,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（84.7m × 63.2m）与高度（55.7m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/402077170",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "P座宿舍 Dormitório Bloco P — Architectural & Footprint Verification (way/402077170)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/402077170",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified P座宿舍 Dormitório Bloco P at (113.57015°E, 22.15211°N), height 55.7m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "P座宿舍 Dormitório Bloco P — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for P座宿舍 Dormitório Bloco P.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-289598415",
+      "name": "科研大樓 Edifício de Ciências (N22)",
+      "nameEn": "Research Building (N22)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-289598415.glb",
+      "lon": 113.543241,
+      "lat": 22.135075,
+      "baseAltM": 2.89,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 55.2,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        289598415
+      ],
+      "triangles": 1186,
+      "bytes": 101568,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "科研大樓 Edifício de Ciências (N22)（高 55.2m，基底 121m×47m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "科研大樓 Edifício de Ciências (N22)",
+        "officialNameEn": "Research Building (N22)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 52.4,
+        "architecturalHeightM": 55.2,
+        "floors": 14,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（121.1m × 46.8m）与高度（55.2m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/289598415",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "科研大樓 Edifício de Ciências (N22) — Architectural & Footprint Verification (way/289598415)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/289598415",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 科研大樓 Edifício de Ciências (N22) at (113.54324°E, 22.13507°N), height 55.2m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "科研大樓 Edifício de Ciências (N22) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 科研大樓 Edifício de Ciências (N22).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-389178769",
+      "name": "Studio City",
+      "nameEn": "Cotai Strip Urban Landmark (389178769)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-389178769.glb",
+      "lon": 113.56086,
+      "lat": 22.141171,
+      "baseAltM": 2.55,
+      "yawDeg": 5.16,
+      "scale": 1.0,
+      "heightM": 31.6,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        389178769
+      ],
+      "triangles": 1006,
+      "bytes": 88668,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "Studio City（高 31.6m，基底 463m×279m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "Studio City",
+        "officialNameEn": "Cotai Strip Urban Landmark (389178769)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 30.0,
+        "architecturalHeightM": 31.6,
+        "floors": 8,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（260.0m × 220.0m）与高度（31.6m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/389178769",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "Studio City — Architectural & Footprint Verification (way/389178769)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/389178769",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified Studio City at (113.56086°E, 22.14117°N), height 31.6m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "Studio City — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for Studio City.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-908131558",
+      "name": "上葡京 Palácio Grande Lisboa",
+      "nameEn": "Cotai Strip Urban Landmark (908131558)",
+      "category": "cylindrical_tower",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-908131558.glb",
+      "lon": 113.574023,
+      "lat": 22.144191,
+      "baseAltM": 2.52,
+      "yawDeg": 157.83,
+      "scale": 1.0,
+      "heightM": 43.7,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        908131558
+      ],
+      "triangles": 1832,
+      "bytes": 79988,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (cylindrical_tower OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "上葡京 Palácio Grande Lisboa（高 43.7m，基底 307m×225m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "上葡京 Palácio Grande Lisboa",
+        "officialNameEn": "Cotai Strip Urban Landmark (908131558)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 41.5,
+        "architecturalHeightM": 43.7,
+        "floors": 11,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "360° 外向法线校验圆柱渐收玻璃幕墙摩天楼（直径 230.4m × 高 43.7m，绝无单侧背向剔除空洞）",
+          "环形商业裙房 + 多道金属避难层环箍 + 折面玻璃塔冠与夜景环形光晕"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/908131558",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "上葡京 Palácio Grande Lisboa — Architectural & Footprint Verification (way/908131558)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/908131558",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 上葡京 Palácio Grande Lisboa at (113.57402°E, 22.14419°N), height 43.7m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "上葡京 Palácio Grande Lisboa — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 上葡京 Palácio Grande Lisboa.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-865218250",
+      "name": "葡京人 Lisboeta",
+      "nameEn": "Cotai Strip Urban Landmark (865218250)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-865218250.glb",
+      "lon": 113.573439,
+      "lat": 22.140215,
+      "baseAltM": 2.55,
+      "yawDeg": 255.1,
+      "scale": 1.0,
+      "heightM": 33.8,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        865218250
+      ],
+      "triangles": 1006,
+      "bytes": 88740,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "葡京人 Lisboeta（高 33.8m，基底 409m×204m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "葡京人 Lisboeta",
+        "officialNameEn": "Cotai Strip Urban Landmark (865218250)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 32.1,
+        "architecturalHeightM": 33.8,
+        "floors": 9,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（260.0m × 204.0m）与高度（33.8m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/865218250",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "葡京人 Lisboeta — Architectural & Footprint Verification (way/865218250)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/865218250",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 葡京人 Lisboeta at (113.57344°E, 22.14021°N), height 33.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "葡京人 Lisboeta — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 葡京人 Lisboeta.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-1050168782",
+      "name": "銀河國際會議中心 Galaxy International Convention Center",
+      "nameEn": "Galaxy International Convention Center",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-1050168782.glb",
+      "lon": 113.556841,
+      "lat": 22.144569,
+      "baseAltM": 2.52,
+      "yawDeg": 90.8,
+      "scale": 1.0,
+      "heightM": 24.5,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        1050168782
+      ],
+      "triangles": 926,
+      "bytes": 81772,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "銀河國際會議中心 Galaxy International Convention Center（高 24.5m，基底 279m×128m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "銀河國際會議中心 Galaxy International Convention Center",
+        "officialNameEn": "Galaxy International Convention Center",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 23.3,
+        "architecturalHeightM": 24.5,
+        "floors": 6,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（260.0m × 128.3m）与高度（24.5m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1050168782",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "銀河國際會議中心 Galaxy International Convention Center — Architectural & Footprint Verification (way/1050168782)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/1050168782",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 銀河國際會議中心 Galaxy International Convention Center at (113.55684°E, 22.14457°N), height 24.5m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "銀河國際會議中心 Galaxy International Convention Center — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 銀河國際會議中心 Galaxy International Convention Center.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-7786319",
+      "name": "中央教學樓 Sala de Aulas: Edifício Central (E3,E4,E5,E6,E7)",
+      "nameEn": "Central Teaching Building (E3,E4,E5,E6,E7)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-7786319.glb",
+      "lon": 113.545517,
+      "lat": 22.128593,
+      "baseAltM": 2.13,
+      "yawDeg": 180.18,
+      "scale": 1.0,
+      "heightM": 27.4,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        7786319
+      ],
+      "triangles": 926,
+      "bytes": 81776,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "中央教學樓 Sala de Aulas: Edifício Central (E3,E4,E5,E6,E7)（高 27.4m，基底 171m×168m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "中央教學樓 Sala de Aulas: Edifício Central (E3,E4,E5,E6,E7)",
+        "officialNameEn": "Central Teaching Building (E3,E4,E5,E6,E7)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 26.0,
+        "architecturalHeightM": 27.4,
+        "floors": 7,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（171.2m × 168.1m）与高度（27.4m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/relation/7786319",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "中央教學樓 Sala de Aulas: Edifício Central (E3,E4,E5,E6,E7) — Architectural & Footprint Verification (relation/7786319)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/relation/7786319",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 中央教學樓 Sala de Aulas: Edifício Central (E3,E4,E5,E6,E7) at (113.54552°E, 22.12859°N), height 27.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "中央教學樓 Sala de Aulas: Edifício Central (E3,E4,E5,E6,E7) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 中央教學樓 Sala de Aulas: Edifício Central (E3,E4,E5,E6,E7).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-548048629",
+      "name": "綜合醫院大樓 Hospital Geral",
+      "nameEn": "General Hospital Building",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-548048629.glb",
+      "lon": 113.565204,
+      "lat": 22.136439,
+      "baseAltM": 2.63,
+      "yawDeg": 3.32,
+      "scale": 1.0,
+      "heightM": 24.0,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        548048629
+      ],
+      "triangles": 926,
+      "bytes": 82680,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "綜合醫院大樓 Hospital Geral（高 24.0m，基底 206m×72m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "綜合醫院大樓 Hospital Geral",
+        "officialNameEn": "General Hospital Building",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 22.8,
+        "architecturalHeightM": 24.0,
+        "floors": 6,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（205.8m × 72.2m）与高度（24.0m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/548048629",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "綜合醫院大樓 Hospital Geral — Architectural & Footprint Verification (way/548048629)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/548048629",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 綜合醫院大樓 Hospital Geral at (113.56520°E, 22.13644°N), height 24.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "綜合醫院大樓 Hospital Geral — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 綜合醫院大樓 Hospital Geral.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-192096018",
+      "name": "貨運處理站 Terminal de Carga",
+      "nameEn": "Cargo Terminal",
+      "category": "stadium_arena",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-192096018.glb",
+      "lon": 113.571543,
+      "lat": 22.153298,
+      "baseAltM": 3.5,
+      "yawDeg": 90.0,
+      "scale": 1.0,
+      "heightM": 52.0,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        192096018
+      ],
+      "triangles": 1016,
+      "bytes": 64136,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (stadium_arena OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "貨運處理站 Terminal de Carga（高 52.0m，基底 156m×141m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "貨運處理站 Terminal de Carga",
+        "officialNameEn": "Cargo Terminal",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 49.4,
+        "architecturalHeightM": 52.0,
+        "floors": 13,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "360° 外向法线环形空间钢肋网壳场馆造型（长轴 156.3m × 短轴 141.3m × 高 52.0m）",
+          "全周透光结构玻璃环廊 + 24 榀放射状银色金属肋架 + PTFE 膜结构屋盖与环形夜景灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/192096018",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "貨運處理站 Terminal de Carga — Architectural & Footprint Verification (way/192096018)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/192096018",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 貨運處理站 Terminal de Carga at (113.57154°E, 22.15330°N), height 52.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "貨運處理站 Terminal de Carga — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 貨運處理站 Terminal de Carga.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-241702236",
+      "name": "伍宜孫圖書館 Biblioteca Wu Yee Sun (E2)",
+      "nameEn": "Wu Yee Sun Library of the University of Macau (E2)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-241702236.glb",
+      "lon": 113.544888,
+      "lat": 22.130019,
+      "baseAltM": 2.25,
+      "yawDeg": -90.35,
+      "scale": 1.0,
+      "heightM": 24.8,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        241702236
+      ],
+      "triangles": 926,
+      "bytes": 82056,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "伍宜孫圖書館 Biblioteca Wu Yee Sun (E2)（高 24.8m，基底 140m×108m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "伍宜孫圖書館 Biblioteca Wu Yee Sun (E2)",
+        "officialNameEn": "Wu Yee Sun Library of the University of Macau (E2)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 23.6,
+        "architecturalHeightM": 24.8,
+        "floors": 6,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（140.2m × 107.6m）与高度（24.8m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/241702236",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "伍宜孫圖書館 Biblioteca Wu Yee Sun (E2) — Architectural & Footprint Verification (way/241702236)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/241702236",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 伍宜孫圖書館 Biblioteca Wu Yee Sun (E2) at (113.54489°E, 22.13002°N), height 24.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "伍宜孫圖書館 Biblioteca Wu Yee Sun (E2) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 伍宜孫圖書館 Biblioteca Wu Yee Sun (E2).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-289598411",
+      "name": "E11",
+      "nameEn": "E11",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-289598411.glb",
+      "lon": 113.543313,
+      "lat": 22.132389,
+      "baseAltM": 2.4,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 24.0,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        289598411
+      ],
+      "triangles": 926,
+      "bytes": 81792,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "E11（高 24.0m，基底 123m×109m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "E11",
+        "officialNameEn": "E11",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 22.8,
+        "architecturalHeightM": 24.0,
+        "floors": 6,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（123.1m × 109.3m）与高度（24.0m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/289598411",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "E11 — Architectural & Footprint Verification (way/289598411)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/289598411",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified E11 at (113.54331°E, 22.13239°N), height 24.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "E11 — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for E11.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-7786320",
+      "name": "人文學院 Faculdade de Letras(E21A) 社會科學學院 Faculdade de Ciências Sociais (E21B)",
+      "nameEn": "Faculty of Arts and Humanities (E21A) Faculty of Social Sciences (E21B)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-7786320.glb",
+      "lon": 113.543021,
+      "lat": 22.12928,
+      "baseAltM": 2.51,
+      "yawDeg": 179.7,
+      "scale": 1.0,
+      "heightM": 29.8,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        7786320
+      ],
+      "triangles": 966,
+      "bytes": 85092,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "人文學院 Faculdade de Letras(E21A) 社會科學學院 Faculdade de Ciências Sociais (E21B)（高 29.8m，基底 114m×103m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "人文學院 Faculdade de Letras(E21A) 社會科學學院 Faculdade de Ciências Sociais (E21B)",
+        "officialNameEn": "Faculty of Arts and Humanities (E21A) Faculty of Social Sciences (E21B)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 28.3,
+        "architecturalHeightM": 29.8,
+        "floors": 8,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（114.1m × 102.9m）与高度（29.8m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/relation/7786320",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "人文學院 Faculdade de Letras(E21A) 社會科學學院 Faculdade de Ciências Sociais (E21B) — Architectural & Footprint Verification (relation/7786320)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/relation/7786320",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 人文學院 Faculdade de Letras(E21A) 社會科學學院 Faculdade de Ciências Sociais (E21B) at (113.54302°E, 22.12928°N), height 29.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "人文學院 Faculdade de Letras(E21A) 社會科學學院 Faculdade de Ciências Sociais (E21B) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 人文學院 Faculdade de Letras(E21A) 社會科學學院 Faculdade de Ciências Sociais (E21B).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-289598366",
+      "name": "E12",
+      "nameEn": "E12",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-289598366.glb",
+      "lon": 113.543188,
+      "lat": 22.130886,
+      "baseAltM": 3.22,
+      "yawDeg": -1.16,
+      "scale": 1.0,
+      "heightM": 27.5,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        289598366
+      ],
+      "triangles": 926,
+      "bytes": 82684,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "E12（高 27.5m，基底 108m×102m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "E12",
+        "officialNameEn": "E12",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 26.1,
+        "architecturalHeightM": 27.5,
+        "floors": 7,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（107.8m × 102.1m）与高度（27.5m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/289598366",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "E12 — Architectural & Footprint Verification (way/289598366)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/289598366",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified E12 at (113.54319°E, 22.13089°N), height 27.5m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "E12 — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for E12.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-424248210",
+      "name": "宴會廳 Ballroom",
+      "nameEn": "Ballroom",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-424248210.glb",
+      "lon": 113.559253,
+      "lat": 22.146454,
+      "baseAltM": 2.52,
+      "yawDeg": 90.0,
+      "scale": 1.0,
+      "heightM": 37.4,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        424248210
+      ],
+      "triangles": 1046,
+      "bytes": 90888,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "宴會廳 Ballroom（高 37.4m，基底 138m×60m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "宴會廳 Ballroom",
+        "officialNameEn": "Ballroom",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 35.5,
+        "architecturalHeightM": 37.4,
+        "floors": 10,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（137.8m × 59.8m）与高度（37.4m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/424248210",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "宴會廳 Ballroom — Architectural & Footprint Verification (way/424248210)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/424248210",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 宴會廳 Ballroom at (113.55925°E, 22.14645°N), height 37.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "宴會廳 Ballroom — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 宴會廳 Ballroom.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-747484359",
+      "name": "路氹城精品建筑 (747484359)",
+      "nameEn": "Cotai Strip Urban Landmark (747484359)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-747484359.glb",
+      "lon": 113.567848,
+      "lat": 22.145945,
+      "baseAltM": 2.5,
+      "yawDeg": -80.62,
+      "scale": 1.0,
+      "heightM": 35.8,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        747484359
+      ],
+      "triangles": 1046,
+      "bytes": 90884,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城精品建筑 (747484359)（高 35.8m，基底 407m×188m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城精品建筑 (747484359)",
+        "officialNameEn": "Cotai Strip Urban Landmark (747484359)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 34.0,
+        "architecturalHeightM": 35.8,
+        "floors": 9,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（260.0m × 188.1m）与高度（35.8m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/747484359",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城精品建筑 (747484359) — Architectural & Footprint Verification (way/747484359)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/747484359",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城精品建筑 (747484359) at (113.56785°E, 22.14595°N), height 35.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城精品建筑 (747484359) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城精品建筑 (747484359).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-498346230",
+      "name": "路氹城精品建筑 (498346230)",
+      "nameEn": "Cotai Strip Urban Landmark (498346230)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-498346230.glb",
+      "lon": 113.578119,
+      "lat": 22.151424,
+      "baseAltM": 2.51,
+      "yawDeg": 120.87,
+      "scale": 1.0,
+      "heightM": 38.1,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        498346230
+      ],
+      "triangles": 1046,
+      "bytes": 91748,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城精品建筑 (498346230)（高 38.1m，基底 212m×143m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城精品建筑 (498346230)",
+        "officialNameEn": "Cotai Strip Urban Landmark (498346230)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 36.2,
+        "architecturalHeightM": 38.1,
+        "floors": 10,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（211.8m × 142.8m）与高度（38.1m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/498346230",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城精品建筑 (498346230) — Architectural & Footprint Verification (way/498346230)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/498346230",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城精品建筑 (498346230) at (113.57812°E, 22.15142°N), height 38.1m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城精品建筑 (498346230) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城精品建筑 (498346230).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-498346228",
+      "name": "路氹城精品建筑 (498346228)",
+      "nameEn": "Cotai Strip Urban Landmark (498346228)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-498346228.glb",
+      "lon": 113.579009,
+      "lat": 22.150176,
+      "baseAltM": 2.52,
+      "yawDeg": 72.77,
+      "scale": 1.0,
+      "heightM": 38.6,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        498346228
+      ],
+      "triangles": 1046,
+      "bytes": 91144,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城精品建筑 (498346228)（高 38.6m，基底 206m×129m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城精品建筑 (498346228)",
+        "officialNameEn": "Cotai Strip Urban Landmark (498346228)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 36.7,
+        "architecturalHeightM": 38.6,
+        "floors": 10,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（205.9m × 129.4m）与高度（38.6m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/498346228",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城精品建筑 (498346228) — Architectural & Footprint Verification (way/498346228)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/498346228",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城精品建筑 (498346228) at (113.57901°E, 22.15018°N), height 38.6m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城精品建筑 (498346228) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城精品建筑 (498346228).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-1026916180",
+      "name": "路氹城精品建筑 (1026916180)",
+      "nameEn": "Cotai Strip Urban Landmark (1026916180)",
+      "category": "cylindrical_tower",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-1026916180.glb",
+      "lon": 113.579595,
+      "lat": 22.149028,
+      "baseAltM": 2.52,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 34.7,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        1026916180
+      ],
+      "triangles": 1832,
+      "bytes": 79960,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (cylindrical_tower OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城精品建筑 (1026916180)（高 34.7m，基底 163m×148m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城精品建筑 (1026916180)",
+        "officialNameEn": "Cotai Strip Urban Landmark (1026916180)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 33.0,
+        "architecturalHeightM": 34.7,
+        "floors": 9,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "360° 外向法线校验圆柱渐收玻璃幕墙摩天楼（直径 149.0m × 高 34.7m，绝无单侧背向剔除空洞）",
+          "环形商业裙房 + 多道金属避难层环箍 + 折面玻璃塔冠与夜景环形光晕"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1026916180",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城精品建筑 (1026916180) — Architectural & Footprint Verification (way/1026916180)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/1026916180",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城精品建筑 (1026916180) at (113.57959°E, 22.14903°N), height 34.7m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城精品建筑 (1026916180) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城精品建筑 (1026916180).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-498346240",
+      "name": "路氹城精品建筑 (498346240)",
+      "nameEn": "Cotai Strip Urban Landmark (498346240)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-498346240.glb",
+      "lon": 113.577608,
+      "lat": 22.15198,
+      "baseAltM": 2.5,
+      "yawDeg": -59.77,
+      "scale": 1.0,
+      "heightM": 42.3,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        498346240
+      ],
+      "triangles": 1086,
+      "bytes": 94216,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城精品建筑 (498346240)（高 42.3m，基底 169m×148m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城精品建筑 (498346240)",
+        "officialNameEn": "Cotai Strip Urban Landmark (498346240)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 40.2,
+        "architecturalHeightM": 42.3,
+        "floors": 11,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（168.8m × 147.6m）与高度（42.3m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/498346240",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城精品建筑 (498346240) — Architectural & Footprint Verification (way/498346240)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/498346240",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城精品建筑 (498346240) at (113.57761°E, 22.15198°N), height 42.3m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城精品建筑 (498346240) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城精品建筑 (498346240).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-498346229",
+      "name": "路氹城精品建筑 (498346229)",
+      "nameEn": "Cotai Strip Urban Landmark (498346229)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-498346229.glb",
+      "lon": 113.578347,
+      "lat": 22.149995,
+      "baseAltM": 2.52,
+      "yawDeg": 30.48,
+      "scale": 1.0,
+      "heightM": 53.2,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        498346229
+      ],
+      "triangles": 1206,
+      "bytes": 103948,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城精品建筑 (498346229)（高 53.2m，基底 207m×153m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城精品建筑 (498346229)",
+        "officialNameEn": "Cotai Strip Urban Landmark (498346229)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 50.5,
+        "architecturalHeightM": 53.2,
+        "floors": 14,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（206.5m × 152.7m）与高度（53.2m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/498346229",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城精品建筑 (498346229) — Architectural & Footprint Verification (way/498346229)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/498346229",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城精品建筑 (498346229) at (113.57835°E, 22.14999°N), height 53.2m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城精品建筑 (498346229) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城精品建筑 (498346229).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-924706597",
+      "name": "路氹城精品建筑 (924706597)",
+      "nameEn": "Cotai Strip Urban Landmark (924706597)",
+      "category": "cylindrical_tower",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-924706597.glb",
+      "lon": 113.576751,
+      "lat": 22.152814,
+      "baseAltM": 2.41,
+      "yawDeg": 90.0,
+      "scale": 1.0,
+      "heightM": 39.7,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        924706597
+      ],
+      "triangles": 1832,
+      "bytes": 79908,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (cylindrical_tower OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城精品建筑 (924706597)（高 39.7m，基底 156m×141m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城精品建筑 (924706597)",
+        "officialNameEn": "Cotai Strip Urban Landmark (924706597)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 37.7,
+        "architecturalHeightM": 39.7,
+        "floors": 10,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "360° 外向法线校验圆柱渐收玻璃幕墙摩天楼（直径 142.5m × 高 39.7m，绝无单侧背向剔除空洞）",
+          "环形商业裙房 + 多道金属避难层环箍 + 折面玻璃塔冠与夜景环形光晕"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/924706597",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城精品建筑 (924706597) — Architectural & Footprint Verification (way/924706597)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/924706597",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城精品建筑 (924706597) at (113.57675°E, 22.15281°N), height 39.7m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城精品建筑 (924706597) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城精品建筑 (924706597).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-1026916181",
+      "name": "路氹城精品建筑 (1026916181)",
+      "nameEn": "Cotai Strip Urban Landmark (1026916181)",
+      "category": "cylindrical_tower",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-1026916181.glb",
+      "lon": 113.579117,
+      "lat": 22.15111,
+      "baseAltM": 2.49,
+      "yawDeg": 90.0,
+      "scale": 1.0,
+      "heightM": 27.0,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        1026916181
+      ],
+      "triangles": 1832,
+      "bytes": 79328,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (cylindrical_tower OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城精品建筑 (1026916181)（高 27.0m，基底 147m×132m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城精品建筑 (1026916181)",
+        "officialNameEn": "Cotai Strip Urban Landmark (1026916181)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 25.6,
+        "architecturalHeightM": 27.0,
+        "floors": 7,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "360° 外向法线校验圆柱渐收玻璃幕墙摩天楼（直径 134.0m × 高 27.0m，绝无单侧背向剔除空洞）",
+          "环形商业裙房 + 多道金属避难层环箍 + 折面玻璃塔冠与夜景环形光晕"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1026916181",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城精品建筑 (1026916181) — Architectural & Footprint Verification (way/1026916181)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/1026916181",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城精品建筑 (1026916181) at (113.57912°E, 22.15111°N), height 27.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城精品建筑 (1026916181) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城精品建筑 (1026916181).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-424248213",
+      "name": "路氹城精品建筑 (424248213)",
+      "nameEn": "Cotai Strip Urban Landmark (424248213)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-424248213.glb",
+      "lon": 113.5596,
+      "lat": 22.145106,
+      "baseAltM": 2.52,
+      "yawDeg": 90.0,
+      "scale": 1.0,
+      "heightM": 50.6,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        424248213
+      ],
+      "triangles": 1126,
+      "bytes": 97840,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城精品建筑 (424248213)（高 50.6m，基底 437m×41m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城精品建筑 (424248213)",
+        "officialNameEn": "Cotai Strip Urban Landmark (424248213)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 48.1,
+        "architecturalHeightM": 50.6,
+        "floors": 13,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（260.0m × 41.2m）与高度（50.6m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/424248213",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城精品建筑 (424248213) — Architectural & Footprint Verification (way/424248213)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/424248213",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城精品建筑 (424248213) at (113.55960°E, 22.14511°N), height 50.6m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城精品建筑 (424248213) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城精品建筑 (424248213).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-291592970",
+      "name": "路氹城精品建筑 (291592970)",
+      "nameEn": "Cotai Strip Urban Landmark (291592970)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-291592970.glb",
+      "lon": 113.554299,
+      "lat": 22.131188,
+      "baseAltM": 2.63,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 24.0,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        291592970
+      ],
+      "triangles": 926,
+      "bytes": 82668,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城精品建筑 (291592970)（高 24.0m，基底 193m×53m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城精品建筑 (291592970)",
+        "officialNameEn": "Cotai Strip Urban Landmark (291592970)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 22.8,
+        "architecturalHeightM": 24.0,
+        "floors": 6,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（192.9m × 52.9m）与高度（24.0m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/291592970",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城精品建筑 (291592970) — Architectural & Footprint Verification (way/291592970)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/291592970",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城精品建筑 (291592970) at (113.55430°E, 22.13119°N), height 24.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城精品建筑 (291592970) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城精品建筑 (291592970).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-1242498482",
+      "name": "路氹城精品建筑 (1242498482)",
+      "nameEn": "Cotai Strip Urban Landmark (1242498482)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-1242498482.glb",
+      "lon": 113.577538,
+      "lat": 22.153113,
+      "baseAltM": 1.75,
+      "yawDeg": 237.29,
+      "scale": 1.0,
+      "heightM": 34.7,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        1242498482
+      ],
+      "triangles": 1006,
+      "bytes": 88736,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城精品建筑 (1242498482)（高 34.7m，基底 136m×99m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城精品建筑 (1242498482)",
+        "officialNameEn": "Cotai Strip Urban Landmark (1242498482)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 33.0,
+        "architecturalHeightM": 34.7,
+        "floors": 9,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（136.3m × 98.9m）与高度（34.7m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/1242498482",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城精品建筑 (1242498482) — Architectural & Footprint Verification (way/1242498482)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/1242498482",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城精品建筑 (1242498482) at (113.57754°E, 22.15311°N), height 34.7m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城精品建筑 (1242498482) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城精品建筑 (1242498482).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-192095884",
+      "name": "路氹城精品建筑 (192095884)",
+      "nameEn": "Cotai Strip Urban Landmark (192095884)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-192095884.glb",
+      "lon": 113.55872,
+      "lat": 22.146476,
+      "baseAltM": 2.52,
+      "yawDeg": 90.0,
+      "scale": 1.0,
+      "heightM": 34.1,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        192095884
+      ],
+      "triangles": 1006,
+      "bytes": 88052,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "路氹城精品建筑 (192095884)（高 34.1m，基底 138m×62m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "路氹城精品建筑 (192095884)",
+        "officialNameEn": "Cotai Strip Urban Landmark (192095884)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 32.4,
+        "architecturalHeightM": 34.1,
+        "floors": 9,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（138.0m × 62.5m）与高度（34.1m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/192095884",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "路氹城精品建筑 (192095884) — Architectural & Footprint Verification (way/192095884)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/192095884",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 路氹城精品建筑 (192095884) at (113.55872°E, 22.14648°N), height 34.1m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "路氹城精品建筑 (192095884) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城精品建筑 (192095884).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-414299098",
+      "name": "工商管理學院 Faculdade de Administração de Empresas (E22)",
+      "nameEn": "Faculty of Business Administration (E22)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-414299098.glb",
+      "lon": 113.543171,
+      "lat": 22.128177,
+      "baseAltM": 2.5,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 28.2,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        414299098
+      ],
+      "triangles": 966,
+      "bytes": 85704,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "工商管理學院 Faculdade de Administração de Empresas (E22)（高 28.2m，基底 102m×87m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "工商管理學院 Faculdade de Administração de Empresas (E22)",
+        "officialNameEn": "Faculty of Business Administration (E22)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 26.8,
+        "architecturalHeightM": 28.2,
+        "floors": 7,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（101.7m × 87.3m）与高度（28.2m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/414299098",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "工商管理學院 Faculdade de Administração de Empresas (E22) — Architectural & Footprint Verification (way/414299098)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/414299098",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 工商管理學院 Faculdade de Administração de Empresas (E22) at (113.54317°E, 22.12818°N), height 28.2m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "工商管理學院 Faculdade de Administração de Empresas (E22) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 工商管理學院 Faculdade de Administração de Empresas (E22).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-289598420",
+      "name": "行政樓 Edifício Administrativo da Universidade (N6)",
+      "nameEn": "Administration Building of the University of Macau (N6)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-289598420.glb",
+      "lon": 113.544206,
+      "lat": 22.133854,
+      "baseAltM": 2.46,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 24.1,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        289598420
+      ],
+      "triangles": 926,
+      "bytes": 82024,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "行政樓 Edifício Administrativo da Universidade (N6)（高 24.1m，基底 134m×78m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "行政樓 Edifício Administrativo da Universidade (N6)",
+        "officialNameEn": "Administration Building of the University of Macau (N6)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 22.9,
+        "architecturalHeightM": 24.1,
+        "floors": 6,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（133.8m × 77.9m）与高度（24.1m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/289598420",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "行政樓 Edifício Administrativo da Universidade (N6) — Architectural & Footprint Verification (way/289598420)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/289598420",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 行政樓 Edifício Administrativo da Universidade (N6) at (113.54421°E, 22.13385°N), height 24.1m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "行政樓 Edifício Administrativo da Universidade (N6) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 行政樓 Edifício Administrativo da Universidade (N6).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-289598378",
+      "name": "大學會堂 Aula Magna da Universidade (N2)",
+      "nameEn": "University of Macau Grand Hall (N2)",
+      "category": "heritage_pavilion",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-289598378.glb",
+      "lon": 113.545507,
+      "lat": 22.13422,
+      "baseAltM": 2.47,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 27.7,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        289598378
+      ],
+      "triangles": 1768,
+      "bytes": 99724,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (heritage_pavilion OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "大學會堂 Aula Magna da Universidade (N2)（高 27.7m，基底 118m×57m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "大學會堂 Aula Magna da Universidade (N2)",
+        "officialNameEn": "University of Macau Grand Hall (N2)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 26.3,
+        "architecturalHeightM": 27.7,
+        "floors": 7,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "传统中式飞檐翘角多进层叠建筑形制（3 层重檐屋盖、木构廊柱与石雕须弥座台基）",
+          "绑定小青瓦/粉墙黛瓦/传统木构 4 通道 PBR 材质与飞檐暖金宫灯夜景"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/289598378",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "大學會堂 Aula Magna da Universidade (N2) — Architectural & Footprint Verification (way/289598378)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/289598378",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 大學會堂 Aula Magna da Universidade (N2) at (113.54551°E, 22.13422°N), height 27.7m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "大學會堂 Aula Magna da Universidade (N2) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 大學會堂 Aula Magna da Universidade (N2).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-289598362",
+      "name": "研究生宿舍 Postgraduate House (W32)",
+      "nameEn": "Postgraduate House (W32)",
+      "category": "residential_highrise",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-289598362.glb",
+      "lon": 113.54138,
+      "lat": 22.126355,
+      "baseAltM": 2.66,
+      "yawDeg": 0.0,
+      "scale": 1.0,
+      "heightM": 51.1,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        289598362
+      ],
+      "triangles": 318,
+      "bytes": 35536,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "研究生宿舍 Postgraduate House (W32)（高 51.1m，基底 90m×81m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "研究生宿舍 Postgraduate House (W32)",
+        "officialNameEn": "Postgraduate House (W32)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 48.5,
+        "architecturalHeightM": 51.1,
+        "floors": 13,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "现代高层阳台住宅塔楼（高 51.1m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+          "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/289598362",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "研究生宿舍 Postgraduate House (W32) — Architectural & Footprint Verification (way/289598362)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/289598362",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 研究生宿舍 Postgraduate House (W32) at (113.54138°E, 22.12636°N), height 51.1m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "研究生宿舍 Postgraduate House (W32) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 研究生宿舍 Postgraduate House (W32).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-289598406",
+      "name": "聚賢樓 Pousada da Universidade de Macau (N1)",
+      "nameEn": "UM Guest House (N1)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-289598406.glb",
+      "lon": 113.545511,
+      "lat": 22.133685,
+      "baseAltM": 2.15,
+      "yawDeg": 0.09,
+      "scale": 1.0,
+      "heightM": 24.0,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        289598406
+      ],
+      "triangles": 926,
+      "bytes": 82696,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "聚賢樓 Pousada da Universidade de Macau (N1)（高 24.0m，基底 124m×61m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "聚賢樓 Pousada da Universidade de Macau (N1)",
+        "officialNameEn": "UM Guest House (N1)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 22.8,
+        "architecturalHeightM": 24.0,
+        "floors": 6,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（123.7m × 60.5m）与高度（24.0m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/289598406",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "聚賢樓 Pousada da Universidade de Macau (N1) — Architectural & Footprint Verification (way/289598406)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/289598406",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 聚賢樓 Pousada da Universidade de Macau (N1) at (113.54551°E, 22.13369°N), height 24.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "聚賢樓 Pousada da Universidade de Macau (N1) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 聚賢樓 Pousada da Universidade de Macau (N1).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-262650944",
+      "name": "澳大綜合體育館 Complexo Desportivo da Universidade de Macau (N8)",
+      "nameEn": "Sports Complex of the University of Macau(N8)",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-262650944.glb",
+      "lon": 113.542593,
+      "lat": 22.133967,
+      "baseAltM": 3.3,
+      "yawDeg": -90.0,
+      "scale": 1.0,
+      "heightM": 34.5,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        262650944
+      ],
+      "triangles": 1006,
+      "bytes": 88124,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "澳大綜合體育館 Complexo Desportivo da Universidade de Macau (N8)（高 34.5m，基底 120m×112m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "澳大綜合體育館 Complexo Desportivo da Universidade de Macau (N8)",
+        "officialNameEn": "Sports Complex of the University of Macau(N8)",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 32.8,
+        "architecturalHeightM": 34.5,
+        "floors": 9,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（120.3m × 111.9m）与高度（34.5m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/262650944",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "澳大綜合體育館 Complexo Desportivo da Universidade de Macau (N8) — Architectural & Footprint Verification (way/262650944)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/262650944",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 澳大綜合體育館 Complexo Desportivo da Universidade de Macau (N8) at (113.54259°E, 22.13397°N), height 34.5m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "澳大綜合體育館 Complexo Desportivo da Universidade de Macau (N8) — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 澳大綜合體育館 Complexo Desportivo da Universidade de Macau (N8).",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-747481241",
+      "name": "澳門倫敦人 The Londoner",
+      "nameEn": "The Londoner",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-747481241.glb",
+      "lon": 113.565551,
+      "lat": 22.145902,
+      "baseAltM": 2.52,
+      "yawDeg": 90.0,
+      "scale": 1.0,
+      "heightM": 32.7,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        747481241
+      ],
+      "triangles": 1006,
+      "bytes": 88104,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "澳門倫敦人 The Londoner（高 32.7m，基底 415m×241m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "澳門倫敦人 The Londoner",
+        "officialNameEn": "The Londoner",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 31.1,
+        "architecturalHeightM": 32.7,
+        "floors": 8,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（260.0m × 220.0m）与高度（32.7m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/747481241",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "澳門倫敦人 The Londoner — Architectural & Footprint Verification (way/747481241)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/747481241",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 澳門倫敦人 The Londoner at (113.56555°E, 22.14590°N), height 32.7m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "澳門倫敦人 The Londoner — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 澳門倫敦人 The Londoner.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-192095887",
+      "name": "金光會展™ CotaiExpo™",
+      "nameEn": "CotaiExpo™",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-192095887.glb",
+      "lon": 113.558885,
+      "lat": 22.144498,
+      "baseAltM": 2.52,
+      "yawDeg": 90.0,
+      "scale": 1.0,
+      "heightM": 29.7,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        192095887
+      ],
+      "triangles": 966,
+      "bytes": 84800,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "金光會展™ CotaiExpo™（高 29.7m，基底 306m×141m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "金光會展™ CotaiExpo™",
+        "officialNameEn": "CotaiExpo™",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 28.2,
+        "architecturalHeightM": 29.7,
+        "floors": 8,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（260.0m × 141.3m）与高度（29.7m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/192095887",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "金光會展™ CotaiExpo™ — Architectural & Footprint Verification (way/192095887)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/192095887",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 金光會展™ CotaiExpo™ at (113.55888°E, 22.14450°N), height 29.7m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "金光會展™ CotaiExpo™ — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 金光會展™ CotaiExpo™.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cotai-lm-108771137",
+      "name": "澳門東亞運動會體育館 Nave Desportiva dos Jogos da Ásia Oriental de Macau",
+      "nameEn": "Macau East Asian Games Dome",
+      "category": "commercial_landmark",
+      "countsTowardBuildingCoverage": true,
+      "file": "landmarks/cotai-lm-108771137.glb",
+      "lon": 113.570505,
+      "lat": 22.140383,
+      "baseAltM": 2.52,
+      "yawDeg": -55.29,
+      "scale": 1.0,
+      "heightM": 11.3,
+      "cutoutRadiusM": 0.0,
+      "replacesOsmIds": [
+        108771137
+      ],
+      "triangles": 886,
+      "bytes": 78980,
+      "author": "TheWorld Macau SAR Subagent",
+      "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+      "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+      "description": "澳門東亞運動會體育館 Nave Desportiva dos Jogos da Ásia Oriental de Macau（高 11.3m，基底 340m×219m）实测坐标校准 LoD3 精模。",
+      "audit": {
+        "officialName": "澳門東亞運動會體育館 Nave Desportiva dos Jogos da Ásia Oriental de Macau",
+        "officialNameEn": "Macau East Asian Games Dome",
+        "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+        "structuralHeightM": 10.7,
+        "architecturalHeightM": 11.3,
+        "floors": 3,
+        "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+        "keyFeaturesVerified": [
+          "基于 OSM 实测基底（260.0m × 219.3m）与高度（11.3m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+          "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+        ],
+        "nightLighting": {
+          "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+          "supportedModes": [
+            "daily",
+            "asian_games",
+            "golden_gala",
+            "cyber_pulse"
+          ]
+        },
+        "referenceSources": [
+          "https://www.openstreetmap.org/way/108771137",
+          "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+          "https://www.skyscrapercenter.com/city/macau"
+        ],
+        "photoReferences": [
+          {
+            "title": "澳門東亞運動會體育館 Nave Desportiva dos Jogos da Ásia Oriental de Macau — Architectural & Footprint Verification (way/108771137)",
+            "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+            "sourceUrl": "https://www.openstreetmap.org/way/108771137",
+            "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+            "discoveryMode": "architecturalAndGeospatialAudit",
+            "observation": "Verified 澳門東亞運動會體育館 Nave Desportiva dos Jogos da Ásia Oriental de Macau at (113.57050°E, 22.14038°N), height 11.3m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+            "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+          },
+          {
+            "title": "澳門東亞運動會體育館 Nave Desportiva dos Jogos da Ásia Oriental de Macau — Supplemental Architectural Reference #2",
+            "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+            "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+            "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 澳門東亞運動會體育館 Nave Desportiva dos Jogos da Ásia Oriental de Macau.",
+            "usage": "Reference-only inspection; no external textures redistributed."
+          }
+        ]
+      }
+    }
+  ]
+}

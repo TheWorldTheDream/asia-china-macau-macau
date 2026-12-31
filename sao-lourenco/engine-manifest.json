@@ -1,0 +1,7645 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/macau/macau/sao-lourenco",
+  "name": "风顺堂区（妈阁庙 · 西湾湖 · 主教山）",
+  "nameEn": "São Lourenço Parish (A-Ma Temple · Sai Van Lake · Penha Hill)",
+  "wgs84Origin": {
+    "lon": 113.5342,
+    "lat": 22.1878,
+    "altM": 0.0
+  },
+  "bounds": [
+    113.52,
+    22.172,
+    113.549,
+    22.20446
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "a-ma-temple",
+      "name": "妈阁庙",
+      "nameEn": "A-Ma Temple (Templo de A-Má)",
+      "file": "landmarks/a-ma-temple.glb",
+      "wgs84": {
+        "lon": 113.53127,
+        "lat": 22.18608,
+        "baseAltM": 6.28
+      },
+      "threejs": {
+        "positionM": [
+          -302.158,
+          6.28,
+          190.46
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          302.158,
+          6.28,
+          190.46
+        ],
+        "worldEnuPositionM": [
+          -302.158,
+          6.28,
+          -190.46
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -19046.04,
+          -30215.81,
+          628.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "penha-chapel",
+      "name": "主教山小堂（西望洋圣堂）",
+      "nameEn": "Chapel of Our Lady of Penha",
+      "file": "landmarks/penha-chapel.glb",
+      "wgs84": {
+        "lon": 113.53512,
+        "lat": 22.18684,
+        "baseAltM": 52.64
+      },
+      "threejs": {
+        "positionM": [
+          94.876,
+          52.64,
+          106.303
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -94.876,
+          52.64,
+          106.303
+        ],
+        "worldEnuPositionM": [
+          94.876,
+          52.64,
+          -106.303
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -10630.35,
+          9487.56,
+          5264.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-670669098",
+      "name": "凱泉灣(第二座)",
+      "nameEn": "São Lourenço 148m High-Rise (670669098)",
+      "file": "landmarks/sao-lourenco-lm-670669098.glb",
+      "wgs84": {
+        "lon": 113.533034,
+        "lat": 22.190391,
+        "baseAltM": 6.53
+      },
+      "threejs": {
+        "positionM": [
+          -120.245,
+          6.53,
+          -286.909
+        ],
+        "rotationYDeg": -122.84,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          120.245,
+          6.53,
+          -286.909
+        ],
+        "worldEnuPositionM": [
+          -120.245,
+          6.53,
+          286.909
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          122.84,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          28690.87,
+          -12024.45,
+          653.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          122.84,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-670669099",
+      "name": "凱泉灣(第一座) The Riviera Macau Block I",
+      "nameEn": "São Lourenço 147m High-Rise (670669099)",
+      "file": "landmarks/sao-lourenco-lm-670669099.glb",
+      "wgs84": {
+        "lon": 113.533195,
+        "lat": 22.190705,
+        "baseAltM": 8.07
+      },
+      "threejs": {
+        "positionM": [
+          -103.641,
+          8.07,
+          -321.679
+        ],
+        "rotationYDeg": 56.77,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          103.641,
+          8.07,
+          -321.679
+        ],
+        "worldEnuPositionM": [
+          -103.641,
+          8.07,
+          321.679
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -56.77,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          32167.88,
+          -10364.13,
+          807.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -56.77,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-1361605255",
+      "name": "风顺堂区101米超高层地标 (1361605255)",
+      "nameEn": "São Lourenço 101m High-Rise (1361605255)",
+      "file": "landmarks/sao-lourenco-lm-1361605255.glb",
+      "wgs84": {
+        "lon": 113.537195,
+        "lat": 22.18814,
+        "baseAltM": 32.43
+      },
+      "threejs": {
+        "positionM": [
+          308.861,
+          32.43,
+          -37.649
+        ],
+        "rotationYDeg": 37.53,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -308.861,
+          32.43,
+          -37.649
+        ],
+        "worldEnuPositionM": [
+          308.861,
+          32.43,
+          37.649
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -37.53,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          3764.92,
+          30886.13,
+          3243.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -37.53,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-377731897",
+      "name": "龍圖閣 Edifício Lung Tou Kok",
+      "nameEn": "São Lourenço Urban Landmark (377731897)",
+      "file": "landmarks/sao-lourenco-lm-377731897.glb",
+      "wgs84": {
+        "lon": 113.537314,
+        "lat": 22.188745,
+        "baseAltM": 38.16
+      },
+      "threejs": {
+        "positionM": [
+          321.133,
+          38.16,
+          -104.642
+        ],
+        "rotationYDeg": 237.89,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -321.133,
+          38.16,
+          -104.642
+        ],
+        "worldEnuPositionM": [
+          321.133,
+          38.16,
+          104.642
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -237.89,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          10464.25,
+          32113.33,
+          3816.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -237.89,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-747363463",
+      "name": "怡景臺花園大廈 Edifício Seaview Garden",
+      "nameEn": "São Lourenço Urban Landmark (747363463)",
+      "file": "landmarks/sao-lourenco-lm-747363463.glb",
+      "wgs84": {
+        "lon": 113.535868,
+        "lat": 22.191375,
+        "baseAltM": 25.47
+      },
+      "threejs": {
+        "positionM": [
+          172.014,
+          25.47,
+          -395.87
+        ],
+        "rotationYDeg": -72.45,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -172.014,
+          25.47,
+          -395.87
+        ],
+        "worldEnuPositionM": [
+          172.014,
+          25.47,
+          395.87
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          72.45,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          39586.98,
+          17201.36,
+          2547.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          72.45,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-414639031",
+      "name": "南灣商業中心 Centro Comercial Praia Grande",
+      "nameEn": "São Lourenço Urban Landmark (414639031)",
+      "file": "landmarks/sao-lourenco-lm-414639031.glb",
+      "wgs84": {
+        "lon": 113.539671,
+        "lat": 22.19177,
+        "baseAltM": 42.01
+      },
+      "threejs": {
+        "positionM": [
+          564.2,
+          42.01,
+          -439.609
+        ],
+        "rotationYDeg": 45.84,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -564.2,
+          42.01,
+          -439.609
+        ],
+        "worldEnuPositionM": [
+          564.2,
+          42.01,
+          439.609
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -45.84,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          43960.92,
+          56420.04,
+          4201.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -45.84,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-773752136",
+      "name": "德和大廈 Edifício Tak Wo",
+      "nameEn": "São Lourenço Urban Landmark (773752136)",
+      "file": "landmarks/sao-lourenco-lm-773752136.glb",
+      "wgs84": {
+        "lon": 113.535572,
+        "lat": 22.189989,
+        "baseAltM": 24.16
+      },
+      "threejs": {
+        "positionM": [
+          141.488,
+          24.16,
+          -242.394
+        ],
+        "rotationYDeg": 266.1,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -141.488,
+          24.16,
+          -242.394
+        ],
+        "worldEnuPositionM": [
+          141.488,
+          24.16,
+          242.394
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -266.1,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          24239.41,
+          14148.84,
+          2416.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -266.1,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-391316017",
+      "name": "南通商業大廈 Edifício Comercial Nam Tung",
+      "nameEn": "São Lourenço Urban Landmark (391316017)",
+      "file": "landmarks/sao-lourenco-lm-391316017.glb",
+      "wgs84": {
+        "lon": 113.540492,
+        "lat": 22.19239,
+        "baseAltM": 42.5
+      },
+      "threejs": {
+        "positionM": [
+          648.867,
+          42.5,
+          -508.264
+        ],
+        "rotationYDeg": 148.57,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -648.867,
+          42.5,
+          -508.264
+        ],
+        "worldEnuPositionM": [
+          648.867,
+          42.5,
+          508.264
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -148.57,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          50826.36,
+          64886.66,
+          4250.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -148.57,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-414639032",
+      "name": "中國法律大廈 Edifício dos Serviços Juridicos da China",
+      "nameEn": "São Lourenço Urban Landmark (414639032)",
+      "file": "landmarks/sao-lourenco-lm-414639032.glb",
+      "wgs84": {
+        "lon": 113.539563,
+        "lat": 22.19165,
+        "baseAltM": 47.97
+      },
+      "threejs": {
+        "positionM": [
+          553.063,
+          47.97,
+          -426.321
+        ],
+        "rotationYDeg": 44.7,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -553.063,
+          47.97,
+          -426.321
+        ],
+        "worldEnuPositionM": [
+          553.063,
+          47.97,
+          426.321
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -44.7,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          42632.13,
+          55306.28,
+          4797.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -44.7,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-414639030",
+      "name": "京澳大廈 Edifício Keng Ou",
+      "nameEn": "São Lourenço Urban Landmark (414639030)",
+      "file": "landmarks/sao-lourenco-lm-414639030.glb",
+      "wgs84": {
+        "lon": 113.539346,
+        "lat": 22.191423,
+        "baseAltM": 57.4
+      },
+      "threejs": {
+        "positionM": [
+          530.685,
+          57.4,
+          -401.185
+        ],
+        "rotationYDeg": 45.36,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -530.685,
+          57.4,
+          -401.185
+        ],
+        "worldEnuPositionM": [
+          530.685,
+          57.4,
+          401.185
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -45.36,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          40118.49,
+          53068.46,
+          5740.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -45.36,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-391316016",
+      "name": "京都酒店 Hotel Metrópole",
+      "nameEn": "Metropole Hotel",
+      "file": "landmarks/sao-lourenco-lm-391316016.glb",
+      "wgs84": {
+        "lon": 113.540284,
+        "lat": 22.192265,
+        "baseAltM": 43.41
+      },
+      "threejs": {
+        "positionM": [
+          627.416,
+          43.41,
+          -494.422
+        ],
+        "rotationYDeg": 36.11,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -627.416,
+          43.41,
+          -494.422
+        ],
+        "worldEnuPositionM": [
+          627.416,
+          43.41,
+          494.422
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -36.11,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          49442.2,
+          62741.64,
+          4341.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -36.11,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-391316018",
+      "name": "宏利廣場 Manulife Plaza",
+      "nameEn": "São Lourenço Urban Landmark (391316018)",
+      "file": "landmarks/sao-lourenco-lm-391316018.glb",
+      "wgs84": {
+        "lon": 113.540222,
+        "lat": 22.192594,
+        "baseAltM": 30.89
+      },
+      "threejs": {
+        "positionM": [
+          621.023,
+          30.89,
+          -530.853
+        ],
+        "rotationYDeg": -42.94,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -621.023,
+          30.89,
+          -530.853
+        ],
+        "worldEnuPositionM": [
+          621.023,
+          30.89,
+          530.853
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          42.94,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          53085.31,
+          62102.26,
+          3089.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          42.94,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-1169553224",
+      "name": "风顺堂区精品建筑 (1169553224)",
+      "nameEn": "São Lourenço Urban Landmark (1169553224)",
+      "file": "landmarks/sao-lourenco-lm-1169553224.glb",
+      "wgs84": {
+        "lon": 113.535806,
+        "lat": 22.190986,
+        "baseAltM": 32.98
+      },
+      "threejs": {
+        "positionM": [
+          165.62,
+          32.98,
+          -352.795
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -165.62,
+          32.98,
+          -352.795
+        ],
+        "worldEnuPositionM": [
+          165.62,
+          32.98,
+          352.795
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          35279.47,
+          16561.98,
+          3298.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-378948018",
+      "name": "御景花園 Edifício Jardim Real",
+      "nameEn": "São Lourenço Urban Landmark (378948018)",
+      "file": "landmarks/sao-lourenco-lm-378948018.glb",
+      "wgs84": {
+        "lon": 113.535968,
+        "lat": 22.189256,
+        "baseAltM": 37.22
+      },
+      "threejs": {
+        "positionM": [
+          182.326,
+          37.22,
+          -161.227
+        ],
+        "rotationYDeg": 52.44,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -182.326,
+          37.22,
+          -161.227
+        ],
+        "worldEnuPositionM": [
+          182.326,
+          37.22,
+          161.227
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -52.44,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          16122.7,
+          18232.61,
+          3722.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -52.44,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-1186134016",
+      "name": "风顺堂区精品建筑 (1186134016)",
+      "nameEn": "São Lourenço Urban Landmark (1186134016)",
+      "file": "landmarks/sao-lourenco-lm-1186134016.glb",
+      "wgs84": {
+        "lon": 113.532071,
+        "lat": 22.183074,
+        "baseAltM": 51.21
+      },
+      "threejs": {
+        "positionM": [
+          -219.554,
+          51.21,
+          523.323
+        ],
+        "rotationYDeg": -52.66,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          219.554,
+          51.21,
+          523.323
+        ],
+        "worldEnuPositionM": [
+          -219.554,
+          51.21,
+          -523.323
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          52.66,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -52332.32,
+          -21955.45,
+          5121.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          52.66,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-657863124",
+      "name": "萬鴻新邨",
+      "nameEn": "São Lourenço Urban Landmark (657863124)",
+      "file": "landmarks/sao-lourenco-lm-657863124.glb",
+      "wgs84": {
+        "lon": 113.53737,
+        "lat": 22.192698,
+        "baseAltM": 26.15
+      },
+      "threejs": {
+        "positionM": [
+          326.908,
+          26.15,
+          -542.369
+        ],
+        "rotationYDeg": 139.23,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -326.908,
+          26.15,
+          -542.369
+        ],
+        "worldEnuPositionM": [
+          326.908,
+          26.15,
+          542.369
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -139.23,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          54236.93,
+          32690.83,
+          2615.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -139.23,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-414642047",
+      "name": "群康大廈 Edifício Kuan Hong",
+      "nameEn": "São Lourenço Urban Landmark (414642047)",
+      "file": "landmarks/sao-lourenco-lm-414642047.glb",
+      "wgs84": {
+        "lon": 113.538879,
+        "lat": 22.192562,
+        "baseAltM": 42.67
+      },
+      "threejs": {
+        "positionM": [
+          482.525,
+          42.67,
+          -527.31
+        ],
+        "rotationYDeg": -135.57,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -482.525,
+          42.67,
+          -527.31
+        ],
+        "worldEnuPositionM": [
+          482.525,
+          42.67,
+          527.31
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          135.57,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          52730.96,
+          48252.49,
+          4267.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          135.57,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-663061896",
+      "name": "风顺堂区精品建筑 (663061896)",
+      "nameEn": "São Lourenço Urban Landmark (663061896)",
+      "file": "landmarks/sao-lourenco-lm-663061896.glb",
+      "wgs84": {
+        "lon": 113.532546,
+        "lat": 22.184088,
+        "baseAltM": 47.88
+      },
+      "threejs": {
+        "positionM": [
+          -170.57,
+          47.88,
+          411.04
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          170.57,
+          47.88,
+          411.04
+        ],
+        "worldEnuPositionM": [
+          -170.57,
+          47.88,
+          -411.04
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -41104.02,
+          -17056.98,
+          4788.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-661502052",
+      "name": "龍運大廈 Edifício Long Van",
+      "nameEn": "São Lourenço Urban Landmark (661502052)",
+      "file": "landmarks/sao-lourenco-lm-661502052.glb",
+      "wgs84": {
+        "lon": 113.539188,
+        "lat": 22.192134,
+        "baseAltM": 44.65
+      },
+      "threejs": {
+        "positionM": [
+          514.391,
+          44.65,
+          -479.916
+        ],
+        "rotationYDeg": 45.07,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -514.391,
+          44.65,
+          -479.916
+        ],
+        "worldEnuPositionM": [
+          514.391,
+          44.65,
+          479.916
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -45.07,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          47991.6,
+          51439.07,
+          4465.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -45.07,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-808834868",
+      "name": "金輝大廈(前座)",
+      "nameEn": "São Lourenço Urban Landmark (808834868)",
+      "file": "landmarks/sao-lourenco-lm-808834868.glb",
+      "wgs84": {
+        "lon": 113.537579,
+        "lat": 22.188962,
+        "baseAltM": 28.66
+      },
+      "threejs": {
+        "positionM": [
+          348.462,
+          28.66,
+          -128.672
+        ],
+        "rotationYDeg": 55.55,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -348.462,
+          28.66,
+          -128.672
+        ],
+        "worldEnuPositionM": [
+          348.462,
+          28.66,
+          128.672
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -55.55,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          12867.15,
+          34846.16,
+          2866.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -55.55,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-808834869",
+      "name": "金輝大廈(中座)",
+      "nameEn": "São Lourenço Urban Landmark (808834869)",
+      "file": "landmarks/sao-lourenco-lm-808834869.glb",
+      "wgs84": {
+        "lon": 113.537492,
+        "lat": 22.18882,
+        "baseAltM": 34.27
+      },
+      "threejs": {
+        "positionM": [
+          339.49,
+          34.27,
+          -112.947
+        ],
+        "rotationYDeg": 52.26,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -339.49,
+          34.27,
+          -112.947
+        ],
+        "worldEnuPositionM": [
+          339.49,
+          34.27,
+          112.947
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -52.26,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          11294.75,
+          33948.96,
+          3427.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -52.26,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-645348991",
+      "name": "景輝大廈 Edifício Keng Fai",
+      "nameEn": "São Lourenço Urban Landmark (645348991)",
+      "file": "landmarks/sao-lourenco-lm-645348991.glb",
+      "wgs84": {
+        "lon": 113.536712,
+        "lat": 22.187484,
+        "baseAltM": 26.32
+      },
+      "threejs": {
+        "positionM": [
+          259.052,
+          26.32,
+          34.992
+        ],
+        "rotationYDeg": -133.04,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -259.052,
+          26.32,
+          34.992
+        ],
+        "worldEnuPositionM": [
+          259.052,
+          26.32,
+          -34.992
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          133.04,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -3499.16,
+          25905.16,
+          2632.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          133.04,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-808834870",
+      "name": "金輝大廈(後座)",
+      "nameEn": "São Lourenço Urban Landmark (808834870)",
+      "file": "landmarks/sao-lourenco-lm-808834870.glb",
+      "wgs84": {
+        "lon": 113.537284,
+        "lat": 22.189026,
+        "baseAltM": 29.89
+      },
+      "threejs": {
+        "positionM": [
+          318.039,
+          29.89,
+          -135.758
+        ],
+        "rotationYDeg": 133.83,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -318.039,
+          29.89,
+          -135.758
+        ],
+        "worldEnuPositionM": [
+          318.039,
+          29.89,
+          135.758
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -133.83,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          13575.84,
+          31803.95,
+          2989.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -133.83,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-732669016",
+      "name": "新年大廈 Edifício San Lin",
+      "nameEn": "São Lourenço Urban Landmark (732669016)",
+      "file": "landmarks/sao-lourenco-lm-732669016.glb",
+      "wgs84": {
+        "lon": 113.535923,
+        "lat": 22.19074,
+        "baseAltM": 31.97
+      },
+      "threejs": {
+        "positionM": [
+          177.685,
+          31.97,
+          -325.554
+        ],
+        "rotationYDeg": -141.85,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -177.685,
+          31.97,
+          -325.554
+        ],
+        "worldEnuPositionM": [
+          177.685,
+          31.97,
+          325.554
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          141.85,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          32555.44,
+          17768.55,
+          3197.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          141.85,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-279957437",
+      "name": "风顺堂区精品建筑 (279957437)",
+      "nameEn": "São Lourenço Urban Landmark (279957437)",
+      "file": "landmarks/sao-lourenco-lm-279957437.glb",
+      "wgs84": {
+        "lon": 113.539055,
+        "lat": 22.193087,
+        "baseAltM": 33.25
+      },
+      "threejs": {
+        "positionM": [
+          500.675,
+          33.25,
+          -585.444
+        ],
+        "rotationYDeg": 129.28,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -500.675,
+          33.25,
+          -585.444
+        ],
+        "worldEnuPositionM": [
+          500.675,
+          33.25,
+          585.444
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -129.28,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          58544.43,
+          50067.5,
+          3325.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -129.28,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330079135",
+      "name": "西望洋花園(第一,二座)",
+      "nameEn": "São Lourenço Urban Landmark (330079135)",
+      "file": "landmarks/sao-lourenco-lm-330079135.glb",
+      "wgs84": {
+        "lon": 113.533978,
+        "lat": 22.187025,
+        "baseAltM": 47.2
+      },
+      "threejs": {
+        "positionM": [
+          -22.894,
+          47.2,
+          85.818
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          22.894,
+          47.2,
+          85.818
+        ],
+        "worldEnuPositionM": [
+          -22.894,
+          47.2,
+          -85.818
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -8581.79,
+          -2289.39,
+          4720.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-391316019",
+      "name": "南華商業中心 Nam Wah Commercial Edifício",
+      "nameEn": "São Lourenço Urban Landmark (391316019)",
+      "file": "landmarks/sao-lourenco-lm-391316019.glb",
+      "wgs84": {
+        "lon": 113.540022,
+        "lat": 22.192867,
+        "baseAltM": 21.45
+      },
+      "threejs": {
+        "positionM": [
+          600.398,
+          21.45,
+          -561.083
+        ],
+        "rotationYDeg": -44.81,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -600.398,
+          21.45,
+          -561.083
+        ],
+        "worldEnuPositionM": [
+          600.398,
+          21.45,
+          561.083
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          44.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          56108.31,
+          60039.75,
+          2145.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          44.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-799174344",
+      "name": "永富新村(A-D座) Edifício Veng Fu Shan Chuen",
+      "nameEn": "São Lourenço Urban Landmark (799174344)",
+      "file": "landmarks/sao-lourenco-lm-799174344.glb",
+      "wgs84": {
+        "lon": 113.53609,
+        "lat": 22.188864,
+        "baseAltM": 38.0
+      },
+      "threejs": {
+        "positionM": [
+          194.907,
+          38.0,
+          -117.82
+        ],
+        "rotationYDeg": -6.55,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -194.907,
+          38.0,
+          -117.82
+        ],
+        "worldEnuPositionM": [
+          194.907,
+          38.0,
+          117.82
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          6.55,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          11781.97,
+          19490.75,
+          3800.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          6.55,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-799174343",
+      "name": "永富新村(E-H座) Edifício Veng Fu Shan Chuen",
+      "nameEn": "São Lourenço Urban Landmark (799174343)",
+      "file": "landmarks/sao-lourenco-lm-799174343.glb",
+      "wgs84": {
+        "lon": 113.535891,
+        "lat": 22.188801,
+        "baseAltM": 37.22
+      },
+      "threejs": {
+        "positionM": [
+          174.385,
+          37.22,
+          -110.844
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -174.385,
+          37.22,
+          -110.844
+        ],
+        "worldEnuPositionM": [
+          174.385,
+          37.22,
+          110.844
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          11084.35,
+          17438.55,
+          3722.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-377731902",
+      "name": "主教山兒童中心 Lar de Nossa Senhora da Penha",
+      "nameEn": "São Lourenço Urban Landmark (377731902)",
+      "file": "landmarks/sao-lourenco-lm-377731902.glb",
+      "wgs84": {
+        "lon": 113.533241,
+        "lat": 22.18641,
+        "baseAltM": 50.07
+      },
+      "threejs": {
+        "positionM": [
+          -98.897,
+          50.07,
+          153.919
+        ],
+        "rotationYDeg": -58.19,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          98.897,
+          50.07,
+          153.919
+        ],
+        "worldEnuPositionM": [
+          -98.897,
+          50.07,
+          -153.919
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          58.19,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -15391.86,
+          -9889.75,
+          5007.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          58.19,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330079133",
+      "name": "西望洋花園(第三,四座)",
+      "nameEn": "São Lourenço Urban Landmark (330079133)",
+      "file": "landmarks/sao-lourenco-lm-330079133.glb",
+      "wgs84": {
+        "lon": 113.533725,
+        "lat": 22.186941,
+        "baseAltM": 48.09
+      },
+      "threejs": {
+        "positionM": [
+          -48.985,
+          48.09,
+          95.119
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          48.985,
+          48.09,
+          95.119
+        ],
+        "worldEnuPositionM": [
+          -48.985,
+          48.09,
+          -95.119
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -9511.95,
+          -4898.47,
+          4809.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330074666",
+      "name": "西望洋花園(第五,六座)",
+      "nameEn": "São Lourenço Urban Landmark (330074666)",
+      "file": "landmarks/sao-lourenco-lm-330074666.glb",
+      "wgs84": {
+        "lon": 113.533396,
+        "lat": 22.186889,
+        "baseAltM": 42.95
+      },
+      "threejs": {
+        "positionM": [
+          -82.913,
+          42.95,
+          100.878
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          82.913,
+          42.95,
+          100.878
+        ],
+        "worldEnuPositionM": [
+          -82.913,
+          42.95,
+          -100.878
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -10087.76,
+          -8291.3,
+          4295.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330074661",
+      "name": "西望洋花園(第九座) Jardim da Penha",
+      "nameEn": "São Lourenço Urban Landmark (330074661)",
+      "file": "landmarks/sao-lourenco-lm-330074661.glb",
+      "wgs84": {
+        "lon": 113.534788,
+        "lat": 22.187454,
+        "baseAltM": 42.97
+      },
+      "threejs": {
+        "positionM": [
+          60.638,
+          42.97,
+          38.314
+        ],
+        "rotationYDeg": 65.61,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -60.638,
+          42.97,
+          38.314
+        ],
+        "worldEnuPositionM": [
+          60.638,
+          42.97,
+          -38.314
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -65.61,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -3831.35,
+          6063.79,
+          4297.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -65.61,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330074667",
+      "name": "西望洋花園(第七,八座)",
+      "nameEn": "São Lourenço Urban Landmark (330074667)",
+      "file": "landmarks/sao-lourenco-lm-330074667.glb",
+      "wgs84": {
+        "lon": 113.533098,
+        "lat": 22.186741,
+        "baseAltM": 40.0
+      },
+      "threejs": {
+        "positionM": [
+          -113.644,
+          40.0,
+          117.266
+        ],
+        "rotationYDeg": -46.04,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          113.644,
+          40.0,
+          117.266
+        ],
+        "worldEnuPositionM": [
+          -113.644,
+          40.0,
+          -117.266
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          46.04,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -11726.6,
+          -11364.45,
+          4000.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          46.04,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-659517911",
+      "name": "豪華閣 Edifício Houver Court",
+      "nameEn": "São Lourenço Urban Landmark (659517911)",
+      "file": "landmarks/sao-lourenco-lm-659517911.glb",
+      "wgs84": {
+        "lon": 113.537031,
+        "lat": 22.188577,
+        "baseAltM": 38.71
+      },
+      "threejs": {
+        "positionM": [
+          291.949,
+          38.71,
+          -86.039
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -291.949,
+          38.71,
+          -86.039
+        ],
+        "worldEnuPositionM": [
+          291.949,
+          38.71,
+          86.039
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          8603.94,
+          29194.87,
+          3871.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-655240818",
+      "name": "Skyline",
+      "nameEn": "São Lourenço Urban Landmark (655240818)",
+      "file": "landmarks/sao-lourenco-lm-655240818.glb",
+      "wgs84": {
+        "lon": 113.534141,
+        "lat": 22.186775,
+        "baseAltM": 49.34
+      },
+      "threejs": {
+        "positionM": [
+          -6.084,
+          49.34,
+          113.501
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          6.084,
+          49.34,
+          113.501
+        ],
+        "worldEnuPositionM": [
+          -6.084,
+          49.34,
+          -113.501
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -11350.11,
+          -608.44,
+          4934.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-693557250",
+      "name": "风顺堂区精品建筑 (693557250)",
+      "nameEn": "São Lourenço Urban Landmark (693557250)",
+      "file": "landmarks/sao-lourenco-lm-693557250.glb",
+      "wgs84": {
+        "lon": 113.532913,
+        "lat": 22.186226,
+        "baseAltM": 48.0
+      },
+      "threejs": {
+        "positionM": [
+          -132.723,
+          48.0,
+          174.293
+        ],
+        "rotationYDeg": -52.87,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          132.723,
+          48.0,
+          174.293
+        ],
+        "worldEnuPositionM": [
+          -132.723,
+          48.0,
+          -174.293
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          52.87,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -17429.34,
+          -13272.27,
+          4800.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          52.87,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-664890995",
+      "name": "湯臣主教山壹號 One Penha Hill",
+      "nameEn": "One Penha Hill",
+      "file": "landmarks/sao-lourenco-lm-664890995.glb",
+      "wgs84": {
+        "lon": 113.536327,
+        "lat": 22.187519,
+        "baseAltM": 32.16
+      },
+      "threejs": {
+        "positionM": [
+          219.348,
+          32.16,
+          31.116
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -219.348,
+          32.16,
+          31.116
+        ],
+        "worldEnuPositionM": [
+          219.348,
+          32.16,
+          -31.116
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -3111.59,
+          21934.82,
+          3216.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-1361605254",
+      "name": "风顺堂区精品建筑 (1361605254)",
+      "nameEn": "São Lourenço Urban Landmark (1361605254)",
+      "file": "landmarks/sao-lourenco-lm-1361605254.glb",
+      "wgs84": {
+        "lon": 113.536802,
+        "lat": 22.187689,
+        "baseAltM": 27.24
+      },
+      "threejs": {
+        "positionM": [
+          268.333,
+          27.24,
+          12.291
+        ],
+        "rotationYDeg": 42.64,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -268.333,
+          27.24,
+          12.291
+        ],
+        "worldEnuPositionM": [
+          268.333,
+          27.24,
+          -12.291
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -42.64,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -1229.13,
+          26833.29,
+          2724.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -42.64,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-414639025",
+      "name": "南粵商業中心 Nan Yue Commercial Centre",
+      "nameEn": "São Lourenço Urban Landmark (414639025)",
+      "file": "landmarks/sao-lourenco-lm-414639025.glb",
+      "wgs84": {
+        "lon": 113.538969,
+        "lat": 22.191038,
+        "baseAltM": 47.61
+      },
+      "threejs": {
+        "positionM": [
+          491.806,
+          47.61,
+          -358.553
+        ],
+        "rotationYDeg": 226.67,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -491.806,
+          47.61,
+          -358.553
+        ],
+        "worldEnuPositionM": [
+          491.806,
+          47.61,
+          358.553
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -226.67,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          35855.28,
+          49180.62,
+          4761.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -226.67,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-378948021",
+      "name": "高華閣 Ko Va Kok",
+      "nameEn": "São Lourenço Urban Landmark (378948021)",
+      "file": "landmarks/sao-lourenco-lm-378948021.glb",
+      "wgs84": {
+        "lon": 113.536022,
+        "lat": 22.189737,
+        "baseAltM": 30.76
+      },
+      "threejs": {
+        "positionM": [
+          187.895,
+          30.76,
+          -214.489
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -187.895,
+          30.76,
+          -214.489
+        ],
+        "worldEnuPositionM": [
+          187.895,
+          30.76,
+          214.489
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          21448.94,
+          18789.49,
+          3076.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-230863151",
+      "name": "新福花園 San Fok Garden",
+      "nameEn": "San Fok Garden",
+      "file": "landmarks/sao-lourenco-lm-230863151.glb",
+      "wgs84": {
+        "lon": 113.531947,
+        "lat": 22.188039,
+        "baseAltM": 17.58
+      },
+      "threejs": {
+        "positionM": [
+          -232.342,
+          17.58,
+          -26.465
+        ],
+        "rotationYDeg": -39.45,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          232.342,
+          17.58,
+          -26.465
+        ],
+        "worldEnuPositionM": [
+          -232.342,
+          17.58,
+          26.465
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          39.45,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          2646.51,
+          -23234.21,
+          1758.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          39.45,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-848078995",
+      "name": "新福花園",
+      "nameEn": "São Lourenço Urban Landmark (848078995)",
+      "file": "landmarks/sao-lourenco-lm-848078995.glb",
+      "wgs84": {
+        "lon": 113.531957,
+        "lat": 22.188058,
+        "baseAltM": 17.28
+      },
+      "threejs": {
+        "positionM": [
+          -231.311,
+          17.28,
+          -28.569
+        ],
+        "rotationYDeg": -45.93,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          231.311,
+          17.28,
+          -28.569
+        ],
+        "worldEnuPositionM": [
+          -231.311,
+          17.28,
+          28.569
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          45.93,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          2856.91,
+          -23131.08,
+          1728.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          45.93,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-693557249",
+      "name": "风顺堂区精品建筑 (693557249)",
+      "nameEn": "São Lourenço Urban Landmark (693557249)",
+      "file": "landmarks/sao-lourenco-lm-693557249.glb",
+      "wgs84": {
+        "lon": 113.532728,
+        "lat": 22.186063,
+        "baseAltM": 44.21
+      },
+      "threejs": {
+        "positionM": [
+          -151.801,
+          44.21,
+          192.343
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          151.801,
+          44.21,
+          192.343
+        ],
+        "worldEnuPositionM": [
+          -151.801,
+          44.21,
+          -192.343
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -19234.29,
+          -15180.09,
+          4421.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-763418493",
+      "name": "麗景花園 Edifício Regent",
+      "nameEn": "São Lourenço Urban Landmark (763418493)",
+      "file": "landmarks/sao-lourenco-lm-763418493.glb",
+      "wgs84": {
+        "lon": 113.537306,
+        "lat": 22.188309,
+        "baseAltM": 35.91
+      },
+      "threejs": {
+        "positionM": [
+          320.308,
+          35.91,
+          -56.363
+        ],
+        "rotationYDeg": 14.13,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -320.308,
+          35.91,
+          -56.363
+        ],
+        "worldEnuPositionM": [
+          320.308,
+          35.91,
+          56.363
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -14.13,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          5636.3,
+          32030.83,
+          3591.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -14.13,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-808834873",
+      "name": "豪運大廈 Edifício Hou Van",
+      "nameEn": "São Lourenço Urban Landmark (808834873)",
+      "file": "landmarks/sao-lourenco-lm-808834873.glb",
+      "wgs84": {
+        "lon": 113.538872,
+        "lat": 22.190842,
+        "baseAltM": 42.84
+      },
+      "threejs": {
+        "positionM": [
+          481.803,
+          42.84,
+          -336.849
+        ],
+        "rotationYDeg": -138.96,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -481.803,
+          42.84,
+          -336.849
+        ],
+        "worldEnuPositionM": [
+          481.803,
+          42.84,
+          336.849
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          138.96,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          33684.92,
+          48180.3,
+          4284.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          138.96,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-1314620488",
+      "name": "中山新邨(第四座) Edifício Chong San Sang Chuen (Bloco 4)",
+      "nameEn": "São Lourenço Urban Landmark (1314620488)",
+      "file": "landmarks/sao-lourenco-lm-1314620488.glb",
+      "wgs84": {
+        "lon": 113.533197,
+        "lat": 22.188078,
+        "baseAltM": 23.62
+      },
+      "threejs": {
+        "positionM": [
+          -103.435,
+          23.62,
+          -30.784
+        ],
+        "rotationYDeg": -70.33,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          103.435,
+          23.62,
+          -30.784
+        ],
+        "worldEnuPositionM": [
+          -103.435,
+          23.62,
+          30.784
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          70.33,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          3078.37,
+          -10343.5,
+          2362.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          70.33,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-1314620487",
+      "name": "中山新邨(第三座) Edifício Chong San Sang Chuen (Bloco 3)",
+      "nameEn": "São Lourenço Urban Landmark (1314620487)",
+      "file": "landmarks/sao-lourenco-lm-1314620487.glb",
+      "wgs84": {
+        "lon": 113.532873,
+        "lat": 22.187984,
+        "baseAltM": 23.4
+      },
+      "threejs": {
+        "positionM": [
+          -136.848,
+          23.4,
+          -20.375
+        ],
+        "rotationYDeg": 112.09,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          136.848,
+          23.4,
+          -20.375
+        ],
+        "worldEnuPositionM": [
+          -136.848,
+          23.4,
+          20.375
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -112.09,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          2037.48,
+          -13684.77,
+          2340.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -112.09,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-655240813",
+      "name": "风顺堂区精品建筑 (655240813)",
+      "nameEn": "São Lourenço Urban Landmark (655240813)",
+      "file": "landmarks/sao-lourenco-lm-655240813.glb",
+      "wgs84": {
+        "lon": 113.534569,
+        "lat": 22.186607,
+        "baseAltM": 47.46
+      },
+      "threejs": {
+        "positionM": [
+          38.053,
+          47.46,
+          132.104
+        ],
+        "rotationYDeg": -13.32,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -38.053,
+          47.46,
+          132.104
+        ],
+        "worldEnuPositionM": [
+          38.053,
+          47.46,
+          -132.104
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          13.32,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -13210.42,
+          3805.34,
+          4746.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          13.32,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-655240804",
+      "name": "百麗閣 Belle Court Predio B",
+      "nameEn": "São Lourenço Urban Landmark (655240804)",
+      "file": "landmarks/sao-lourenco-lm-655240804.glb",
+      "wgs84": {
+        "lon": 113.535559,
+        "lat": 22.187053,
+        "baseAltM": 47.84
+      },
+      "threejs": {
+        "positionM": [
+          140.148,
+          47.84,
+          82.717
+        ],
+        "rotationYDeg": 215.07,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -140.148,
+          47.84,
+          82.717
+        ],
+        "worldEnuPositionM": [
+          140.148,
+          47.84,
+          -82.717
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -215.07,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -8271.74,
+          14014.78,
+          4784.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -215.07,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-655240806",
+      "name": "百麗閣 Belle Court Predio C",
+      "nameEn": "São Lourenço Urban Landmark (655240806)",
+      "file": "landmarks/sao-lourenco-lm-655240806.glb",
+      "wgs84": {
+        "lon": 113.535629,
+        "lat": 22.186958,
+        "baseAltM": 46.83
+      },
+      "threejs": {
+        "positionM": [
+          147.367,
+          46.83,
+          93.237
+        ],
+        "rotationYDeg": 34.75,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -147.367,
+          46.83,
+          93.237
+        ],
+        "worldEnuPositionM": [
+          147.367,
+          46.83,
+          -93.237
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -34.75,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -9323.7,
+          14736.65,
+          4683.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -34.75,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-655240810",
+      "name": "百麗閣 Belle Court Predio D",
+      "nameEn": "São Lourenço Urban Landmark (655240810)",
+      "file": "landmarks/sao-lourenco-lm-655240810.glb",
+      "wgs84": {
+        "lon": 113.535744,
+        "lat": 22.186836,
+        "baseAltM": 44.7
+      },
+      "threejs": {
+        "positionM": [
+          159.226,
+          44.7,
+          106.746
+        ],
+        "rotationYDeg": 34.29,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -159.226,
+          44.7,
+          106.746
+        ],
+        "worldEnuPositionM": [
+          159.226,
+          44.7,
+          -106.746
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -34.29,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -10674.64,
+          15922.6,
+          4470.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -34.29,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-1216382523",
+      "name": "媽閣站 Estação da Barra",
+      "nameEn": "Barra Station",
+      "file": "landmarks/sao-lourenco-lm-1216382523.glb",
+      "wgs84": {
+        "lon": 113.52942,
+        "lat": 22.183705,
+        "baseAltM": 2.57
+      },
+      "threejs": {
+        "positionM": [
+          -492.941,
+          2.57,
+          453.451
+        ],
+        "rotationYDeg": -96.68,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          492.941,
+          2.57,
+          453.451
+        ],
+        "worldEnuPositionM": [
+          -492.941,
+          2.57,
+          -453.451
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          96.68,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -45345.08,
+          -49294.06,
+          257.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          96.68,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-645348992",
+      "name": "陽明海景花園 Edifício Yang Ming Seaview",
+      "nameEn": "São Lourenço Urban Landmark (645348992)",
+      "file": "landmarks/sao-lourenco-lm-645348992.glb",
+      "wgs84": {
+        "lon": 113.536606,
+        "lat": 22.187344,
+        "baseAltM": 27.49
+      },
+      "threejs": {
+        "positionM": [
+          248.12,
+          27.49,
+          50.494
+        ],
+        "rotationYDeg": 145.4,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -248.12,
+          27.49,
+          50.494
+        ],
+        "worldEnuPositionM": [
+          248.12,
+          27.49,
+          -50.494
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -145.4,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -5049.42,
+          24812.03,
+          2749.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -145.4,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330074657",
+      "name": "百麗閣 Belle Court Predio A",
+      "nameEn": "São Lourenço Urban Landmark (330074657)",
+      "file": "landmarks/sao-lourenco-lm-330074657.glb",
+      "wgs84": {
+        "lon": 113.535389,
+        "lat": 22.187218,
+        "baseAltM": 49.23
+      },
+      "threejs": {
+        "positionM": [
+          122.616,
+          49.23,
+          64.446
+        ],
+        "rotationYDeg": -21.81,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -122.616,
+          49.23,
+          64.446
+        ],
+        "worldEnuPositionM": [
+          122.616,
+          49.23,
+          -64.446
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          21.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -6444.65,
+          12261.64,
+          4923.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          21.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-655240823",
+      "name": "风顺堂区精品建筑 (655240823)",
+      "nameEn": "São Lourenço Urban Landmark (655240823)",
+      "file": "landmarks/sao-lourenco-lm-655240823.glb",
+      "wgs84": {
+        "lon": 113.532781,
+        "lat": 22.185746,
+        "baseAltM": 41.43
+      },
+      "threejs": {
+        "positionM": [
+          -146.335,
+          41.43,
+          227.445
+        ],
+        "rotationYDeg": -43.44,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          146.335,
+          41.43,
+          227.445
+        ],
+        "worldEnuPositionM": [
+          -146.335,
+          41.43,
+          -227.445
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          43.44,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -22744.52,
+          -14633.53,
+          4143.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          43.44,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-377731892",
+      "name": "湖景花園 Lake View Garden",
+      "nameEn": "São Lourenço Urban Landmark (377731892)",
+      "file": "landmarks/sao-lourenco-lm-377731892.glb",
+      "wgs84": {
+        "lon": 113.537142,
+        "lat": 22.188093,
+        "baseAltM": 32.08
+      },
+      "threejs": {
+        "positionM": [
+          303.396,
+          32.08,
+          -32.445
+        ],
+        "rotationYDeg": 132.92,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -303.396,
+          32.08,
+          -32.445
+        ],
+        "worldEnuPositionM": [
+          303.396,
+          32.08,
+          32.445
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -132.92,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          3244.47,
+          30339.56,
+          3208.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -132.92,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-693557248",
+      "name": "风顺堂区精品建筑 (693557248)",
+      "nameEn": "São Lourenço Urban Landmark (693557248)",
+      "file": "landmarks/sao-lourenco-lm-693557248.glb",
+      "wgs84": {
+        "lon": 113.532726,
+        "lat": 22.185935,
+        "baseAltM": 43.58
+      },
+      "threejs": {
+        "positionM": [
+          -152.007,
+          43.58,
+          206.517
+        ],
+        "rotationYDeg": -16.4,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          152.007,
+          43.58,
+          206.517
+        ],
+        "worldEnuPositionM": [
+          -152.007,
+          43.58,
+          -206.517
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          16.4,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -20651.67,
+          -15200.72,
+          4358.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          16.4,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-414639021",
+      "name": "嘉輝大廈 Edifício Ka Fai",
+      "nameEn": "São Lourenço Urban Landmark (414639021)",
+      "file": "landmarks/sao-lourenco-lm-414639021.glb",
+      "wgs84": {
+        "lon": 113.538707,
+        "lat": 22.190809,
+        "baseAltM": 38.19
+      },
+      "threejs": {
+        "positionM": [
+          464.787,
+          38.19,
+          -333.195
+        ],
+        "rotationYDeg": -133.92,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -464.787,
+          38.19,
+          -333.195
+        ],
+        "worldEnuPositionM": [
+          464.787,
+          38.19,
+          333.195
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          133.92,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          33319.5,
+          46478.73,
+          3819.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          133.92,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-377731890",
+      "name": "富都大廈 Edifício Fu Tou",
+      "nameEn": "São Lourenço Urban Landmark (377731890)",
+      "file": "landmarks/sao-lourenco-lm-377731890.glb",
+      "wgs84": {
+        "lon": 113.537186,
+        "lat": 22.187855,
+        "baseAltM": 22.6
+      },
+      "threejs": {
+        "positionM": [
+          307.933,
+          22.6,
+          -6.09
+        ],
+        "rotationYDeg": 139.17,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -307.933,
+          22.6,
+          -6.09
+        ],
+        "worldEnuPositionM": [
+          307.933,
+          22.6,
+          6.09
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -139.17,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          609.03,
+          30793.32,
+          2260.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -139.17,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-414639022",
+      "name": "金麗閣 Edifício Kam Lai",
+      "nameEn": "São Lourenço Urban Landmark (414639022)",
+      "file": "landmarks/sao-lourenco-lm-414639022.glb",
+      "wgs84": {
+        "lon": 113.538619,
+        "lat": 22.190711,
+        "baseAltM": 36.13
+      },
+      "threejs": {
+        "positionM": [
+          455.712,
+          36.13,
+          -322.343
+        ],
+        "rotationYDeg": -131.03,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -455.712,
+          36.13,
+          -322.343
+        ],
+        "worldEnuPositionM": [
+          455.712,
+          36.13,
+          322.343
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          131.03,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          32234.32,
+          45571.22,
+          3613.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          131.03,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-659517910",
+      "name": "家和閣 Edifício Ka Vo",
+      "nameEn": "São Lourenço Urban Landmark (659517910)",
+      "file": "landmarks/sao-lourenco-lm-659517910.glb",
+      "wgs84": {
+        "lon": 113.537345,
+        "lat": 22.188556,
+        "baseAltM": 40.24
+      },
+      "threejs": {
+        "positionM": [
+          324.33,
+          40.24,
+          -83.714
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -324.33,
+          40.24,
+          -83.714
+        ],
+        "worldEnuPositionM": [
+          324.33,
+          40.24,
+          83.714
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          8371.4,
+          32433.02,
+          4024.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-655240816",
+      "name": "风顺堂区精品建筑 (655240816)",
+      "nameEn": "São Lourenço Urban Landmark (655240816)",
+      "file": "landmarks/sao-lourenco-lm-655240816.glb",
+      "wgs84": {
+        "lon": 113.534702,
+        "lat": 22.186404,
+        "baseAltM": 40.24
+      },
+      "threejs": {
+        "positionM": [
+          51.769,
+          40.24,
+          154.583
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -51.769,
+          40.24,
+          154.583
+        ],
+        "worldEnuPositionM": [
+          51.769,
+          40.24,
+          -154.583
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -15458.3,
+          5176.91,
+          4024.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330079149",
+      "name": "明珠台 Edifício Pearl Terrace",
+      "nameEn": "São Lourenço Urban Landmark (330079149)",
+      "file": "landmarks/sao-lourenco-lm-330079149.glb",
+      "wgs84": {
+        "lon": 113.535515,
+        "lat": 22.187604,
+        "baseAltM": 44.2
+      },
+      "threejs": {
+        "positionM": [
+          135.61,
+          44.2,
+          21.704
+        ],
+        "rotationYDeg": 138.98,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -135.61,
+          44.2,
+          21.704
+        ],
+        "worldEnuPositionM": [
+          135.61,
+          44.2,
+          -21.704
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -138.98,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -2170.36,
+          13561.02,
+          4420.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -138.98,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330074665",
+      "name": "西望洋花園(第十三座) Jardim da Penha",
+      "nameEn": "São Lourenço Urban Landmark (330074665)",
+      "file": "landmarks/sao-lourenco-lm-330074665.glb",
+      "wgs84": {
+        "lon": 113.533307,
+        "lat": 22.187177,
+        "baseAltM": 31.12
+      },
+      "threejs": {
+        "positionM": [
+          -92.091,
+          31.12,
+          68.987
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          92.091,
+          31.12,
+          68.987
+        ],
+        "worldEnuPositionM": [
+          -92.091,
+          31.12,
+          -68.987
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -6898.65,
+          -9209.12,
+          3112.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330074664",
+      "name": "西望洋花園(第十二座) Jardim da Penha",
+      "nameEn": "São Lourenço Urban Landmark (330074664)",
+      "file": "landmarks/sao-lourenco-lm-330074664.glb",
+      "wgs84": {
+        "lon": 113.533647,
+        "lat": 22.187225,
+        "baseAltM": 36.63
+      },
+      "threejs": {
+        "positionM": [
+          -57.028,
+          36.63,
+          63.671
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          57.028,
+          36.63,
+          63.671
+        ],
+        "worldEnuPositionM": [
+          -57.028,
+          36.63,
+          -63.671
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -6367.14,
+          -5702.85,
+          3663.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330074662",
+      "name": "西望洋花園(第十座) Jardim da Penha",
+      "nameEn": "São Lourenço Urban Landmark (330074662)",
+      "file": "landmarks/sao-lourenco-lm-330074662.glb",
+      "wgs84": {
+        "lon": 113.534492,
+        "lat": 22.18735,
+        "baseAltM": 40.21
+      },
+      "threejs": {
+        "positionM": [
+          30.113,
+          40.21,
+          49.83
+        ],
+        "rotationYDeg": -7.93,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -30.113,
+          40.21,
+          49.83
+        ],
+        "worldEnuPositionM": [
+          30.113,
+          40.21,
+          -49.83
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          7.93,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -4982.98,
+          3011.27,
+          4021.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          7.93,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330074663",
+      "name": "西望洋花園(第十一座) Jardim da Penha",
+      "nameEn": "São Lourenço Urban Landmark (330074663)",
+      "file": "landmarks/sao-lourenco-lm-330074663.glb",
+      "wgs84": {
+        "lon": 113.534055,
+        "lat": 22.187354,
+        "baseAltM": 34.32
+      },
+      "threejs": {
+        "positionM": [
+          -14.953,
+          34.32,
+          49.387
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          14.953,
+          34.32,
+          49.387
+        ],
+        "worldEnuPositionM": [
+          -14.953,
+          34.32,
+          -49.387
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -4938.68,
+          -1495.32,
+          3432.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-414639027",
+      "name": "灣景樓 Edifício Wan Keng",
+      "nameEn": "São Lourenço Urban Landmark (414639027)",
+      "file": "landmarks/sao-lourenco-lm-414639027.glb",
+      "wgs84": {
+        "lon": 113.539182,
+        "lat": 22.191332,
+        "baseAltM": 57.04
+      },
+      "threejs": {
+        "positionM": [
+          513.772,
+          57.04,
+          -391.108
+        ],
+        "rotationYDeg": 45.39,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -513.772,
+          57.04,
+          -391.108
+        ],
+        "worldEnuPositionM": [
+          513.772,
+          57.04,
+          391.108
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -45.39,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          39110.83,
+          51377.2,
+          5704.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -45.39,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-414639026",
+      "name": "昌輝大廈 Edifício Cheong Fai",
+      "nameEn": "São Lourenço Urban Landmark (414639026)",
+      "file": "landmarks/sao-lourenco-lm-414639026.glb",
+      "wgs84": {
+        "lon": 113.539015,
+        "lat": 22.191147,
+        "baseAltM": 50.56
+      },
+      "threejs": {
+        "positionM": [
+          496.55,
+          50.56,
+          -370.623
+        ],
+        "rotationYDeg": 44.08,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -496.55,
+          50.56,
+          -370.623
+        ],
+        "worldEnuPositionM": [
+          496.55,
+          50.56,
+          370.623
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -44.08,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          37062.27,
+          49655.0,
+          5056.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -44.08,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-279962712",
+      "name": "海天大廈(I,J,K座)",
+      "nameEn": "São Lourenço Urban Landmark (279962712)",
+      "file": "landmarks/sao-lourenco-lm-279962712.glb",
+      "wgs84": {
+        "lon": 113.538219,
+        "lat": 22.190427,
+        "baseAltM": 26.11
+      },
+      "threejs": {
+        "positionM": [
+          414.462,
+          26.11,
+          -290.895
+        ],
+        "rotationYDeg": 133.56,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -414.462,
+          26.11,
+          -290.895
+        ],
+        "worldEnuPositionM": [
+          414.462,
+          26.11,
+          290.895
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -133.56,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          29089.51,
+          41446.2,
+          2611.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -133.56,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-664890997",
+      "name": "湯臣主教山壹號 One Penha Hill",
+      "nameEn": "São Lourenço Urban Landmark (664890997)",
+      "file": "landmarks/sao-lourenco-lm-664890997.glb",
+      "wgs84": {
+        "lon": 113.536327,
+        "lat": 22.187775,
+        "baseAltM": 31.39
+      },
+      "threejs": {
+        "positionM": [
+          219.348,
+          31.39,
+          2.768
+        ],
+        "rotationYDeg": 34.85,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -219.348,
+          31.39,
+          2.768
+        ],
+        "worldEnuPositionM": [
+          219.348,
+          31.39,
+          -2.768
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -34.85,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -276.83,
+          21934.82,
+          3139.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -34.85,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-391315454",
+      "name": "德豐大廈 Edifício Tak Fong",
+      "nameEn": "São Lourenço Urban Landmark (391315454)",
+      "file": "landmarks/sao-lourenco-lm-391315454.glb",
+      "wgs84": {
+        "lon": 113.53857,
+        "lat": 22.190546,
+        "baseAltM": 34.19
+      },
+      "threejs": {
+        "positionM": [
+          450.659,
+          34.19,
+          -304.072
+        ],
+        "rotationYDeg": -134.37,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -450.659,
+          34.19,
+          -304.072
+        ],
+        "worldEnuPositionM": [
+          450.659,
+          34.19,
+          304.072
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          134.37,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          30407.23,
+          45065.91,
+          3419.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          134.37,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-799174337",
+      "name": "风顺堂区精品建筑 (799174337)",
+      "nameEn": "São Lourenço Urban Landmark (799174337)",
+      "file": "landmarks/sao-lourenco-lm-799174337.glb",
+      "wgs84": {
+        "lon": 113.532094,
+        "lat": 22.182593,
+        "baseAltM": 41.54
+      },
+      "threejs": {
+        "positionM": [
+          -217.183,
+          41.54,
+          576.586
+        ],
+        "rotationYDeg": 10.06,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          217.183,
+          41.54,
+          576.586
+        ],
+        "worldEnuPositionM": [
+          -217.183,
+          41.54,
+          -576.586
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -10.06,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -57658.57,
+          -21718.26,
+          4154.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -10.06,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-1226373012",
+      "name": "风顺堂区精品建筑 (1226373012)",
+      "nameEn": "São Lourenço Urban Landmark (1226373012)",
+      "file": "landmarks/sao-lourenco-lm-1226373012.glb",
+      "wgs84": {
+        "lon": 113.53638,
+        "lat": 22.186908,
+        "baseAltM": 32.98
+      },
+      "threejs": {
+        "positionM": [
+          224.814,
+          32.98,
+          98.774
+        ],
+        "rotationYDeg": 233.98,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -224.814,
+          32.98,
+          98.774
+        ],
+        "worldEnuPositionM": [
+          224.814,
+          32.98,
+          -98.774
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -233.98,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -9877.37,
+          22481.39,
+          3298.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -233.98,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-655240814",
+      "name": "风顺堂区精品建筑 (655240814)",
+      "nameEn": "São Lourenço Urban Landmark (655240814)",
+      "file": "landmarks/sao-lourenco-lm-655240814.glb",
+      "wgs84": {
+        "lon": 113.534506,
+        "lat": 22.18646,
+        "baseAltM": 42.33
+      },
+      "threejs": {
+        "positionM": [
+          31.556,
+          42.33,
+          148.382
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -31.556,
+          42.33,
+          148.382
+        ],
+        "worldEnuPositionM": [
+          31.556,
+          42.33,
+          -148.382
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -14838.2,
+          3155.64,
+          4233.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-799174334",
+      "name": "风顺堂区精品建筑 (799174334)",
+      "nameEn": "São Lourenço Urban Landmark (799174334)",
+      "file": "landmarks/sao-lourenco-lm-799174334.glb",
+      "wgs84": {
+        "lon": 113.532409,
+        "lat": 22.182783,
+        "baseAltM": 44.21
+      },
+      "threejs": {
+        "positionM": [
+          -184.698,
+          44.21,
+          555.546
+        ],
+        "rotationYDeg": 46.27,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          184.698,
+          44.21,
+          555.546
+        ],
+        "worldEnuPositionM": [
+          -184.698,
+          44.21,
+          -555.546
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -46.27,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -55554.65,
+          -18469.8,
+          4421.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -46.27,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-315140065",
+      "name": "藝舍 Hotels",
+      "nameEn": "São Lourenço Urban Landmark (315140065)",
+      "file": "landmarks/sao-lourenco-lm-315140065.glb",
+      "wgs84": {
+        "lon": 113.535992,
+        "lat": 22.193825,
+        "baseAltM": 8.97
+      },
+      "threejs": {
+        "positionM": [
+          184.801,
+          8.97,
+          -667.165
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -184.801,
+          8.97,
+          -667.165
+        ],
+        "worldEnuPositionM": [
+          184.801,
+          8.97,
+          667.165
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          66716.51,
+          18480.12,
+          897.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-391325890",
+      "name": "新威大廈 Edifício San Vai",
+      "nameEn": "São Lourenço Urban Landmark (391325890)",
+      "file": "landmarks/sao-lourenco-lm-391325890.glb",
+      "wgs84": {
+        "lon": 113.535761,
+        "lat": 22.193314,
+        "baseAltM": 11.8
+      },
+      "threejs": {
+        "positionM": [
+          160.979,
+          11.8,
+          -610.581
+        ],
+        "rotationYDeg": 145.34,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -160.979,
+          11.8,
+          -610.581
+        ],
+        "worldEnuPositionM": [
+          160.979,
+          11.8,
+          610.581
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -145.34,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          61058.07,
+          16097.91,
+          1180.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -145.34,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-414639018",
+      "name": "嘉華閣 Ka Va Kok",
+      "nameEn": "São Lourenço Urban Landmark (414639018)",
+      "file": "landmarks/sao-lourenco-lm-414639018.glb",
+      "wgs84": {
+        "lon": 113.538499,
+        "lat": 22.191212,
+        "baseAltM": 34.03
+      },
+      "threejs": {
+        "positionM": [
+          443.337,
+          34.03,
+          -377.82
+        ],
+        "rotationYDeg": 45.48,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -443.337,
+          34.03,
+          -377.82
+        ],
+        "worldEnuPositionM": [
+          443.337,
+          34.03,
+          377.82
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -45.48,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          37782.03,
+          44333.71,
+          3403.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -45.48,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-761767156",
+      "name": "金富樓(A-C座) Edifício Kam Fu",
+      "nameEn": "São Lourenço Urban Landmark (761767156)",
+      "file": "landmarks/sao-lourenco-lm-761767156.glb",
+      "wgs84": {
+        "lon": 113.535585,
+        "lat": 22.188531,
+        "baseAltM": 35.55
+      },
+      "threejs": {
+        "positionM": [
+          142.829,
+          35.55,
+          -80.946
+        ],
+        "rotationYDeg": -178.48,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -142.829,
+          35.55,
+          -80.946
+        ],
+        "worldEnuPositionM": [
+          142.829,
+          35.55,
+          80.946
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          178.48,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          8094.57,
+          14282.9,
+          3555.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          178.48,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330079164",
+      "name": "金富樓(D,E座) Edifício Kam Fu",
+      "nameEn": "São Lourenço Urban Landmark (330079164)",
+      "file": "landmarks/sao-lourenco-lm-330079164.glb",
+      "wgs84": {
+        "lon": 113.53562,
+        "lat": 22.188672,
+        "baseAltM": 35.29
+      },
+      "threejs": {
+        "positionM": [
+          146.438,
+          35.29,
+          -96.559
+        ],
+        "rotationYDeg": 91.49,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -146.438,
+          35.29,
+          -96.559
+        ],
+        "worldEnuPositionM": [
+          146.438,
+          35.29,
+          96.559
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -91.49,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          9655.9,
+          14643.84,
+          3529.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -91.49,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-799174336",
+      "name": "风顺堂区精品建筑 (799174336)",
+      "nameEn": "São Lourenço Urban Landmark (799174336)",
+      "file": "landmarks/sao-lourenco-lm-799174336.glb",
+      "wgs84": {
+        "lon": 113.532334,
+        "lat": 22.182456,
+        "baseAltM": 36.81
+      },
+      "threejs": {
+        "positionM": [
+          -192.432,
+          36.81,
+          591.756
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          192.432,
+          36.81,
+          591.756
+        ],
+        "worldEnuPositionM": [
+          -192.432,
+          36.81,
+          -591.756
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -59175.61,
+          -19243.25,
+          3681.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-693557246",
+      "name": "风顺堂区精品建筑 (693557246)",
+      "nameEn": "São Lourenço Urban Landmark (693557246)",
+      "file": "landmarks/sao-lourenco-lm-693557246.glb",
+      "wgs84": {
+        "lon": 113.532284,
+        "lat": 22.185868,
+        "baseAltM": 27.36
+      },
+      "threejs": {
+        "positionM": [
+          -197.589,
+          27.36,
+          213.936
+        ],
+        "rotationYDeg": 216.19,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          197.589,
+          27.36,
+          213.936
+        ],
+        "worldEnuPositionM": [
+          -197.589,
+          27.36,
+          -213.936
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -216.19,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -21393.58,
+          -19758.87,
+          2736.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -216.19,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-1265035539",
+      "name": "明珠台 Edifício Pearl Terrace",
+      "nameEn": "São Lourenço Urban Landmark (1265035539)",
+      "file": "landmarks/sao-lourenco-lm-1265035539.glb",
+      "wgs84": {
+        "lon": 113.535353,
+        "lat": 22.187891,
+        "baseAltM": 41.3
+      },
+      "threejs": {
+        "positionM": [
+          118.904,
+          41.3,
+          -10.077
+        ],
+        "rotationYDeg": 219.75,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -118.904,
+          41.3,
+          -10.077
+        ],
+        "worldEnuPositionM": [
+          118.904,
+          41.3,
+          10.077
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -219.75,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1007.67,
+          11890.39,
+          4130.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -219.75,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330074207",
+      "name": "新竹苑 San Chok Un",
+      "nameEn": "São Lourenço Urban Landmark (330074207)",
+      "file": "landmarks/sao-lourenco-lm-330074207.glb",
+      "wgs84": {
+        "lon": 113.536106,
+        "lat": 22.186591,
+        "baseAltM": 38.33
+      },
+      "threejs": {
+        "positionM": [
+          196.557,
+          38.33,
+          133.876
+        ],
+        "rotationYDeg": 77.86,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -196.557,
+          38.33,
+          133.876
+        ],
+        "worldEnuPositionM": [
+          196.557,
+          38.33,
+          -133.876
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -77.86,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -13387.6,
+          19655.75,
+          3833.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -77.86,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-693557247",
+      "name": "风顺堂区精品建筑 (693557247)",
+      "nameEn": "São Lourenço Urban Landmark (693557247)",
+      "file": "landmarks/sao-lourenco-lm-693557247.glb",
+      "wgs84": {
+        "lon": 113.532364,
+        "lat": 22.186131,
+        "baseAltM": 30.41
+      },
+      "threejs": {
+        "positionM": [
+          -189.339,
+          30.41,
+          184.813
+        ],
+        "rotationYDeg": 117.09,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          189.339,
+          30.41,
+          184.813
+        ],
+        "worldEnuPositionM": [
+          -189.339,
+          30.41,
+          -184.813
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -117.09,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -18481.3,
+          -18933.87,
+          3041.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -117.09,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-377714797",
+      "name": "美華閣 Edifício Mayfair Court",
+      "nameEn": "São Lourenço Urban Landmark (377714797)",
+      "file": "landmarks/sao-lourenco-lm-377714797.glb",
+      "wgs84": {
+        "lon": 113.536435,
+        "lat": 22.192916,
+        "baseAltM": 19.61
+      },
+      "threejs": {
+        "positionM": [
+          230.486,
+          19.61,
+          -566.509
+        ],
+        "rotationYDeg": -32.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -230.486,
+          19.61,
+          -566.509
+        ],
+        "worldEnuPositionM": [
+          230.486,
+          19.61,
+          566.509
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          32.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          56650.9,
+          23048.58,
+          1961.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          32.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-378949325",
+      "name": "新城大廈 Edifício Sun Seng",
+      "nameEn": "São Lourenço Urban Landmark (378949325)",
+      "file": "landmarks/sao-lourenco-lm-378949325.glb",
+      "wgs84": {
+        "lon": 113.533786,
+        "lat": 22.190617,
+        "baseAltM": 12.45
+      },
+      "threejs": {
+        "positionM": [
+          -42.694,
+          12.45,
+          -311.934
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          42.694,
+          12.45,
+          -311.934
+        ],
+        "worldEnuPositionM": [
+          -42.694,
+          12.45,
+          311.934
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          31193.43,
+          -4269.4,
+          1245.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-693557245",
+      "name": "风顺堂区精品建筑 (693557245)",
+      "nameEn": "São Lourenço Urban Landmark (693557245)",
+      "file": "landmarks/sao-lourenco-lm-693557245.glb",
+      "wgs84": {
+        "lon": 113.532409,
+        "lat": 22.185715,
+        "baseAltM": 29.26
+      },
+      "threejs": {
+        "positionM": [
+          -184.698,
+          29.26,
+          230.878
+        ],
+        "rotationYDeg": 227.38,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          184.698,
+          29.26,
+          230.878
+        ],
+        "worldEnuPositionM": [
+          -184.698,
+          29.26,
+          -230.878
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -227.38,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -23087.79,
+          -18469.8,
+          2926.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -227.38,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330079150",
+      "name": "金龍花園 Edifício Kam Long",
+      "nameEn": "São Lourenço Urban Landmark (330079150)",
+      "file": "landmarks/sao-lourenco-lm-330079150.glb",
+      "wgs84": {
+        "lon": 113.535238,
+        "lat": 22.187733,
+        "baseAltM": 42.83
+      },
+      "threejs": {
+        "positionM": [
+          107.044,
+          42.83,
+          7.419
+        ],
+        "rotationYDeg": -38.11,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -107.044,
+          42.83,
+          7.419
+        ],
+        "worldEnuPositionM": [
+          107.044,
+          42.83,
+          -7.419
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          38.11,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -741.91,
+          10704.44,
+          4283.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          38.11,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330074108",
+      "name": "富華樓 Edifício Maravilha",
+      "nameEn": "São Lourenço Urban Landmark (330074108)",
+      "file": "landmarks/sao-lourenco-lm-330074108.glb",
+      "wgs84": {
+        "lon": 113.535998,
+        "lat": 22.187519,
+        "baseAltM": 36.73
+      },
+      "threejs": {
+        "positionM": [
+          185.42,
+          36.73,
+          31.116
+        ],
+        "rotationYDeg": -118.65,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -185.42,
+          36.73,
+          31.116
+        ],
+        "worldEnuPositionM": [
+          185.42,
+          36.73,
+          -31.116
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          118.65,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -3111.59,
+          18541.99,
+          3673.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          118.65,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-645348993",
+      "name": "美景大廈 Edifício Mei Keng",
+      "nameEn": "São Lourenço Urban Landmark (645348993)",
+      "file": "landmarks/sao-lourenco-lm-645348993.glb",
+      "wgs84": {
+        "lon": 113.536801,
+        "lat": 22.187575,
+        "baseAltM": 25.2
+      },
+      "threejs": {
+        "positionM": [
+          268.23,
+          25.2,
+          24.915
+        ],
+        "rotationYDeg": -137.26,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -268.23,
+          25.2,
+          24.915
+        ],
+        "worldEnuPositionM": [
+          268.23,
+          25.2,
+          -24.915
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          137.26,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -2491.49,
+          26822.98,
+          2520.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          137.26,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330079159",
+      "name": "金龍閣(D,E,F座) Edifício Golden Dragon",
+      "nameEn": "São Lourenço Urban Landmark (330079159)",
+      "file": "landmarks/sao-lourenco-lm-330079159.glb",
+      "wgs84": {
+        "lon": 113.535599,
+        "lat": 22.1881,
+        "baseAltM": 38.28
+      },
+      "threejs": {
+        "positionM": [
+          144.273,
+          38.28,
+          -33.22
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -144.273,
+          38.28,
+          -33.22
+        ],
+        "worldEnuPositionM": [
+          144.273,
+          38.28,
+          33.22
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          3321.98,
+          14427.28,
+          3828.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-761767158",
+      "name": "金龍閣(A,B,C座) Edifício Golden Dragon",
+      "nameEn": "São Lourenço Urban Landmark (761767158)",
+      "file": "landmarks/sao-lourenco-lm-761767158.glb",
+      "wgs84": {
+        "lon": 113.535593,
+        "lat": 22.188253,
+        "baseAltM": 37.07
+      },
+      "threejs": {
+        "positionM": [
+          143.654,
+          37.07,
+          -50.162
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -143.654,
+          37.07,
+          -50.162
+        ],
+        "worldEnuPositionM": [
+          143.654,
+          37.07,
+          50.162
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          5016.2,
+          14365.4,
+          3707.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-401253262",
+      "name": "亨興閣 Edifício Hang Heng",
+      "nameEn": "São Lourenço Urban Landmark (401253262)",
+      "file": "landmarks/sao-lourenco-lm-401253262.glb",
+      "wgs84": {
+        "lon": 113.535805,
+        "lat": 22.188522,
+        "baseAltM": 35.47
+      },
+      "threejs": {
+        "positionM": [
+          165.517,
+          35.47,
+          -79.949
+        ],
+        "rotationYDeg": 100.98,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -165.517,
+          35.47,
+          -79.949
+        ],
+        "worldEnuPositionM": [
+          165.517,
+          35.47,
+          79.949
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -100.98,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          7994.91,
+          16551.67,
+          3547.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -100.98,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-206823847",
+      "name": "媽閣公務員大廈三座 Torres Habitacionais da Barra -Torre III",
+      "nameEn": "São Lourenço Urban Landmark (206823847)",
+      "file": "landmarks/sao-lourenco-lm-206823847.glb",
+      "wgs84": {
+        "lon": 113.530717,
+        "lat": 22.183239,
+        "baseAltM": 14.34
+      },
+      "threejs": {
+        "positionM": [
+          -359.187,
+          14.34,
+          505.052
+        ],
+        "rotationYDeg": -122.26,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          359.187,
+          14.34,
+          505.052
+        ],
+        "worldEnuPositionM": [
+          -359.187,
+          14.34,
+          -505.052
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          122.26,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -50505.23,
+          -35918.66,
+          1434.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          122.26,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-206823993",
+      "name": "媽閣公務員大廈二座 Torres Habitacionais da Barra -Torre II",
+      "nameEn": "São Lourenço Urban Landmark (206823993)",
+      "file": "landmarks/sao-lourenco-lm-206823993.glb",
+      "wgs84": {
+        "lon": 113.530928,
+        "lat": 22.183513,
+        "baseAltM": 12.55
+      },
+      "threejs": {
+        "positionM": [
+          -337.427,
+          12.55,
+          474.712
+        ],
+        "rotationYDeg": -31.91,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          337.427,
+          12.55,
+          474.712
+        ],
+        "worldEnuPositionM": [
+          -337.427,
+          12.55,
+          -474.712
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          31.91,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -47471.15,
+          -33742.71,
+          1255.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          31.91,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-206823884",
+      "name": "媽閣公務員大廈一座 Torres Habitacionais da Barra -Torre I",
+      "nameEn": "São Lourenço Urban Landmark (206823884)",
+      "file": "landmarks/sao-lourenco-lm-206823884.glb",
+      "wgs84": {
+        "lon": 113.531117,
+        "lat": 22.183788,
+        "baseAltM": 10.6
+      },
+      "threejs": {
+        "positionM": [
+          -317.936,
+          10.6,
+          444.26
+        ],
+        "rotationYDeg": -33.15,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          317.936,
+          10.6,
+          444.26
+        ],
+        "worldEnuPositionM": [
+          -317.936,
+          10.6,
+          -444.26
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          33.15,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -44426.0,
+          -31793.64,
+          1060.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          33.15,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-401253259",
+      "name": "山水苑 Vila San Sui",
+      "nameEn": "São Lourenço Urban Landmark (401253259)",
+      "file": "landmarks/sao-lourenco-lm-401253259.glb",
+      "wgs84": {
+        "lon": 113.536091,
+        "lat": 22.188642,
+        "baseAltM": 36.1
+      },
+      "threejs": {
+        "positionM": [
+          195.011,
+          36.1,
+          -93.237
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -195.011,
+          36.1,
+          -93.237
+        ],
+        "worldEnuPositionM": [
+          195.011,
+          36.1,
+          93.237
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          9323.7,
+          19501.06,
+          3610.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330079153",
+      "name": "龍騰閣 Long Tan Court",
+      "nameEn": "Long Tan Court",
+      "file": "landmarks/sao-lourenco-lm-330079153.glb",
+      "wgs84": {
+        "lon": 113.535448,
+        "lat": 22.187972,
+        "baseAltM": 40.3
+      },
+      "threejs": {
+        "positionM": [
+          128.701,
+          40.3,
+          -19.046
+        ],
+        "rotationYDeg": -139.71,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -128.701,
+          40.3,
+          -19.046
+        ],
+        "worldEnuPositionM": [
+          128.701,
+          40.3,
+          19.046
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          139.71,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1904.6,
+          12870.08,
+          4030.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          139.71,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-727818165",
+      "name": "華枝閣 Edifício Va Chi Kok",
+      "nameEn": "São Lourenço Urban Landmark (727818165)",
+      "file": "landmarks/sao-lourenco-lm-727818165.glb",
+      "wgs84": {
+        "lon": 113.538082,
+        "lat": 22.192625,
+        "baseAltM": 28.34
+      },
+      "threejs": {
+        "positionM": [
+          400.334,
+          28.34,
+          -534.286
+        ],
+        "rotationYDeg": 122.63,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -400.334,
+          28.34,
+          -534.286
+        ],
+        "worldEnuPositionM": [
+          400.334,
+          28.34,
+          534.286
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -122.63,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          53428.58,
+          40033.38,
+          2834.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -122.63,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-799174338",
+      "name": "风顺堂区精品建筑 (799174338)",
+      "nameEn": "São Lourenço Urban Landmark (799174338)",
+      "file": "landmarks/sao-lourenco-lm-799174338.glb",
+      "wgs84": {
+        "lon": 113.531846,
+        "lat": 22.182292,
+        "baseAltM": 27.09
+      },
+      "threejs": {
+        "positionM": [
+          -242.758,
+          27.09,
+          609.916
+        ],
+        "rotationYDeg": -87.23,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          242.758,
+          27.09,
+          609.916
+        ],
+        "worldEnuPositionM": [
+          -242.758,
+          27.09,
+          -609.916
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          87.23,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -60991.63,
+          -24275.78,
+          2709.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          87.23,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-330074106",
+      "name": "富麗樓 Edifício Magnifíco",
+      "nameEn": "São Lourenço Urban Landmark (330074106)",
+      "file": "landmarks/sao-lourenco-lm-330074106.glb",
+      "wgs84": {
+        "lon": 113.53614,
+        "lat": 22.187253,
+        "baseAltM": 35.96
+      },
+      "threejs": {
+        "positionM": [
+          200.064,
+          35.96,
+          60.571
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -200.064,
+          35.96,
+          60.571
+        ],
+        "worldEnuPositionM": [
+          200.064,
+          35.96,
+          -60.571
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -6057.08,
+          20006.38,
+          3596.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-414639033",
+      "name": "華南大廈 Edifício Wa Nam",
+      "nameEn": "São Lourenço Urban Landmark (414639033)",
+      "file": "landmarks/sao-lourenco-lm-414639033.glb",
+      "wgs84": {
+        "lon": 113.539467,
+        "lat": 22.191521,
+        "baseAltM": 53.67
+      },
+      "threejs": {
+        "positionM": [
+          543.163,
+          53.67,
+          -412.037
+        ],
+        "rotationYDeg": -136.12,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -543.163,
+          53.67,
+          -412.037
+        ],
+        "worldEnuPositionM": [
+          543.163,
+          53.67,
+          412.037
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          136.12,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          41203.68,
+          54316.28,
+          5367.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          136.12,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-655240825",
+      "name": "风顺堂区精品建筑 (655240825)",
+      "nameEn": "São Lourenço Urban Landmark (655240825)",
+      "file": "landmarks/sao-lourenco-lm-655240825.glb",
+      "wgs84": {
+        "lon": 113.532949,
+        "lat": 22.185515,
+        "baseAltM": 37.67
+      },
+      "threejs": {
+        "positionM": [
+          -129.01,
+          37.67,
+          253.024
+        ],
+        "rotationYDeg": 134.41,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          129.01,
+          37.67,
+          253.024
+        ],
+        "worldEnuPositionM": [
+          -129.01,
+          37.67,
+          -253.024
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -134.41,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -25302.45,
+          -12901.02,
+          3767.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -134.41,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-799174329",
+      "name": "风顺堂区精品建筑 (799174329)",
+      "nameEn": "São Lourenço Urban Landmark (799174329)",
+      "file": "landmarks/sao-lourenco-lm-799174329.glb",
+      "wgs84": {
+        "lon": 113.53334,
+        "lat": 22.184392,
+        "baseAltM": 37.53
+      },
+      "threejs": {
+        "positionM": [
+          -88.688,
+          37.53,
+          377.377
+        ],
+        "rotationYDeg": 225.61,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          88.688,
+          37.53,
+          377.377
+        ],
+        "worldEnuPositionM": [
+          -88.688,
+          37.53,
+          -377.377
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -225.61,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -37737.74,
+          -8868.81,
+          3753.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -225.61,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-856431743",
+      "name": "華僑銀行中心 OCBC Centre",
+      "nameEn": "OCBC Centre",
+      "file": "landmarks/sao-lourenco-lm-856431743.glb",
+      "wgs84": {
+        "lon": 113.539022,
+        "lat": 22.193831,
+        "baseAltM": 23.14
+      },
+      "threejs": {
+        "positionM": [
+          497.272,
+          23.14,
+          -667.83
+        ],
+        "rotationYDeg": 134.12,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -497.272,
+          23.14,
+          -667.83
+        ],
+        "worldEnuPositionM": [
+          497.272,
+          23.14,
+          667.83
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -134.12,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          66782.95,
+          49727.19,
+          2314.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -134.12,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-693557244",
+      "name": "风顺堂区精品建筑 (693557244)",
+      "nameEn": "São Lourenço Urban Landmark (693557244)",
+      "file": "landmarks/sao-lourenco-lm-693557244.glb",
+      "wgs84": {
+        "lon": 113.532562,
+        "lat": 22.185504,
+        "baseAltM": 29.37
+      },
+      "threejs": {
+        "positionM": [
+          -168.92,
+          29.37,
+          254.243
+        ],
+        "rotationYDeg": -39.63,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          168.92,
+          29.37,
+          254.243
+        ],
+        "worldEnuPositionM": [
+          -168.92,
+          29.37,
+          -254.243
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          39.63,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -25424.25,
+          -16891.98,
+          2937.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          39.63,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-774705123",
+      "name": "泉福半山 Chun Fok Penha",
+      "nameEn": "São Lourenço Urban Landmark (774705123)",
+      "file": "landmarks/sao-lourenco-lm-774705123.glb",
+      "wgs84": {
+        "lon": 113.536512,
+        "lat": 22.188597,
+        "baseAltM": 31.96
+      },
+      "threejs": {
+        "positionM": [
+          238.426,
+          31.96,
+          -88.254
+        ],
+        "rotationYDeg": 29.79,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -238.426,
+          31.96,
+          -88.254
+        ],
+        "worldEnuPositionM": [
+          238.426,
+          31.96,
+          88.254
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -29.79,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          8825.4,
+          23842.65,
+          3196.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -29.79,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-655240817",
+      "name": "风顺堂区精品建筑 (655240817)",
+      "nameEn": "São Lourenço Urban Landmark (655240817)",
+      "file": "landmarks/sao-lourenco-lm-655240817.glb",
+      "wgs84": {
+        "lon": 113.534557,
+        "lat": 22.186321,
+        "baseAltM": 36.52
+      },
+      "threejs": {
+        "positionM": [
+          36.816,
+          36.52,
+          163.774
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -36.816,
+          36.52,
+          163.774
+        ],
+        "worldEnuPositionM": [
+          36.816,
+          36.52,
+          -163.774
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -16377.38,
+          3681.59,
+          3652.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-727536835",
+      "name": "群安大廈 Edifício Kuan On (Predio I)",
+      "nameEn": "São Lourenço Urban Landmark (727536835)",
+      "file": "landmarks/sao-lourenco-lm-727536835.glb",
+      "wgs84": {
+        "lon": 113.538328,
+        "lat": 22.192721,
+        "baseAltM": 31.05
+      },
+      "threejs": {
+        "positionM": [
+          425.703,
+          31.05,
+          -544.916
+        ],
+        "rotationYDeg": 125.08,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -425.703,
+          31.05,
+          -544.916
+        ],
+        "worldEnuPositionM": [
+          425.703,
+          31.05,
+          544.916
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -125.08,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          54491.61,
+          42570.27,
+          3105.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -125.08,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-659929146",
+      "name": "永豐大廈 Edifício Veng Fong",
+      "nameEn": "São Lourenço Urban Landmark (659929146)",
+      "file": "landmarks/sao-lourenco-lm-659929146.glb",
+      "wgs84": {
+        "lon": 113.536766,
+        "lat": 22.191998,
+        "baseAltM": 23.74
+      },
+      "threejs": {
+        "positionM": [
+          264.62,
+          23.74,
+          -464.856
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -264.62,
+          23.74,
+          -464.856
+        ],
+        "worldEnuPositionM": [
+          264.62,
+          23.74,
+          464.856
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          46485.63,
+          26462.04,
+          2374.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-659929144",
+      "name": "豐富大廈 Edifício Fong Fu",
+      "nameEn": "São Lourenço Urban Landmark (659929144)",
+      "file": "landmarks/sao-lourenco-lm-659929144.glb",
+      "wgs84": {
+        "lon": 113.536753,
+        "lat": 22.191899,
+        "baseAltM": 23.93
+      },
+      "threejs": {
+        "positionM": [
+          263.28,
+          23.93,
+          -453.894
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -263.28,
+          23.93,
+          -453.894
+        ],
+        "worldEnuPositionM": [
+          263.28,
+          23.93,
+          453.894
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          45389.38,
+          26327.98,
+          2393.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lourenco-lm-799174331",
+      "name": "风顺堂区精品建筑 (799174331)",
+      "nameEn": "São Lourenço Urban Landmark (799174331)",
+      "file": "landmarks/sao-lourenco-lm-799174331.glb",
+      "wgs84": {
+        "lon": 113.532643,
+        "lat": 22.183062,
+        "baseAltM": 36.86
+      },
+      "threejs": {
+        "positionM": [
+          -160.567,
+          36.86,
+          524.652
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          160.567,
+          36.86,
+          524.652
+        ],
+        "worldEnuPositionM": [
+          -160.567,
+          36.86,
+          -524.652
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -52465.2,
+          -16056.66,
+          3686.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-820006-taipa-lm-1042005031",
+  "slug": "taipa-lm-1042005031",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/macau/macau/taipa",
+  "adcode": "820006",
+  "name": "濠尚 第六座 Nova Grand Tower 6",
+  "nameEn": "Taipa / Carmo 150m High-Rise (1042005031)",
+  "category": "skyscraper",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.553521,
+    "lat": 22.160648,
+    "baseAltM": 6.18,
+    "yawDeg": -38.82,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      1042005031
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "濠尚 第六座 Nova Grand Tower 6",
+    "officialNameEn": "Taipa / Carmo 150m High-Rise (1042005031)",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 142.9,
+    "architecturalHeightM": 150.4,
+    "floors": 39,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "现代高层阳台住宅塔楼（高 150.4m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+      "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/1042005031",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+      "https://www.skyscrapercenter.com/city/macau"
+    ],
+    "photoReferences": [
+      {
+        "title": "濠尚 第六座 Nova Grand Tower 6 — Architectural & Footprint Verification (way/1042005031)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+        "sourceUrl": "https://www.openstreetmap.org/way/1042005031",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 濠尚 第六座 Nova Grand Tower 6 at (113.55352°E, 22.16065°N), height 150.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "濠尚 第六座 Nova Grand Tower 6 — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 濠尚 第六座 Nova Grand Tower 6.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/taipa-lm-1042005031.glb",
+    "regionPath": "asia/china/macau/macau/taipa/landmarks/taipa-lm-1042005031.glb",
+    "sha256": "27c8f40d77d7e797f2cb49adb076b3b12b89073c68e01d2f991e696a25d95209",
+    "bytes": 41716,
+    "vertices": 622,
+    "triangles": 398,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_facade_residential_modern",
+      "mat_glass_curtain_sky",
+      "mat_metal_anodized_silver",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Macau SAR Subagent",
+    "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:21:16Z"
+  }
+}

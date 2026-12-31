@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-820005-sao-lourenco-lm-391325890",
+  "slug": "sao-lourenco-lm-391325890",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/macau/macau/sao-lourenco",
+  "adcode": "820005",
+  "name": "新威大廈 Edifício San Vai",
+  "nameEn": "São Lourenço Urban Landmark (391325890)",
+  "category": "commercial_landmark",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.535761,
+    "lat": 22.193314,
+    "baseAltM": 11.8,
+    "yawDeg": 145.34,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      391325890
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "新威大廈 Edifício San Vai",
+    "officialNameEn": "São Lourenço Urban Landmark (391325890)",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 47.0,
+    "architecturalHeightM": 49.5,
+    "floors": 13,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "基于 OSM 实测基底（36.6m × 24.2m）与高度（49.5m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/391325890",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+      "https://www.skyscrapercenter.com/city/macau"
+    ],
+    "photoReferences": [
+      {
+        "title": "新威大廈 Edifício San Vai — Architectural & Footprint Verification (way/391325890)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+        "sourceUrl": "https://www.openstreetmap.org/way/391325890",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 新威大廈 Edifício San Vai at (113.53576°E, 22.19331°N), height 49.5m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "新威大廈 Edifício San Vai — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 新威大廈 Edifício San Vai.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/sao-lourenco-lm-391325890.glb",
+    "regionPath": "asia/china/macau/macau/sao-lourenco/landmarks/sao-lourenco-lm-391325890.glb",
+    "sha256": "b625072fee4a7cdf25cae74681af72695c1a66d7dd867395edca7291ea5b8cdc",
+    "bytes": 86700,
+    "vertices": 1798,
+    "triangles": 986,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_charcoal",
+      "mat_glass_clear_structural",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Macau SAR Subagent",
+    "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:21:16Z"
+  }
+}

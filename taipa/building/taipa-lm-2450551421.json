@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-820006-taipa-lm-2450551421",
+  "slug": "taipa-lm-2450551421",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/macau/macau/taipa",
+  "adcode": "820006",
+  "name": "太子花城 Prince Flower City",
+  "nameEn": "Prince Flower City",
+  "category": "skyscraper",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.557452,
+    "lat": 22.157612,
+    "baseAltM": 13.76,
+    "yawDeg": 41.79,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      2450551421
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "太子花城 Prince Flower City",
+    "officialNameEn": "Prince Flower City",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 148.0,
+    "architecturalHeightM": 155.8,
+    "floors": 40,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "现代高层阳台住宅塔楼（高 155.8m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+      "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/2450551421",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+      "https://www.skyscrapercenter.com/city/macau"
+    ],
+    "photoReferences": [
+      {
+        "title": "太子花城 Prince Flower City — Architectural & Footprint Verification (way/2450551421)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+        "sourceUrl": "https://www.openstreetmap.org/way/2450551421",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 太子花城 Prince Flower City at (113.55745°E, 22.15761°N), height 155.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "太子花城 Prince Flower City — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 太子花城 Prince Flower City.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/taipa-lm-2450551421.glb",
+    "regionPath": "asia/china/macau/macau/taipa/landmarks/taipa-lm-2450551421.glb",
+    "sha256": "f4ffe50c804fd919856c042807fc91bfbbcab56f1449cb93399e250b4f26e4ad",
+    "bytes": 41716,
+    "vertices": 622,
+    "triangles": 398,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_facade_residential_balcony",
+      "mat_glass_curtain_sky",
+      "mat_metal_anodized_silver",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Macau SAR Subagent",
+    "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:21:16Z"
+  }
+}

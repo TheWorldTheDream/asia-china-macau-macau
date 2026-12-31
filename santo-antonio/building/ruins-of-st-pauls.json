@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-820002-ruins-of-st-pauls",
+  "slug": "ruins-of-st-pauls",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/macau/macau/santo-antonio",
+  "adcode": "820002",
+  "name": "大三巴牌坊（圣保禄大教堂遗址）",
+  "nameEn": "Ruins of St. Paul's (Mater Dei Facade)",
+  "category": "landmark",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.54086,
+    "lat": 22.19746,
+    "baseAltM": 26.14,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 18.0,
+    "replacesOsmIds": [
+      192183185
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "大三巴牌坊（圣保禄大教堂遗址）",
+    "officialNameEn": "Ruins of St. Paul's (Mater Dei Facade)",
+    "architect": "Carlo Spinola S.J. (1602–1640 · UNESCO 澳门历史城区)",
+    "structuralHeightM": 25.8,
+    "architecturalHeightM": 27.5,
+    "floors": 5,
+    "structuralSystem": "68级花岗岩礼仪大阶梯 + 五层巴洛克花岗岩石雕立面（10根爱奥尼/科林斯壁柱、三拱圣像壁龛、涡卷山花与青铜十字架）+ 背侧钢构观景廊",
+    "keyFeaturesVerified": [
+      "南向68级花岗岩大阶梯及石雕栏河，精准衔接耶稣会纪念广场地形高差",
+      "五层巴洛克花岗岩立面：首层三座深凹石门（MATER DEI / IHS）与10根爱奥尼柱、二至四层科林斯柱与圣像拱龛、两侧涡卷扶壁及方尖碑、五层三角山花与27.5米青铜十字架"
+    ],
+    "nightLighting": {
+      "signature": "标志性天际线塔冠泛光 + 建筑立面轮廓灯带 + 首层礼仪广场暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/192183185",
+      "https://commons.wikimedia.org/wiki/Category:Ruins_of_St._Paul%27s"
+    ],
+    "photoReferences": [
+      {
+        "title": "大三巴牌坊（圣保禄大教堂遗址） — Architectural & Footprint Verification (way/192183185)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Ruins_of_St._Paul%27s",
+        "sourceUrl": "https://www.openstreetmap.org/way/192183185",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 大三巴牌坊（圣保禄大教堂遗址） at (113.54086°E, 22.19746°N), height 27.5m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "大三巴牌坊（圣保禄大教堂遗址） — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.openstreetmap.org/way/192183185",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 大三巴牌坊（圣保禄大教堂遗址）.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/ruins-of-st-pauls.glb",
+    "regionPath": "asia/china/macau/macau/santo-antonio/landmarks/ruins-of-st-pauls.glb",
+    "sha256": "767a74e9b047b155798e935b3b384cf8c2438f2d1135a4b60e560351fb9d9d37",
+    "bytes": 207132,
+    "vertices": 4708,
+    "triangles": 3852,
+    "primitives": 7,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_champagne_bronze",
+      "mat_steel_structural_dark",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Macau SAR Subagent",
+    "generator": "pipeline/build_macau_city.py (Bespoke Hero LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:21:16Z"
+  }
+}

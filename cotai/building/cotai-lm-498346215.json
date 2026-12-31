@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-820007-cotai-lm-498346215",
+  "slug": "cotai-lm-498346215",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/macau/macau/cotai",
+  "adcode": "820007",
+  "name": "永利皇宮 Palácio Wynn",
+  "nameEn": "Wynn Palace",
+  "category": "skyscraper",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.571685,
+    "lat": 22.148043,
+    "baseAltM": 2.09,
+    "yawDeg": 92.98,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      498346215
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "永利皇宮 Palácio Wynn",
+    "officialNameEn": "Wynn Palace",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 111.3,
+    "architecturalHeightM": 117.2,
+    "floors": 30,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "基于 OSM 实测基底（260.0m × 220.0m）与高度（117.2m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/498346215",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+      "https://www.skyscrapercenter.com/city/macau"
+    ],
+    "photoReferences": [
+      {
+        "title": "永利皇宮 Palácio Wynn — Architectural & Footprint Verification (way/498346215)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+        "sourceUrl": "https://www.openstreetmap.org/way/498346215",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 永利皇宮 Palácio Wynn at (113.57168°E, 22.14804°N), height 117.2m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "永利皇宮 Palácio Wynn — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 永利皇宮 Palácio Wynn.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/cotai-lm-498346215.glb",
+    "regionPath": "asia/china/macau/macau/cotai/landmarks/cotai-lm-498346215.glb",
+    "sha256": "f6610c68f334ee1e8a484f8ab2d12b3d2fb97f8558e4de0485b941348e9392fd",
+    "bytes": 252592,
+    "vertices": 6143,
+    "triangles": 3172,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_gold",
+      "mat_glass_clear_structural",
+      "mat_metal_champagne_bronze",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Macau SAR Subagent",
+    "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:21:16Z"
+  }
+}

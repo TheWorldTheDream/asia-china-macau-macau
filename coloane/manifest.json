@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v6-a304d2bdbb90",
+  "id": "asia/china/macau/macau/coloane",
+  "adcode": "820008",
+  "name": "圣方济各堂区（路环市区 · 黑沙海滩 · 叠石塘山）",
+  "nameEn": "São Francisco Xavier / Coloane Parish (Coloane Village · Hac Sa Beach · Alto de Coloane)",
+  "description": "澳门南端山海生态绿肺圣方济各堂区（路环）：包含1928年葡式巴洛克路环圣方济各圣堂与马忌士前地、叠石塘山、黑沙海滩、竹湾与石排湾现代社区。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 113.5645,
+    "lat": 22.123,
+    "altM": 0.0
+  },
+  "bounds": [
+    113.54,
+    22.1,
+    113.603,
+    22.15068
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "圣方济各堂区（路环市区 · 黑沙海滩 · 叠石塘山）天际线总览",
+      "lon": 113.5645,
+      "lat": 22.123,
+      "altM": 460.0,
+      "headingDeg": 35,
+      "pitchDeg": -22
+    },
+    "walk": {
+      "name": "核心街区漫步",
+      "lon": 113.5645,
+      "lat": 22.123,
+      "altM": 6.5,
+      "headingDeg": 45,
+      "pitchDeg": 4
+    },
+    "drone": {
+      "name": "低空FPV穿越",
+      "lon": 113.5645,
+      "lat": 22.123,
+      "altM": 125.0,
+      "headingDeg": 60,
+      "pitchDeg": -10
+    },
+    "drive": {
+      "name": "城市主干道巡航",
+      "lon": 113.5645,
+      "lat": 22.123,
+      "altM": 7.0,
+      "headingDeg": 0,
+      "pitchDeg": -4
+    },
+    "cruise": {
+      "name": "水岸观景巡航",
+      "lon": 113.5645,
+      "lat": 22.123,
+      "altM": 14.5,
+      "headingDeg": 120,
+      "pitchDeg": 3
+    }
+  },
+  "stats": {
+    "buildingsCount": 1221,
+    "buildingsMidCount": 1135,
+    "landmarkCutouts": 86,
+    "landmarksCount": 82,
+    "landmarkBuildingsCount": 82,
+    "unmodeledOver100mCount": 0,
+    "heightSources": {
+      "osm": 476,
+      "dsm": 44,
+      "typology": 701
+    },
+    "buildingArchetypes": {
+      "residential_balcony_tower": 521,
+      "modern_curtain_tower": 353,
+      "jiangnan_heritage": 101,
+      "academic_campus": 157,
+      "financial_gold_tower": 3
+    },
+    "maxBuildingHeightM": 155.9,
+    "elevationRangeM": [
+      -0.55,
+      152.77
+    ],
+    "bytes": {
+      "terrainLow": 535140,
+      "terrainMid": 3645956,
+      "water": 1287212,
+      "roads": 1376248,
+      "buildingsLow": 1972224,
+      "buildingsMid": 4069716
+    },
+    "triangles": {
+      "terrainLow": 15470,
+      "terrainMid": 106594,
+      "water": 43687,
+      "roads": 21916,
+      "buildingsLow": 20997,
+      "buildingsMid": 54111
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+  "attribution": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 1,225 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-macau-macau",
+      "notes": "100% >100m towers (6) and city-representative landmarks refined to LoD3."
+    }
+  ]
+}

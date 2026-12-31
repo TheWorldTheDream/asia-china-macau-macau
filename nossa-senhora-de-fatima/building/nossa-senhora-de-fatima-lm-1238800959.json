@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-820001-nossa-senhora-de-fatima-lm-1238800959",
+  "slug": "nossa-senhora-de-fatima-lm-1238800959",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/macau/macau/nossa-senhora-de-fatima",
+  "adcode": "820001",
+  "name": "花地玛堂区精品建筑 (1238800959)",
+  "nameEn": "Fátima Parish Urban Landmark (1238800959)",
+  "category": "commercial_landmark",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.551564,
+    "lat": 22.206151,
+    "baseAltM": 22.61,
+    "yawDeg": 118.57,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      1238800959
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "花地玛堂区精品建筑 (1238800959)",
+    "officialNameEn": "Fátima Parish Urban Landmark (1238800959)",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 88.8,
+    "architecturalHeightM": 93.5,
+    "floors": 24,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "基于 OSM 实测基底（53.0m × 44.4m）与高度（93.5m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/1238800959",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+      "https://www.skyscrapercenter.com/city/macau"
+    ],
+    "photoReferences": [
+      {
+        "title": "花地玛堂区精品建筑 (1238800959) — Architectural & Footprint Verification (way/1238800959)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
+        "sourceUrl": "https://www.openstreetmap.org/way/1238800959",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 花地玛堂区精品建筑 (1238800959) at (113.55156°E, 22.20615°N), height 93.5m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "花地玛堂区精品建筑 (1238800959) — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 花地玛堂区精品建筑 (1238800959).",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/nossa-senhora-de-fatima-lm-1238800959.glb",
+    "regionPath": "asia/china/macau/macau/nossa-senhora-de-fatima/landmarks/nossa-senhora-de-fatima-lm-1238800959.glb",
+    "sha256": "220eff29183956ed631fd4d07cf9264158cfc8d83872dcb5c184e5826a60c3a3",
+    "bytes": 114060,
+    "vertices": 2518,
+    "triangles": 1346,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_charcoal",
+      "mat_glass_clear_structural",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Macau SAR Subagent",
+    "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:21:16Z"
+  }
+}

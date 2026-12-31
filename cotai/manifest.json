@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v6-57f63b9adbf4",
+  "id": "asia/china/macau/macau/cotai",
+  "adcode": "820007",
+  "name": "路氹填海区（金光大道 · 威尼斯人 · 巴黎人 · 摩珀斯 · 银河）",
+  "nameEn": "Cotai Reclamation Zone (Cotai Strip · The Venetian · The Parisian · Morpheus · Galaxy Macau)",
+  "description": "世界级综合度假建筑博览区路氹填海区（金光大道）：精雕威尼斯人圣马可钟楼与Y形酒店巨构、巴黎人162米半比例埃菲尔铁塔、扎哈·哈迪德自由外骨骼摩珀斯酒店及金顶澳门银河。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 113.5662,
+    "lat": 22.1465,
+    "altM": 0.0
+  },
+  "bounds": [
+    113.53263,
+    22.11228,
+    113.6057,
+    22.162
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "路氹填海区（金光大道 · 威尼斯人 · 巴黎人 · 摩珀斯 · 银河）天际线总览",
+      "lon": 113.5662,
+      "lat": 22.1465,
+      "altM": 460.0,
+      "headingDeg": 35,
+      "pitchDeg": -22
+    },
+    "walk": {
+      "name": "核心街区漫步",
+      "lon": 113.5662,
+      "lat": 22.1465,
+      "altM": 6.5,
+      "headingDeg": 45,
+      "pitchDeg": 4
+    },
+    "drone": {
+      "name": "低空FPV穿越",
+      "lon": 113.5662,
+      "lat": 22.1465,
+      "altM": 125.0,
+      "headingDeg": 60,
+      "pitchDeg": -10
+    },
+    "drive": {
+      "name": "城市主干道巡航",
+      "lon": 113.5662,
+      "lat": 22.1465,
+      "altM": 7.0,
+      "headingDeg": 0,
+      "pitchDeg": -4
+    },
+    "cruise": {
+      "name": "水岸观景巡航",
+      "lon": 113.5662,
+      "lat": 22.1465,
+      "altM": 14.5,
+      "headingDeg": 120,
+      "pitchDeg": 3
+    }
+  },
+  "stats": {
+    "buildingsCount": 739,
+    "buildingsMidCount": 682,
+    "landmarkCutouts": 57,
+    "landmarksCount": 52,
+    "landmarkBuildingsCount": 52,
+    "unmodeledOver100mCount": 0,
+    "heightSources": {
+      "osm": 315,
+      "dsm": 4,
+      "typology": 420
+    },
+    "buildingArchetypes": {
+      "residential_balcony_tower": 295,
+      "modern_curtain_tower": 214,
+      "academic_campus": 121,
+      "jiangnan_heritage": 41,
+      "financial_gold_tower": 6,
+      "tech_headquarters": 4,
+      "industrial_depot": 1
+    },
+    "maxBuildingHeightM": 169.6,
+    "elevationRangeM": [
+      -0.55,
+      193.73
+    ],
+    "bytes": {
+      "terrainLow": 535144,
+      "terrainMid": 3645960,
+      "water": 1193284,
+      "roads": 2088840,
+      "buildingsLow": 1398064,
+      "buildingsMid": 2611224
+    },
+    "triangles": {
+      "terrainLow": 15470,
+      "terrainMid": 106594,
+      "water": 40006,
+      "roads": 33170,
+      "buildingsLow": 15097,
+      "buildingsMid": 34898
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+  "attribution": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 746 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-macau-macau",
+      "notes": "100% >100m towers (11) and city-representative landmarks refined to LoD3."
+    }
+  ]
+}

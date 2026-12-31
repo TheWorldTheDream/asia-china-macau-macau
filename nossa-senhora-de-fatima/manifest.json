@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v6-b85e36b22131",
+  "id": "asia/china/macau/macau/nossa-senhora-de-fatima",
+  "adcode": "820001",
+  "name": "花地玛堂区（关闸 · 青洲 · 黑沙环 · 港珠澳口岸）",
+  "nameEn": "Nossa Senhora de Fátima Parish (Portas do Cerco · Ilha Verde · Areia Preta · HZMB Port)",
+  "description": "澳门半岛北部花地玛堂区三维数字孪生：涵盖历史悠久的1871关闸拱门、黑沙环超高层滨海住宅天际线、青洲山与港珠澳大桥澳门口岸人工岛。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 113.5515,
+    "lat": 22.2082,
+    "altM": 0.0
+  },
+  "bounds": [
+    113.525,
+    22.191,
+    113.593,
+    22.225
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "花地玛堂区（关闸 · 青洲 · 黑沙环 · 港珠澳口岸）天际线总览",
+      "lon": 113.5515,
+      "lat": 22.2082,
+      "altM": 460.0,
+      "headingDeg": 35,
+      "pitchDeg": -22
+    },
+    "walk": {
+      "name": "核心街区漫步",
+      "lon": 113.5515,
+      "lat": 22.2082,
+      "altM": 6.5,
+      "headingDeg": 45,
+      "pitchDeg": 4
+    },
+    "drone": {
+      "name": "低空FPV穿越",
+      "lon": 113.5515,
+      "lat": 22.2082,
+      "altM": 125.0,
+      "headingDeg": 60,
+      "pitchDeg": -10
+    },
+    "drive": {
+      "name": "城市主干道巡航",
+      "lon": 113.5515,
+      "lat": 22.2082,
+      "altM": 7.0,
+      "headingDeg": 0,
+      "pitchDeg": -4
+    },
+    "cruise": {
+      "name": "水岸观景巡航",
+      "lon": 113.5515,
+      "lat": 22.2082,
+      "altM": 14.5,
+      "headingDeg": 120,
+      "pitchDeg": 3
+    }
+  },
+  "stats": {
+    "buildingsCount": 1288,
+    "buildingsMidCount": 1181,
+    "landmarkCutouts": 107,
+    "landmarksCount": 105,
+    "landmarkBuildingsCount": 105,
+    "unmodeledOver100mCount": 0,
+    "heightSources": {
+      "osm": 990,
+      "dsm": 17,
+      "typology": 281
+    },
+    "buildingArchetypes": {
+      "modern_curtain_tower": 426,
+      "residential_balcony_tower": 435,
+      "tech_headquarters": 94,
+      "financial_gold_tower": 81,
+      "academic_campus": 110,
+      "jiangnan_heritage": 35
+    },
+    "maxBuildingHeightM": 158.1,
+    "elevationRangeM": [
+      -0.55,
+      83.54
+    ],
+    "bytes": {
+      "terrainLow": 535140,
+      "terrainMid": 3645952,
+      "water": 613908,
+      "roads": 1686940,
+      "buildingsLow": 2845880,
+      "buildingsMid": 6566024
+    },
+    "triangles": {
+      "terrainLow": 15470,
+      "terrainMid": 106594,
+      "water": 20506,
+      "roads": 25668,
+      "buildingsLow": 31120,
+      "buildingsMid": 89967
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+  "attribution": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 1,295 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-macau-macau",
+      "notes": "100% >100m towers (64) and city-representative landmarks refined to LoD3."
+    }
+  ]
+}

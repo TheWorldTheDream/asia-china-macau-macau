@@ -1,0 +1,3290 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/macau/macau/taipa",
+  "name": "嘉模堂区（氹仔官也街 · 龙环葡韵 · 澳门国际机场）",
+  "nameEn": "Nossa Senhora do Carmo / Taipa Parish (Cunha Street · Taipa Houses · Macau International Airport)",
+  "wgs84Origin": {
+    "lon": 113.5585,
+    "lat": 22.1595,
+    "altM": 0.0
+  },
+  "bounds": [
+    113.528,
+    22.141,
+    113.608,
+    22.183
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "macau-intl-airport-terminal",
+      "name": "澳门国际机场客运大楼及控制塔台",
+      "nameEn": "Macau International Airport Passenger Terminal & ATC Tower",
+      "file": "landmarks/macau-intl-airport-terminal.glb",
+      "wgs84": {
+        "lon": 113.57442,
+        "lat": 22.1576,
+        "baseAltM": 10.9
+      },
+      "threejs": {
+        "positionM": [
+          1642.089,
+          10.9,
+          210.392
+        ],
+        "rotationYDeg": 128.8,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1642.089,
+          10.9,
+          210.392
+        ],
+        "worldEnuPositionM": [
+          1642.089,
+          10.9,
+          -210.392
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -128.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -21039.16,
+          164208.89,
+          1090.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -128.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-305388155",
+      "name": "葡京花園 Jardins de Lisboa",
+      "nameEn": "Taipa / Carmo 164m High-Rise (305388155)",
+      "file": "landmarks/taipa-lm-305388155.glb",
+      "wgs84": {
+        "lon": 113.544594,
+        "lat": 22.157969,
+        "baseAltM": 33.94
+      },
+      "threejs": {
+        "positionM": [
+          -1434.352,
+          33.94,
+          169.531
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1434.352,
+          33.94,
+          169.531
+        ],
+        "worldEnuPositionM": [
+          -1434.352,
+          33.94,
+          -169.531
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -16953.13,
+          -143435.23,
+          3394.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-2450551421",
+      "name": "太子花城 Prince Flower City",
+      "nameEn": "Prince Flower City",
+      "file": "landmarks/taipa-lm-2450551421.glb",
+      "wgs84": {
+        "lon": 113.557452,
+        "lat": 22.157612,
+        "baseAltM": 13.76
+      },
+      "threejs": {
+        "positionM": [
+          -108.097,
+          13.76,
+          209.063
+        ],
+        "rotationYDeg": 41.79,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          108.097,
+          13.76,
+          209.063
+        ],
+        "worldEnuPositionM": [
+          -108.097,
+          13.76,
+          -209.063
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -41.79,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -20906.28,
+          -10809.73,
+          1376.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -41.79,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-745783465",
+      "name": "嘉模堂区155米超高层地标 (745783465)",
+      "nameEn": "Taipa / Carmo 155m High-Rise (745783465)",
+      "file": "landmarks/taipa-lm-745783465.glb",
+      "wgs84": {
+        "lon": 113.554995,
+        "lat": 22.161545,
+        "baseAltM": 15.11
+      },
+      "threejs": {
+        "positionM": [
+          -361.528,
+          15.11,
+          -226.448
+        ],
+        "rotationYDeg": -14.17,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          361.528,
+          15.11,
+          -226.448
+        ],
+        "worldEnuPositionM": [
+          -361.528,
+          15.11,
+          226.448
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          14.17,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          22644.78,
+          -36152.77,
+          1511.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          14.17,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3053877101",
+      "name": "小潭山莊 The Peak",
+      "nameEn": "The Peak",
+      "file": "landmarks/taipa-lm-3053877101.glb",
+      "wgs84": {
+        "lon": 113.54666,
+        "lat": 22.162578,
+        "baseAltM": 32.32
+      },
+      "threejs": {
+        "positionM": [
+          -1221.252,
+          32.32,
+          -340.834
+        ],
+        "rotationYDeg": -15.71,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1221.252,
+          32.32,
+          -340.834
+        ],
+        "worldEnuPositionM": [
+          -1221.252,
+          32.32,
+          340.834
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          15.71,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          34083.44,
+          -122125.2,
+          3232.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          15.71,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3053877103",
+      "name": "小潭山莊 The Peak",
+      "nameEn": "The Peak",
+      "file": "landmarks/taipa-lm-3053877103.glb",
+      "wgs84": {
+        "lon": 113.547474,
+        "lat": 22.162874,
+        "baseAltM": 35.65
+      },
+      "threejs": {
+        "positionM": [
+          -1137.291,
+          35.65,
+          -373.611
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1137.291,
+          35.65,
+          -373.611
+        ],
+        "worldEnuPositionM": [
+          -1137.291,
+          35.65,
+          373.611
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          37361.12,
+          -113729.1,
+          3565.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3053877102",
+      "name": "小潭山莊 The Peak",
+      "nameEn": "The Peak",
+      "file": "landmarks/taipa-lm-3053877102.glb",
+      "wgs84": {
+        "lon": 113.547072,
+        "lat": 22.16272,
+        "baseAltM": 33.17
+      },
+      "threejs": {
+        "positionM": [
+          -1178.756,
+          33.17,
+          -356.558
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1178.756,
+          33.17,
+          -356.558
+        ],
+        "worldEnuPositionM": [
+          -1178.756,
+          33.17,
+          356.558
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          35655.84,
+          -117875.58,
+          3317.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-1042005028",
+      "name": "濠尚 第二座 Nova Grand Tower 2",
+      "nameEn": "Taipa / Carmo 151m High-Rise (1042005028)",
+      "file": "landmarks/taipa-lm-1042005028.glb",
+      "wgs84": {
+        "lon": 113.552187,
+        "lat": 22.160037,
+        "baseAltM": 6.01
+      },
+      "threejs": {
+        "positionM": [
+          -651.163,
+          6.01,
+          -59.463
+        ],
+        "rotationYDeg": -41.99,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          651.163,
+          6.01,
+          -59.463
+        ],
+        "worldEnuPositionM": [
+          -651.163,
+          6.01,
+          59.463
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          41.99,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          5946.33,
+          -65116.25,
+          601.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          41.99,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-1042005032",
+      "name": "濠尚 第五座 Nova Grand Tower 5",
+      "nameEn": "Taipa / Carmo 150m High-Rise (1042005032)",
+      "file": "landmarks/taipa-lm-1042005032.glb",
+      "wgs84": {
+        "lon": 113.553232,
+        "lat": 22.160446,
+        "baseAltM": 5.65
+      },
+      "threejs": {
+        "positionM": [
+          -543.375,
+          5.65,
+          -104.753
+        ],
+        "rotationYDeg": 224.44,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          543.375,
+          5.65,
+          -104.753
+        ],
+        "worldEnuPositionM": [
+          -543.375,
+          5.65,
+          104.753
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -224.44,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          10475.29,
+          -54337.46,
+          565.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -224.44,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-1042005031",
+      "name": "濠尚 第六座 Nova Grand Tower 6",
+      "nameEn": "Taipa / Carmo 150m High-Rise (1042005031)",
+      "file": "landmarks/taipa-lm-1042005031.glb",
+      "wgs84": {
+        "lon": 113.553521,
+        "lat": 22.160648,
+        "baseAltM": 6.18
+      },
+      "threejs": {
+        "positionM": [
+          -513.565,
+          6.18,
+          -127.121
+        ],
+        "rotationYDeg": -38.82,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          513.565,
+          6.18,
+          -127.121
+        ],
+        "worldEnuPositionM": [
+          -513.565,
+          6.18,
+          127.121
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          38.82,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          12712.08,
+          -51356.54,
+          618.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          38.82,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-1042005033",
+      "name": "濠尚 第三座 Nova Grand Tower 3",
+      "nameEn": "Taipa / Carmo 150m High-Rise (1042005033)",
+      "file": "landmarks/taipa-lm-1042005033.glb",
+      "wgs84": {
+        "lon": 113.552538,
+        "lat": 22.160211,
+        "baseAltM": 5.7
+      },
+      "threejs": {
+        "positionM": [
+          -614.958,
+          5.7,
+          -78.731
+        ],
+        "rotationYDeg": 225.18,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          614.958,
+          5.7,
+          -78.731
+        ],
+        "worldEnuPositionM": [
+          -614.958,
+          5.7,
+          78.731
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -225.18,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          7873.07,
+          -61495.82,
+          570.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -225.18,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-1042005034",
+      "name": "濠尚 第四座 Nova Grand Tower 4",
+      "nameEn": "Taipa / Carmo 150m High-Rise (1042005034)",
+      "file": "landmarks/taipa-lm-1042005034.glb",
+      "wgs84": {
+        "lon": 113.552727,
+        "lat": 22.160375,
+        "baseAltM": 5.79
+      },
+      "threejs": {
+        "positionM": [
+          -595.464,
+          5.79,
+          -96.891
+        ],
+        "rotationYDeg": -44.82,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          595.464,
+          5.79,
+          -96.891
+        ],
+        "worldEnuPositionM": [
+          -595.464,
+          5.79,
+          96.891
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          44.82,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          9689.09,
+          -59546.35,
+          579.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          44.82,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-331666142",
+      "name": "皇族 The Buckingham",
+      "nameEn": "The Buckingham",
+      "file": "landmarks/taipa-lm-331666142.glb",
+      "wgs84": {
+        "lon": 113.558815,
+        "lat": 22.157387,
+        "baseAltM": 8.76
+      },
+      "threejs": {
+        "positionM": [
+          32.491,
+          8.76,
+          233.978
+        ],
+        "rotationYDeg": -49.4,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -32.491,
+          8.76,
+          233.978
+        ],
+        "worldEnuPositionM": [
+          32.491,
+          8.76,
+          -233.978
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          49.4,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -23397.76,
+          3249.11,
+          876.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          49.4,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-244930730",
+      "name": "濠珀 Nova Park",
+      "nameEn": "Nova Park",
+      "file": "landmarks/taipa-lm-244930730.glb",
+      "wgs84": {
+        "lon": 113.555809,
+        "lat": 22.157747,
+        "baseAltM": 8.14
+      },
+      "threejs": {
+        "positionM": [
+          -277.567,
+          8.14,
+          194.114
+        ],
+        "rotationYDeg": 132.97,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          277.567,
+          8.14,
+          194.114
+        ],
+        "worldEnuPositionM": [
+          -277.567,
+          8.14,
+          -194.114
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -132.97,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -19411.39,
+          -27756.67,
+          814.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -132.97,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-1042005027",
+      "name": "濠尚 第一座 Nova Grand Tower 1",
+      "nameEn": "Taipa / Carmo 145m High-Rise (1042005027)",
+      "file": "landmarks/taipa-lm-1042005027.glb",
+      "wgs84": {
+        "lon": 113.552012,
+        "lat": 22.159883,
+        "baseAltM": 6.21
+      },
+      "threejs": {
+        "positionM": [
+          -669.213,
+          6.21,
+          -42.411
+        ],
+        "rotationYDeg": -54.17,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          669.213,
+          6.21,
+          -42.411
+        ],
+        "worldEnuPositionM": [
+          -669.213,
+          6.21,
+          42.411
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          54.17,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          4241.05,
+          -66921.31,
+          621.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          54.17,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-241736549",
+      "name": "湖畔大廈 Edifício do Lago",
+      "nameEn": "Taipa / Carmo 144m High-Rise (241736549)",
+      "file": "landmarks/taipa-lm-241736549.glb",
+      "wgs84": {
+        "lon": 113.561023,
+        "lat": 22.158935,
+        "baseAltM": 9.95
+      },
+      "threejs": {
+        "positionM": [
+          260.238,
+          9.95,
+          62.564
+        ],
+        "rotationYDeg": 208.91,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -260.238,
+          9.95,
+          62.564
+        ],
+        "worldEnuPositionM": [
+          260.238,
+          9.95,
+          -62.564
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -208.91,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -6256.38,
+          26023.81,
+          995.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -208.91,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3222286793",
+      "name": "至尊花城 Supreme Flower City",
+      "nameEn": "Supreme Flower City",
+      "file": "landmarks/taipa-lm-3222286793.glb",
+      "wgs84": {
+        "lon": 113.555113,
+        "lat": 22.157332,
+        "baseAltM": 10.41
+      },
+      "threejs": {
+        "positionM": [
+          -349.356,
+          10.41,
+          240.068
+        ],
+        "rotationYDeg": 131.78,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          349.356,
+          10.41,
+          240.068
+        ],
+        "worldEnuPositionM": [
+          -349.356,
+          10.41,
+          -240.068
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -131.78,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -24006.79,
+          -34935.65,
+          1041.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -131.78,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3222286792",
+      "name": "至尊花城 Supreme Flower City",
+      "nameEn": "Supreme Flower City",
+      "file": "landmarks/taipa-lm-3222286792.glb",
+      "wgs84": {
+        "lon": 113.554696,
+        "lat": 22.156999,
+        "baseAltM": 11.95
+      },
+      "threejs": {
+        "positionM": [
+          -392.368,
+          11.95,
+          276.942
+        ],
+        "rotationYDeg": 132.02,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          392.368,
+          11.95,
+          276.942
+        ],
+        "worldEnuPositionM": [
+          -392.368,
+          11.95,
+          -276.942
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -132.02,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -27694.18,
+          -39236.85,
+          1195.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -132.02,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3222286791",
+      "name": "至尊花城 Supreme Flower City",
+      "nameEn": "Supreme Flower City",
+      "file": "landmarks/taipa-lm-3222286791.glb",
+      "wgs84": {
+        "lon": 113.555149,
+        "lat": 22.156905,
+        "baseAltM": 11.46
+      },
+      "threejs": {
+        "positionM": [
+          -345.643,
+          11.46,
+          287.351
+        ],
+        "rotationYDeg": 42.38,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          345.643,
+          11.46,
+          287.351
+        ],
+        "worldEnuPositionM": [
+          -345.643,
+          11.46,
+          -287.351
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -42.38,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -28735.06,
+          -34564.32,
+          1146.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -42.38,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-2450551423",
+      "name": "太子花城 Prince Flower City",
+      "nameEn": "Prince Flower City",
+      "file": "landmarks/taipa-lm-2450551423.glb",
+      "wgs84": {
+        "lon": 113.55738,
+        "lat": 22.157982,
+        "baseAltM": 13.23
+      },
+      "threejs": {
+        "positionM": [
+          -115.524,
+          13.23,
+          168.092
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          115.524,
+          13.23,
+          168.092
+        ],
+        "worldEnuPositionM": [
+          -115.524,
+          13.23,
+          -168.092
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -16809.18,
+          -11552.38,
+          1323.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-2450551422",
+      "name": "太子花城 Prince Flower City",
+      "nameEn": "Prince Flower City",
+      "file": "landmarks/taipa-lm-2450551422.glb",
+      "wgs84": {
+        "lon": 113.557012,
+        "lat": 22.157684,
+        "baseAltM": 12.23
+      },
+      "threejs": {
+        "positionM": [
+          -153.482,
+          12.23,
+          201.09
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          153.482,
+          12.23,
+          201.09
+        ],
+        "worldEnuPositionM": [
+          -153.482,
+          12.23,
+          -201.09
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -20109.01,
+          -15348.17,
+          1223.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-4244857301",
+      "name": "雍景灣 Kings Ville",
+      "nameEn": "Kings Ville",
+      "file": "landmarks/taipa-lm-4244857301.glb",
+      "wgs84": {
+        "lon": 113.559257,
+        "lat": 22.156942,
+        "baseAltM": 10.07
+      },
+      "threejs": {
+        "positionM": [
+          78.082,
+          10.07,
+          283.254
+        ],
+        "rotationYDeg": 11.02,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -78.082,
+          10.07,
+          283.254
+        ],
+        "worldEnuPositionM": [
+          78.082,
+          10.07,
+          -283.254
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -11.02,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -28325.35,
+          7808.17,
+          1007.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -11.02,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-4244857302",
+      "name": "雍景灣 Kings Ville",
+      "nameEn": "Kings Ville",
+      "file": "landmarks/taipa-lm-4244857302.glb",
+      "wgs84": {
+        "lon": 113.559501,
+        "lat": 22.156996,
+        "baseAltM": 10.53
+      },
+      "threejs": {
+        "positionM": [
+          103.249,
+          10.53,
+          277.274
+        ],
+        "rotationYDeg": -169.23,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -103.249,
+          10.53,
+          277.274
+        ],
+        "worldEnuPositionM": [
+          103.249,
+          10.53,
+          -277.274
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          169.23,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -27727.4,
+          10324.94,
+          1053.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          169.23,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-241741575",
+      "name": "地球物理氣象局 Direcção dos Serviços Meteorológicos e Geofísicos",
+      "nameEn": "Meteorological and Geophysical Bureau",
+      "file": "landmarks/taipa-lm-241741575.glb",
+      "wgs84": {
+        "lon": 113.568885,
+        "lat": 22.159033,
+        "baseAltM": 105.88
+      },
+      "threejs": {
+        "positionM": [
+          1071.174,
+          105.88,
+          51.712
+        ],
+        "rotationYDeg": 43.79,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1071.174,
+          105.88,
+          51.712
+        ],
+        "worldEnuPositionM": [
+          1071.174,
+          105.88,
+          -51.712
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -43.79,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -5171.2,
+          107117.42,
+          10588.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -43.79,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400902",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "file": "landmarks/taipa-lm-3151400902.glb",
+      "wgs84": {
+        "lon": 113.558489,
+        "lat": 22.156808,
+        "baseAltM": 10.1
+      },
+      "threejs": {
+        "positionM": [
+          -1.135,
+          10.1,
+          298.092
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1.135,
+          10.1,
+          298.092
+        ],
+        "worldEnuPositionM": [
+          -1.135,
+          10.1,
+          -298.092
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -29809.17,
+          -113.46,
+          1010.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400903",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "file": "landmarks/taipa-lm-3151400903.glb",
+      "wgs84": {
+        "lon": 113.557633,
+        "lat": 22.157014,
+        "baseAltM": 14.14
+      },
+      "threejs": {
+        "positionM": [
+          -89.428,
+          14.14,
+          275.281
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          89.428,
+          14.14,
+          275.281
+        ],
+        "worldEnuPositionM": [
+          -89.428,
+          14.14,
+          -275.281
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -27528.08,
+          -8942.78,
+          1414.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400904",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "file": "landmarks/taipa-lm-3151400904.glb",
+      "wgs84": {
+        "lon": 113.558279,
+        "lat": 22.157022,
+        "baseAltM": 10.32
+      },
+      "threejs": {
+        "positionM": [
+          -22.795,
+          10.32,
+          274.395
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          22.795,
+          10.32,
+          274.395
+        ],
+        "worldEnuPositionM": [
+          -22.795,
+          10.32,
+          -274.395
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -27439.49,
+          -2279.53,
+          1032.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400901",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "file": "landmarks/taipa-lm-3151400901.glb",
+      "wgs84": {
+        "lon": 113.557915,
+        "lat": 22.156755,
+        "baseAltM": 11.8
+      },
+      "threejs": {
+        "positionM": [
+          -60.341,
+          11.8,
+          303.96
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          60.341,
+          11.8,
+          303.96
+        ],
+        "worldEnuPositionM": [
+          -60.341,
+          11.8,
+          -303.96
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -30396.05,
+          -6034.06,
+          1180.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400905",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "file": "landmarks/taipa-lm-3151400905.glb",
+      "wgs84": {
+        "lon": 113.558022,
+        "lat": 22.157267,
+        "baseAltM": 11.2
+      },
+      "threejs": {
+        "positionM": [
+          -49.304,
+          11.2,
+          247.265
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          49.304,
+          11.2,
+          247.265
+        ],
+        "worldEnuPositionM": [
+          -49.304,
+          11.2,
+          -247.265
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -24726.55,
+          -4930.39,
+          1120.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3226425163",
+      "name": "金利達花園 Edifício Kinglight Garden",
+      "nameEn": "Taipa / Carmo 117m High-Rise (3226425163)",
+      "file": "landmarks/taipa-lm-3226425163.glb",
+      "wgs84": {
+        "lon": 113.553239,
+        "lat": 22.157839,
+        "baseAltM": 39.99
+      },
+      "threejs": {
+        "positionM": [
+          -542.653,
+          39.99,
+          183.927
+        ],
+        "rotationYDeg": 220.81,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          542.653,
+          39.99,
+          183.927
+        ],
+        "worldEnuPositionM": [
+          -542.653,
+          39.99,
+          -183.927
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -220.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -18392.65,
+          -54265.26,
+          3999.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -220.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-331666133",
+      "name": "曼克頓 The Manhattan",
+      "nameEn": "The Manhattan",
+      "file": "landmarks/taipa-lm-331666133.glb",
+      "wgs84": {
+        "lon": 113.559174,
+        "lat": 22.157225,
+        "baseAltM": 9.32
+      },
+      "threejs": {
+        "positionM": [
+          69.521,
+          9.32,
+          251.916
+        ],
+        "rotationYDeg": -49.41,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -69.521,
+          9.32,
+          251.916
+        ],
+        "worldEnuPositionM": [
+          69.521,
+          9.32,
+          -251.916
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          49.41,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -25191.63,
+          6952.06,
+          932.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          49.41,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-331666107",
+      "name": "曼克頓 - 南塔",
+      "nameEn": "Taipa / Carmo 117m High-Rise (331666107)",
+      "file": "landmarks/taipa-lm-331666107.glb",
+      "wgs84": {
+        "lon": 113.559012,
+        "lat": 22.157102,
+        "baseAltM": 9.39
+      },
+      "threejs": {
+        "positionM": [
+          52.811,
+          9.39,
+          265.536
+        ],
+        "rotationYDeg": 40.66,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -52.811,
+          9.39,
+          265.536
+        ],
+        "worldEnuPositionM": [
+          52.811,
+          9.39,
+          -265.536
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -40.66,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -26553.63,
+          5281.09,
+          939.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -40.66,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-327816299",
+      "name": "超級花城 Flower City",
+      "nameEn": "Flower City",
+      "file": "landmarks/taipa-lm-327816299.glb",
+      "wgs84": {
+        "lon": 113.555864,
+        "lat": 22.155552,
+        "baseAltM": 12.27
+      },
+      "threejs": {
+        "positionM": [
+          -271.894,
+          12.27,
+          437.172
+        ],
+        "rotationYDeg": -48.06,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          271.894,
+          12.27,
+          437.172
+        ],
+        "worldEnuPositionM": [
+          -271.894,
+          12.27,
+          -437.172
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          48.06,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -43717.16,
+          -27189.36,
+          1227.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          48.06,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-4244857303",
+      "name": "雍景灣 Kings Ville",
+      "nameEn": "Kings Ville",
+      "file": "landmarks/taipa-lm-4244857303.glb",
+      "wgs84": {
+        "lon": 113.559576,
+        "lat": 22.157191,
+        "baseAltM": 10.19
+      },
+      "threejs": {
+        "positionM": [
+          110.985,
+          10.19,
+          255.681
+        ],
+        "rotationYDeg": 8.35,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -110.985,
+          10.19,
+          255.681
+        ],
+        "worldEnuPositionM": [
+          110.985,
+          10.19,
+          -255.681
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -8.35,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -25568.12,
+          11098.54,
+          1019.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -8.35,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-305388185",
+      "name": "葡京花園(勝景臺) Jardins de Lisboa (Edifício Bela Vista)",
+      "nameEn": "Taipa / Carmo 105m High-Rise (305388185)",
+      "file": "landmarks/taipa-lm-305388185.glb",
+      "wgs84": {
+        "lon": 113.547135,
+        "lat": 22.159343,
+        "baseAltM": 64.22
+      },
+      "threejs": {
+        "positionM": [
+          -1172.258,
+          64.22,
+          17.385
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1172.258,
+          64.22,
+          17.385
+        ],
+        "worldEnuPositionM": [
+          -1172.258,
+          64.22,
+          -17.385
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -1738.5,
+          -117225.75,
+          6422.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400891",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "file": "landmarks/taipa-lm-3151400891.glb",
+      "wgs84": {
+        "lon": 113.556443,
+        "lat": 22.156771,
+        "baseAltM": 15.26
+      },
+      "threejs": {
+        "positionM": [
+          -212.172,
+          15.26,
+          302.189
+        ],
+        "rotationYDeg": -132.21,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          212.172,
+          15.26,
+          302.189
+        ],
+        "worldEnuPositionM": [
+          -212.172,
+          15.26,
+          -302.189
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          132.21,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -30218.88,
+          -21217.19,
+          1526.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          132.21,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400892",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "file": "landmarks/taipa-lm-3151400892.glb",
+      "wgs84": {
+        "lon": 113.556192,
+        "lat": 22.157037,
+        "baseAltM": 12.19
+      },
+      "threejs": {
+        "positionM": [
+          -238.062,
+          12.19,
+          272.734
+        ],
+        "rotationYDeg": -132.3,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          238.062,
+          12.19,
+          272.734
+        ],
+        "worldEnuPositionM": [
+          -238.062,
+          12.19,
+          -272.734
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          132.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -27273.39,
+          -23806.16,
+          1219.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          132.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400894",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "file": "landmarks/taipa-lm-3151400894.glb",
+      "wgs84": {
+        "lon": 113.556589,
+        "lat": 22.157342,
+        "baseAltM": 11.98
+      },
+      "threejs": {
+        "positionM": [
+          -197.113,
+          11.98,
+          238.961
+        ],
+        "rotationYDeg": -132.21,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          197.113,
+          11.98,
+          238.961
+        ],
+        "worldEnuPositionM": [
+          -197.113,
+          11.98,
+          -238.961
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          132.21,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -23896.06,
+          -19711.26,
+          1198.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          132.21,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-3151400893",
+      "name": "花城 Flower City",
+      "nameEn": "Flower City",
+      "file": "landmarks/taipa-lm-3151400893.glb",
+      "wgs84": {
+        "lon": 113.55683,
+        "lat": 22.157086,
+        "baseAltM": 15.48
+      },
+      "threejs": {
+        "positionM": [
+          -172.254,
+          15.48,
+          267.308
+        ],
+        "rotationYDeg": -132.21,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          172.254,
+          15.48,
+          267.308
+        ],
+        "worldEnuPositionM": [
+          -172.254,
+          15.48,
+          -267.308
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          132.21,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -26730.81,
+          -17225.43,
+          1548.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          132.21,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-6308579401",
+      "name": "海洋花園(榆苑, 桂苑) Jardins do Oceano (Edifício Elm, Edifício Laurel)",
+      "nameEn": "Taipa / Carmo 102m High-Rise (6308579401)",
+      "file": "landmarks/taipa-lm-6308579401.glb",
+      "wgs84": {
+        "lon": 113.544004,
+        "lat": 22.160644,
+        "baseAltM": 40.88
+      },
+      "threejs": {
+        "positionM": [
+          -1495.209,
+          40.88,
+          -126.678
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1495.209,
+          40.88,
+          -126.678
+        ],
+        "worldEnuPositionM": [
+          -1495.209,
+          40.88,
+          126.678
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          12667.79,
+          -149520.86,
+          4088.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-6308579402",
+      "name": "海洋花園(榆苑, 桂苑) Jardins do Oceano (Edifício Elm, Edifício Laurel)",
+      "nameEn": "Taipa / Carmo 102m High-Rise (6308579402)",
+      "file": "landmarks/taipa-lm-6308579402.glb",
+      "wgs84": {
+        "lon": 113.544323,
+        "lat": 22.16123,
+        "baseAltM": 36.3
+      },
+      "threejs": {
+        "positionM": [
+          -1462.305,
+          36.3,
+          -191.567
+        ],
+        "rotationYDeg": 238.55,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1462.305,
+          36.3,
+          -191.567
+        ],
+        "worldEnuPositionM": [
+          -1462.305,
+          36.3,
+          191.567
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -238.55,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          19156.71,
+          -146230.49,
+          3630.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -238.55,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-305387815",
+      "name": "帝庭軒 Edifício Imperial Mansion",
+      "nameEn": "Taipa / Carmo 100m High-Rise (305387815)",
+      "file": "landmarks/taipa-lm-305387815.glb",
+      "wgs84": {
+        "lon": 113.556839,
+        "lat": 22.159423,
+        "baseAltM": 11.41
+      },
+      "threejs": {
+        "positionM": [
+          -171.326,
+          11.41,
+          8.526
+        ],
+        "rotationYDeg": 132.16,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          171.326,
+          11.41,
+          8.526
+        ],
+        "worldEnuPositionM": [
+          -171.326,
+          11.41,
+          -8.526
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -132.16,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -852.64,
+          -17132.6,
+          1141.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -132.16,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-241736550",
+      "name": "海茵怡居 (A座) The Pacifica Garden",
+      "nameEn": "Taipa / Carmo Urban Landmark (241736550)",
+      "file": "landmarks/taipa-lm-241736550.glb",
+      "wgs84": {
+        "lon": 113.560815,
+        "lat": 22.158068,
+        "baseAltM": 11.23
+      },
+      "threejs": {
+        "positionM": [
+          238.784,
+          11.23,
+          158.569
+        ],
+        "rotationYDeg": 132.07,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -238.784,
+          11.23,
+          158.569
+        ],
+        "worldEnuPositionM": [
+          238.784,
+          11.23,
+          -158.569
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -132.07,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -15856.88,
+          23878.37,
+          1123.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -132.07,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-709157095",
+      "name": "氹仔客運碼頭 Terminal Marítimo de Passageiros da Taipa",
+      "nameEn": "Taipa Passenger Ferry Terminal",
+      "file": "landmarks/taipa-lm-709157095.glb",
+      "wgs84": {
+        "lon": 113.576275,
+        "lat": 22.164831,
+        "baseAltM": 1.59
+      },
+      "threejs": {
+        "positionM": [
+          1833.425,
+          1.59,
+          -590.315
+        ],
+        "rotationYDeg": -14.41,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1833.425,
+          1.59,
+          -590.315
+        ],
+        "worldEnuPositionM": [
+          1833.425,
+          1.59,
+          590.315
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          14.41,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          59031.45,
+          183342.52,
+          159.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          14.41,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-305387673",
+      "name": "濠尚 Nova Grand",
+      "nameEn": "Nova Grand",
+      "file": "landmarks/taipa-lm-305387673.glb",
+      "wgs84": {
+        "lon": 113.552842,
+        "lat": 22.16041,
+        "baseAltM": 5.75
+      },
+      "threejs": {
+        "positionM": [
+          -583.602,
+          5.75,
+          -100.767
+        ],
+        "rotationYDeg": 144.85,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          583.602,
+          5.75,
+          -100.767
+        ],
+        "worldEnuPositionM": [
+          -583.602,
+          5.75,
+          100.767
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -144.85,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          10076.65,
+          -58360.17,
+          575.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -144.85,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-192096031",
+      "name": "澳門寶光發展有限公司工業中心 Centro Industrial Pou Kuong",
+      "nameEn": "Taipa / Carmo Urban Landmark (192096031)",
+      "file": "landmarks/taipa-lm-192096031.glb",
+      "wgs84": {
+        "lon": 113.564943,
+        "lat": 22.164536,
+        "baseAltM": 4.56
+      },
+      "threejs": {
+        "positionM": [
+          664.572,
+          4.56,
+          -557.648
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -664.572,
+          4.56,
+          -557.648
+        ],
+        "worldEnuPositionM": [
+          664.572,
+          4.56,
+          557.648
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          55764.85,
+          66457.15,
+          456.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-374651399",
+      "name": "星河灣 名門世家 Windsor Arch",
+      "nameEn": "Windsor Arch",
+      "file": "landmarks/taipa-lm-374651399.glb",
+      "wgs84": {
+        "lon": 113.545724,
+        "lat": 22.157616,
+        "baseAltM": 17.06
+      },
+      "threejs": {
+        "positionM": [
+          -1317.797,
+          17.06,
+          208.62
+        ],
+        "rotationYDeg": 167.49,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1317.797,
+          17.06,
+          208.62
+        ],
+        "worldEnuPositionM": [
+          -1317.797,
+          17.06,
+          -208.62
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -167.49,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -20861.99,
+          -131779.7,
+          1706.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -167.49,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-192095988",
+      "name": "澳門垃圾焚化中心 Central de Incineração de Resíduos Sólidos de Macau",
+      "nameEn": "Taipa / Carmo Urban Landmark (192095988)",
+      "file": "landmarks/taipa-lm-192095988.glb",
+      "wgs84": {
+        "lon": 113.572407,
+        "lat": 22.160717,
+        "baseAltM": 11.96
+      },
+      "threejs": {
+        "positionM": [
+          1434.455,
+          11.96,
+          -134.761
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1434.455,
+          11.96,
+          -134.761
+        ],
+        "worldEnuPositionM": [
+          1434.455,
+          11.96,
+          134.761
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          13476.14,
+          143445.54,
+          1196.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-245055144",
+      "name": "濠景花園 Edifício Nova Taipa Garden",
+      "nameEn": "Taipa / Carmo Urban Landmark (245055144)",
+      "file": "landmarks/taipa-lm-245055144.glb",
+      "wgs84": {
+        "lon": 113.553638,
+        "lat": 22.15846,
+        "baseAltM": 9.95
+      },
+      "threejs": {
+        "positionM": [
+          -501.497,
+          9.95,
+          115.162
+        ],
+        "rotationYDeg": 222.34,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          501.497,
+          9.95,
+          115.162
+        ],
+        "worldEnuPositionM": [
+          -501.497,
+          9.95,
+          -115.162
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -222.34,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -11516.17,
+          -50149.72,
+          995.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -222.34,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "taipa-lm-245055143",
+      "name": "濠庭都會 Nova City",
+      "nameEn": "Nova City",
+      "file": "landmarks/taipa-lm-245055143.glb",
+      "wgs84": {
+        "lon": 113.555323,
+        "lat": 22.159824,
+        "baseAltM": 7.68
+      },
+      "threejs": {
+        "positionM": [
+          -327.696,
+          7.68,
+          -35.877
+        ],
+        "rotationYDeg": 222.62,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          327.696,
+          7.68,
+          -35.877
+        ],
+        "worldEnuPositionM": [
+          -327.696,
+          7.68,
+          35.877
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -222.62,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          3587.73,
+          -32769.58,
+          768.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -222.62,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

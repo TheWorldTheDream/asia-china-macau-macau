@@ -1,0 +1,3485 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/macau/macau/sao-lazaro",
+  "name": "望德堂区（东望洋山 · 塔石广场 · 荷兰园）",
+  "nameEn": "São Lázaro Parish (Guia Hill & Lighthouse · Tap Seac Square · Flora)",
+  "wgs84Origin": {
+    "lon": 113.5488,
+    "lat": 22.1985,
+    "altM": 0.0
+  },
+  "bounds": [
+    113.535,
+    22.18409,
+    113.58187,
+    22.21136
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "guia-lighthouse",
+      "name": "东望洋炮台、灯塔及圣母雪地殿圣堂",
+      "nameEn": "Guia Fortress, Chapel & 1865 Guia Lighthouse",
+      "file": "landmarks/guia-lighthouse.glb",
+      "wgs84": {
+        "lon": 113.54969,
+        "lat": 22.19651,
+        "baseAltM": 73.41
+      },
+      "threejs": {
+        "positionM": [
+          91.775,
+          73.41,
+          220.359
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -91.775,
+          73.41,
+          220.359
+        ],
+        "worldEnuPositionM": [
+          91.775,
+          73.41,
+          -220.359
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -22035.86,
+          9177.49,
+          7341.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-1227705830",
+      "name": "望德堂区127米超高层地标 (1227705830)",
+      "nameEn": "São Lázaro 127m High-Rise (1227705830)",
+      "file": "landmarks/sao-lazaro-lm-1227705830.glb",
+      "wgs84": {
+        "lon": 113.552193,
+        "lat": 22.201906,
+        "baseAltM": 23.96
+      },
+      "threejs": {
+        "positionM": [
+          349.879,
+          23.96,
+          -377.156
+        ],
+        "rotationYDeg": 112.8,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -349.879,
+          23.96,
+          -377.156
+        ],
+        "worldEnuPositionM": [
+          349.879,
+          23.96,
+          377.156
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -112.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          37715.64,
+          34987.88,
+          2396.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -112.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-1226649662",
+      "name": "望德堂区115米超高层地标 (1226649662)",
+      "nameEn": "São Lázaro 115m High-Rise (1226649662)",
+      "file": "landmarks/sao-lazaro-lm-1226649662.glb",
+      "wgs84": {
+        "lon": 113.545346,
+        "lat": 22.199413,
+        "baseAltM": 29.05
+      },
+      "threejs": {
+        "positionM": [
+          -356.169,
+          29.05,
+          -101.099
+        ],
+        "rotationYDeg": 138.24,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          356.169,
+          29.05,
+          -101.099
+        ],
+        "worldEnuPositionM": [
+          -356.169,
+          29.05,
+          101.099
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -138.24,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          10109.92,
+          -35616.9,
+          2905.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -138.24,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-818519288",
+      "name": "海富花園(海德樓)",
+      "nameEn": "São Lázaro 102m High-Rise (818519288)",
+      "file": "landmarks/sao-lazaro-lm-818519288.glb",
+      "wgs84": {
+        "lon": 113.552517,
+        "lat": 22.20127,
+        "baseAltM": 38.09
+      },
+      "threejs": {
+        "positionM": [
+          383.289,
+          38.09,
+          -306.73
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -383.289,
+          38.09,
+          -306.73
+        ],
+        "worldEnuPositionM": [
+          383.289,
+          38.09,
+          306.73
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          30673.03,
+          38328.9,
+          3809.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-818519290",
+      "name": "海富花園(海景樓)",
+      "nameEn": "São Lázaro 102m High-Rise (818519290)",
+      "file": "landmarks/sao-lazaro-lm-818519290.glb",
+      "wgs84": {
+        "lon": 113.552742,
+        "lat": 22.201271,
+        "baseAltM": 36.6
+      },
+      "threejs": {
+        "positionM": [
+          406.49,
+          36.6,
+          -306.841
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -406.49,
+          36.6,
+          -306.841
+        ],
+        "worldEnuPositionM": [
+          406.49,
+          36.6,
+          306.841
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          30684.1,
+          40649.05,
+          3660.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-818519289",
+      "name": "海富花園(富景樓)",
+      "nameEn": "São Lázaro 102m High-Rise (818519289)",
+      "file": "landmarks/sao-lazaro-lm-818519289.glb",
+      "wgs84": {
+        "lon": 113.552744,
+        "lat": 22.201541,
+        "baseAltM": 27.6
+      },
+      "threejs": {
+        "positionM": [
+          406.697,
+          27.6,
+          -336.739
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -406.697,
+          27.6,
+          -336.739
+        ],
+        "worldEnuPositionM": [
+          406.697,
+          27.6,
+          336.739
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          33673.89,
+          40669.67,
+          2760.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-818519287",
+      "name": "海富花園(富德樓)",
+      "nameEn": "São Lázaro 102m High-Rise (818519287)",
+      "file": "landmarks/sao-lazaro-lm-818519287.glb",
+      "wgs84": {
+        "lon": 113.552525,
+        "lat": 22.201545,
+        "baseAltM": 28.55
+      },
+      "threejs": {
+        "positionM": [
+          384.114,
+          28.55,
+          -337.182
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -384.114,
+          28.55,
+          -337.182
+        ],
+        "worldEnuPositionM": [
+          384.114,
+          28.55,
+          337.182
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          33718.18,
+          38411.39,
+          2855.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-1227705829",
+      "name": "望德堂区精品建筑 (1227705829)",
+      "nameEn": "São Lázaro Urban Landmark (1227705829)",
+      "file": "landmarks/sao-lazaro-lm-1227705829.glb",
+      "wgs84": {
+        "lon": 113.551123,
+        "lat": 22.201424,
+        "baseAltM": 27.66
+      },
+      "threejs": {
+        "positionM": [
+          239.543,
+          27.66,
+          -323.783
+        ],
+        "rotationYDeg": 152.6,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -239.543,
+          27.66,
+          -323.783
+        ],
+        "worldEnuPositionM": [
+          239.543,
+          27.66,
+          323.783
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -152.6,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          32378.31,
+          23954.27,
+          2766.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -152.6,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-461169793",
+      "name": "泉健豪庭 Chun Kin Palace",
+      "nameEn": "Chun Kin Palace",
+      "file": "landmarks/sao-lazaro-lm-461169793.glb",
+      "wgs84": {
+        "lon": 113.545372,
+        "lat": 22.199366,
+        "baseAltM": 29.06
+      },
+      "threejs": {
+        "positionM": [
+          -353.488,
+          29.06,
+          -95.895
+        ],
+        "rotationYDeg": -138.88,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          353.488,
+          29.06,
+          -95.895
+        ],
+        "worldEnuPositionM": [
+          -353.488,
+          29.06,
+          95.895
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          138.88,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          9589.47,
+          -35348.79,
+          2906.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          138.88,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-1228224034",
+      "name": "望德堂区精品建筑 (1228224034)",
+      "nameEn": "São Lázaro Urban Landmark (1228224034)",
+      "file": "landmarks/sao-lazaro-lm-1228224034.glb",
+      "wgs84": {
+        "lon": 113.551127,
+        "lat": 22.201863,
+        "baseAltM": 28.09
+      },
+      "threejs": {
+        "positionM": [
+          239.955,
+          28.09,
+          -372.395
+        ],
+        "rotationYDeg": -46.33,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -239.955,
+          28.09,
+          -372.395
+        ],
+        "worldEnuPositionM": [
+          239.955,
+          28.09,
+          372.395
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          46.33,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          37239.49,
+          23995.52,
+          2809.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          46.33,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-754625884",
+      "name": "慧華閣 Edifício Viva Court",
+      "nameEn": "São Lázaro Urban Landmark (754625884)",
+      "file": "landmarks/sao-lazaro-lm-754625884.glb",
+      "wgs84": {
+        "lon": 113.544611,
+        "lat": 22.198393,
+        "baseAltM": 32.31
+      },
+      "threejs": {
+        "positionM": [
+          -431.961,
+          32.31,
+          11.848
+        ],
+        "rotationYDeg": -0.98,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          431.961,
+          32.31,
+          11.848
+        ],
+        "worldEnuPositionM": [
+          -431.961,
+          32.31,
+          -11.848
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          0.98,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -1184.84,
+          -43196.06,
+          3231.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          0.98,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-1374203369",
+      "name": "望德堂区精品建筑 (1374203369)",
+      "nameEn": "São Lázaro Urban Landmark (1374203369)",
+      "file": "landmarks/sao-lazaro-lm-1374203369.glb",
+      "wgs84": {
+        "lon": 113.551501,
+        "lat": 22.198084,
+        "baseAltM": 83.65
+      },
+      "threejs": {
+        "positionM": [
+          278.521,
+          83.65,
+          46.065
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -278.521,
+          83.65,
+          46.065
+        ],
+        "worldEnuPositionM": [
+          278.521,
+          83.65,
+          -46.065
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -4606.49,
+          27852.13,
+          8365.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-1415078341",
+      "name": "荷蘭花園大廈(第2座)",
+      "nameEn": "São Lázaro Urban Landmark (1415078341)",
+      "file": "landmarks/sao-lazaro-lm-1415078341.glb",
+      "wgs84": {
+        "lon": 113.54911,
+        "lat": 22.202186,
+        "baseAltM": 31.68
+      },
+      "threejs": {
+        "positionM": [
+          31.967,
+          31.68,
+          -408.162
+        ],
+        "rotationYDeg": -35.85,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -31.967,
+          31.68,
+          -408.162
+        ],
+        "worldEnuPositionM": [
+          31.967,
+          31.68,
+          408.162
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          35.85,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          40816.16,
+          3196.65,
+          3168.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          35.85,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-1415078340",
+      "name": "荷蘭花園大廈(第1座)",
+      "nameEn": "São Lázaro Urban Landmark (1415078340)",
+      "file": "landmarks/sao-lazaro-lm-1415078340.glb",
+      "wgs84": {
+        "lon": 113.549404,
+        "lat": 22.202041,
+        "baseAltM": 28.21
+      },
+      "threejs": {
+        "positionM": [
+          62.283,
+          28.21,
+          -392.105
+        ],
+        "rotationYDeg": 141.81,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -62.283,
+          28.21,
+          -392.105
+        ],
+        "worldEnuPositionM": [
+          62.283,
+          28.21,
+          392.105
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -141.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          39210.54,
+          6228.32,
+          2821.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -141.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-205784518",
+      "name": "皇都酒店 Hotel Royal Macau",
+      "nameEn": "Royal Hotel",
+      "file": "landmarks/sao-lazaro-lm-205784518.glb",
+      "wgs84": {
+        "lon": 113.54721,
+        "lat": 22.196115,
+        "baseAltM": 46.67
+      },
+      "threejs": {
+        "positionM": [
+          -163.957,
+          46.67,
+          264.098
+        ],
+        "rotationYDeg": -37.77,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          163.957,
+          46.67,
+          264.098
+        ],
+        "worldEnuPositionM": [
+          -163.957,
+          46.67,
+          -264.098
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          37.77,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -26409.81,
+          -16395.74,
+          4667.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          37.77,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-733654514",
+      "name": "栢蕙花園(第一座) Edifício Pak Wai (Bloco 1)",
+      "nameEn": "São Lázaro Urban Landmark (733654514)",
+      "file": "landmarks/sao-lazaro-lm-733654514.glb",
+      "wgs84": {
+        "lon": 113.550961,
+        "lat": 22.202784,
+        "baseAltM": 25.0
+      },
+      "threejs": {
+        "positionM": [
+          222.838,
+          25.0,
+          -474.38
+        ],
+        "rotationYDeg": -35.79,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -222.838,
+          25.0,
+          -474.38
+        ],
+        "worldEnuPositionM": [
+          222.838,
+          25.0,
+          474.38
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          35.79,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          47437.99,
+          22283.76,
+          2500.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          35.79,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-733654513",
+      "name": "栢蕙花園(第二座) Edifício Pak Wai (Bloco 2)",
+      "nameEn": "São Lázaro Urban Landmark (733654513)",
+      "file": "landmarks/sao-lazaro-lm-733654513.glb",
+      "wgs84": {
+        "lon": 113.550707,
+        "lat": 22.202456,
+        "baseAltM": 35.29
+      },
+      "threejs": {
+        "positionM": [
+          196.646,
+          35.29,
+          -438.06
+        ],
+        "rotationYDeg": 141.64,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -196.646,
+          35.29,
+          -438.06
+        ],
+        "worldEnuPositionM": [
+          196.646,
+          35.29,
+          438.06
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -141.64,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          43805.95,
+          19664.57,
+          3529.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -141.64,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-1374203367",
+      "name": "望德堂区精品建筑 (1374203367)",
+      "nameEn": "São Lázaro Urban Landmark (1374203367)",
+      "file": "landmarks/sao-lazaro-lm-1374203367.glb",
+      "wgs84": {
+        "lon": 113.551473,
+        "lat": 22.197922,
+        "baseAltM": 87.19
+      },
+      "threejs": {
+        "positionM": [
+          275.634,
+          87.19,
+          64.004
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -275.634,
+          87.19,
+          64.004
+        ],
+        "worldEnuPositionM": [
+          275.634,
+          87.19,
+          -64.004
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -6400.36,
+          27563.4,
+          8719.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-825698010",
+      "name": "松山70米高位水池 Tanque Elevado de Agua Tratada a 70m da Guia",
+      "nameEn": "São Lázaro Urban Landmark (825698010)",
+      "file": "landmarks/sao-lazaro-lm-825698010.glb",
+      "wgs84": {
+        "lon": 113.550543,
+        "lat": 22.197839,
+        "baseAltM": 71.89
+      },
+      "threejs": {
+        "positionM": [
+          179.734,
+          71.89,
+          73.194
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -179.734,
+          71.89,
+          73.194
+        ],
+        "worldEnuPositionM": [
+          179.734,
+          71.89,
+          -73.194
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -7319.45,
+          17973.44,
+          7189.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-541701839",
+      "name": "泉德豪園",
+      "nameEn": "São Lázaro Urban Landmark (541701839)",
+      "file": "landmarks/sao-lazaro-lm-541701839.glb",
+      "wgs84": {
+        "lon": 113.547882,
+        "lat": 22.199303,
+        "baseAltM": 30.77
+      },
+      "threejs": {
+        "positionM": [
+          -94.662,
+          30.77,
+          -88.919
+        ],
+        "rotationYDeg": -130.66,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          94.662,
+          30.77,
+          -88.919
+        ],
+        "worldEnuPositionM": [
+          -94.662,
+          30.77,
+          88.919
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          130.66,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          8891.86,
+          -9466.22,
+          3077.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          130.66,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-1415078342",
+      "name": "望德堂区精品建筑 (1415078342)",
+      "nameEn": "São Lázaro Urban Landmark (1415078342)",
+      "file": "landmarks/sao-lazaro-lm-1415078342.glb",
+      "wgs84": {
+        "lon": 113.549635,
+        "lat": 22.201628,
+        "baseAltM": 26.63
+      },
+      "threejs": {
+        "positionM": [
+          86.103,
+          26.63,
+          -346.373
+        ],
+        "rotationYDeg": 37.44,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -86.103,
+          26.63,
+          -346.373
+        ],
+        "worldEnuPositionM": [
+          86.103,
+          26.63,
+          346.373
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -37.44,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          34637.27,
+          8610.34,
+          2663.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -37.44,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-806448378",
+      "name": "望德堂区精品建筑 (806448378)",
+      "nameEn": "São Lázaro Urban Landmark (806448378)",
+      "file": "landmarks/sao-lazaro-lm-806448378.glb",
+      "wgs84": {
+        "lon": 113.550814,
+        "lat": 22.197579,
+        "baseAltM": 79.2
+      },
+      "threejs": {
+        "positionM": [
+          207.679,
+          79.2,
+          101.985
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -207.679,
+          79.2,
+          101.985
+        ],
+        "worldEnuPositionM": [
+          207.679,
+          79.2,
+          -101.985
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -10198.5,
+          20767.93,
+          7920.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-1336769900",
+      "name": "望德堂区精品建筑 (1336769900)",
+      "nameEn": "São Lázaro Urban Landmark (1336769900)",
+      "file": "landmarks/sao-lazaro-lm-1336769900.glb",
+      "wgs84": {
+        "lon": 113.547234,
+        "lat": 22.196112,
+        "baseAltM": 46.55
+      },
+      "threejs": {
+        "positionM": [
+          -161.483,
+          46.55,
+          264.43
+        ],
+        "rotationYDeg": 140.2,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          161.483,
+          46.55,
+          264.43
+        ],
+        "worldEnuPositionM": [
+          -161.483,
+          46.55,
+          -264.43
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -140.2,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -26443.03,
+          -16148.25,
+          4655.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -140.2,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-206823908",
+      "name": "友聯大厦 Edificío Iau Luen",
+      "nameEn": "São Lázaro Urban Landmark (206823908)",
+      "file": "landmarks/sao-lazaro-lm-206823908.glb",
+      "wgs84": {
+        "lon": 113.546129,
+        "lat": 22.196582,
+        "baseAltM": 27.62
+      },
+      "threejs": {
+        "positionM": [
+          -275.428,
+          27.62,
+          212.386
+        ],
+        "rotationYDeg": -37.24,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          275.428,
+          27.62,
+          212.386
+        ],
+        "worldEnuPositionM": [
+          -275.428,
+          27.62,
+          -212.386
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          37.24,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -21238.58,
+          -27542.77,
+          2762.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          37.24,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-543906255",
+      "name": "保寧閣 Edifício Tranquility",
+      "nameEn": "São Lázaro Urban Landmark (543906255)",
+      "file": "landmarks/sao-lazaro-lm-543906255.glb",
+      "wgs84": {
+        "lon": 113.549576,
+        "lat": 22.202674,
+        "baseAltM": 35.13
+      },
+      "threejs": {
+        "positionM": [
+          80.019,
+          35.13,
+          -462.199
+        ],
+        "rotationYDeg": -44.58,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -80.019,
+          35.13,
+          -462.199
+        ],
+        "worldEnuPositionM": [
+          80.019,
+          35.13,
+          462.199
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          44.58,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          46219.93,
+          8001.94,
+          3513.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          44.58,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-514419148",
+      "name": "金龍閣 Kam Long Kuok",
+      "nameEn": "São Lázaro Urban Landmark (514419148)",
+      "file": "landmarks/sao-lazaro-lm-514419148.glb",
+      "wgs84": {
+        "lon": 113.548154,
+        "lat": 22.196407,
+        "baseAltM": 41.49
+      },
+      "threejs": {
+        "positionM": [
+          -66.614,
+          41.49,
+          231.764
+        ],
+        "rotationYDeg": 135.03,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          66.614,
+          41.49,
+          231.764
+        ],
+        "worldEnuPositionM": [
+          -66.614,
+          41.49,
+          -231.764
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -135.03,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -23176.41,
+          -6661.41,
+          4149.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -135.03,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-544275520",
+      "name": "達豐大廈 Edifício Tat Fong",
+      "nameEn": "São Lázaro Urban Landmark (544275520)",
+      "file": "landmarks/sao-lazaro-lm-544275520.glb",
+      "wgs84": {
+        "lon": 113.549452,
+        "lat": 22.202336,
+        "baseAltM": 30.45
+      },
+      "threejs": {
+        "positionM": [
+          67.233,
+          30.45,
+          -424.772
+        ],
+        "rotationYDeg": -43.21,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -67.233,
+          30.45,
+          -424.772
+        ],
+        "worldEnuPositionM": [
+          67.233,
+          30.45,
+          424.772
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          43.21,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          42477.16,
+          6723.28,
+          3045.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          43.21,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-357477518",
+      "name": "澳門自來水股份有限公司 Sociedade de Abastecimento de Águas de Macau S.A.",
+      "nameEn": "São Lázaro Urban Landmark (357477518)",
+      "file": "landmarks/sao-lazaro-lm-357477518.glb",
+      "wgs84": {
+        "lon": 113.550562,
+        "lat": 22.19764,
+        "baseAltM": 75.24
+      },
+      "threejs": {
+        "positionM": [
+          181.694,
+          75.24,
+          95.23
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -181.694,
+          75.24,
+          95.23
+        ],
+        "worldEnuPositionM": [
+          181.694,
+          75.24,
+          -95.23
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -9523.03,
+          18169.36,
+          7524.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-544469192",
+      "name": "文德大廈 Edifício Iberásia",
+      "nameEn": "São Lázaro Urban Landmark (544469192)",
+      "file": "landmarks/sao-lazaro-lm-544469192.glb",
+      "wgs84": {
+        "lon": 113.548199,
+        "lat": 22.199448,
+        "baseAltM": 30.89
+      },
+      "threejs": {
+        "positionM": [
+          -61.974,
+          30.89,
+          -104.975
+        ],
+        "rotationYDeg": 138.26,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          61.974,
+          30.89,
+          -104.975
+        ],
+        "worldEnuPositionM": [
+          -61.974,
+          30.89,
+          104.975
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -138.26,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          10497.48,
+          -6197.38,
+          3089.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -138.26,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-684350151",
+      "name": "新寶大廈 Edifício Janbo",
+      "nameEn": "São Lázaro Urban Landmark (684350151)",
+      "file": "landmarks/sao-lazaro-lm-684350151.glb",
+      "wgs84": {
+        "lon": 113.544286,
+        "lat": 22.198228,
+        "baseAltM": 40.27
+      },
+      "threejs": {
+        "positionM": [
+          -465.474,
+          40.27,
+          30.119
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          465.474,
+          40.27,
+          30.119
+        ],
+        "worldEnuPositionM": [
+          -465.474,
+          40.27,
+          -30.119
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -3011.94,
+          -46547.39,
+          4027.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-733654511",
+      "name": "栢蕙花園(第三座) Edifício Pak Wai (Bloco 3)",
+      "nameEn": "São Lázaro Urban Landmark (733654511)",
+      "file": "landmarks/sao-lazaro-lm-733654511.glb",
+      "wgs84": {
+        "lon": 113.550771,
+        "lat": 22.203011,
+        "baseAltM": 20.84
+      },
+      "threejs": {
+        "positionM": [
+          203.245,
+          20.84,
+          -499.516
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -203.245,
+          20.84,
+          -499.516
+        ],
+        "worldEnuPositionM": [
+          203.245,
+          20.84,
+          499.516
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          49951.63,
+          20324.52,
+          2084.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-733654512",
+      "name": "栢蕙花園(第四座) Edifício Pak Wai (Bloco 4)",
+      "nameEn": "São Lázaro Urban Landmark (733654512)",
+      "file": "landmarks/sao-lazaro-lm-733654512.glb",
+      "wgs84": {
+        "lon": 113.550514,
+        "lat": 22.202666,
+        "baseAltM": 32.28
+      },
+      "threejs": {
+        "positionM": [
+          176.744,
+          32.28,
+          -461.313
+        ],
+        "rotationYDeg": 144.37,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -176.744,
+          32.28,
+          -461.313
+        ],
+        "worldEnuPositionM": [
+          176.744,
+          32.28,
+          461.313
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -144.37,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          46131.35,
+          17674.4,
+          3228.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -144.37,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-489843025",
+      "name": "友賢大廈 Edifício Iau Yin",
+      "nameEn": "São Lázaro Urban Landmark (489843025)",
+      "file": "landmarks/sao-lazaro-lm-489843025.glb",
+      "wgs84": {
+        "lon": 113.548541,
+        "lat": 22.19945,
+        "baseAltM": 28.34
+      },
+      "threejs": {
+        "positionM": [
+          -26.708,
+          28.34,
+          -105.196
+        ],
+        "rotationYDeg": -129.57,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          26.708,
+          28.34,
+          -105.196
+        ],
+        "worldEnuPositionM": [
+          -26.708,
+          28.34,
+          105.196
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          129.57,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          10519.63,
+          -2670.75,
+          2834.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          129.57,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-712328285",
+      "name": "蘆苑 Lotus Vista",
+      "nameEn": "São Lázaro Urban Landmark (712328285)",
+      "file": "landmarks/sao-lazaro-lm-712328285.glb",
+      "wgs84": {
+        "lon": 113.547325,
+        "lat": 22.199812,
+        "baseAltM": 21.73
+      },
+      "threejs": {
+        "positionM": [
+          -152.099,
+          21.73,
+          -145.282
+        ],
+        "rotationYDeg": 132.72,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          152.099,
+          21.73,
+          -145.282
+        ],
+        "worldEnuPositionM": [
+          -152.099,
+          21.73,
+          145.282
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -132.72,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          14528.16,
+          -15209.88,
+          2173.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -132.72,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-410460938",
+      "name": "祐欣大廈 Edifício Iau Yan",
+      "nameEn": "São Lázaro Urban Landmark (410460938)",
+      "file": "landmarks/sao-lazaro-lm-410460938.glb",
+      "wgs84": {
+        "lon": 113.548114,
+        "lat": 22.198882,
+        "baseAltM": 26.4
+      },
+      "threejs": {
+        "positionM": [
+          -70.739,
+          26.4,
+          -42.3
+        ],
+        "rotationYDeg": 44.84,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          70.739,
+          26.4,
+          -42.3
+        ],
+        "worldEnuPositionM": [
+          -70.739,
+          26.4,
+          42.3
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -44.84,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          4230.0,
+          -7073.88,
+          2640.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -44.84,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-544344824",
+      "name": "松景臺 Chong Keng Toi",
+      "nameEn": "Chong Keng Toi",
+      "file": "landmarks/sao-lazaro-lm-544344824.glb",
+      "wgs84": {
+        "lon": 113.548312,
+        "lat": 22.196227,
+        "baseAltM": 44.23
+      },
+      "threejs": {
+        "positionM": [
+          -50.322,
+          44.23,
+          251.696
+        ],
+        "rotationYDeg": 133.18,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          50.322,
+          44.23,
+          251.696
+        ],
+        "worldEnuPositionM": [
+          -50.322,
+          44.23,
+          -251.696
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -133.18,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -25169.6,
+          -5032.15,
+          4423.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -133.18,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-541359493",
+      "name": "安輝大廈 Edifício On Fai",
+      "nameEn": "São Lázaro Urban Landmark (541359493)",
+      "file": "landmarks/sao-lazaro-lm-541359493.glb",
+      "wgs84": {
+        "lon": 113.548819,
+        "lat": 22.199695,
+        "baseAltM": 25.64
+      },
+      "threejs": {
+        "positionM": [
+          1.959,
+          25.64,
+          -132.326
+        ],
+        "rotationYDeg": 128.25,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1.959,
+          25.64,
+          -132.326
+        ],
+        "worldEnuPositionM": [
+          1.959,
+          25.64,
+          132.326
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -128.25,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          13232.59,
+          195.92,
+          2564.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -128.25,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-1226649660",
+      "name": "望德堂区精品建筑 (1226649660)",
+      "nameEn": "São Lázaro Urban Landmark (1226649660)",
+      "file": "landmarks/sao-lazaro-lm-1226649660.glb",
+      "wgs84": {
+        "lon": 113.546349,
+        "lat": 22.199172,
+        "baseAltM": 26.35
+      },
+      "threejs": {
+        "positionM": [
+          -252.742,
+          26.35,
+          -74.413
+        ],
+        "rotationYDeg": -128.34,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          252.742,
+          26.35,
+          -74.413
+        ],
+        "worldEnuPositionM": [
+          -252.742,
+          26.35,
+          74.413
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          128.34,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          7441.25,
+          -25274.18,
+          2635.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          128.34,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-544103972",
+      "name": "福富花園 Edifício Fok Fu",
+      "nameEn": "São Lázaro Urban Landmark (544103972)",
+      "file": "landmarks/sao-lazaro-lm-544103972.glb",
+      "wgs84": {
+        "lon": 113.549853,
+        "lat": 22.201017,
+        "baseAltM": 28.49
+      },
+      "threejs": {
+        "positionM": [
+          108.583,
+          28.49,
+          -278.715
+        ],
+        "rotationYDeg": -131.2,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -108.583,
+          28.49,
+          -278.715
+        ],
+        "worldEnuPositionM": [
+          108.583,
+          28.49,
+          278.715
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          131.2,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          27871.48,
+          10858.31,
+          2849.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          131.2,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-489675076",
+      "name": "豐裕大廈 Edifício Fung Yu",
+      "nameEn": "São Lázaro Urban Landmark (489675076)",
+      "file": "landmarks/sao-lazaro-lm-489675076.glb",
+      "wgs84": {
+        "lon": 113.548337,
+        "lat": 22.19921,
+        "baseAltM": 30.88
+      },
+      "threejs": {
+        "positionM": [
+          -47.744,
+          30.88,
+          -78.62
+        ],
+        "rotationYDeg": 45.68,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          47.744,
+          30.88,
+          -78.62
+        ],
+        "worldEnuPositionM": [
+          -47.744,
+          30.88,
+          78.62
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -45.68,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          7862.04,
+          -4774.36,
+          3088.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -45.68,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-489843024",
+      "name": "泉紹花園 Edifício Chun Siu Garden",
+      "nameEn": "São Lázaro Urban Landmark (489843024)",
+      "file": "landmarks/sao-lazaro-lm-489843024.glb",
+      "wgs84": {
+        "lon": 113.548641,
+        "lat": 22.199564,
+        "baseAltM": 26.7
+      },
+      "threejs": {
+        "positionM": [
+          -16.396,
+          26.7,
+          -117.82
+        ],
+        "rotationYDeg": -129.65,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          16.396,
+          26.7,
+          -117.82
+        ],
+        "worldEnuPositionM": [
+          -16.396,
+          26.7,
+          117.82
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          129.65,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          11781.99,
+          -1639.57,
+          2670.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          129.65,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-544102073",
+      "name": "廣仁大廈 Edifício Kuong Ian",
+      "nameEn": "São Lázaro Urban Landmark (544102073)",
+      "file": "landmarks/sao-lazaro-lm-544102073.glb",
+      "wgs84": {
+        "lon": 113.550783,
+        "lat": 22.202132,
+        "baseAltM": 32.13
+      },
+      "threejs": {
+        "positionM": [
+          204.483,
+          32.13,
+          -402.182
+        ],
+        "rotationYDeg": -129.41,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -204.483,
+          32.13,
+          -402.182
+        ],
+        "worldEnuPositionM": [
+          204.483,
+          32.13,
+          402.182
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          129.41,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          40218.21,
+          20448.27,
+          3213.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          129.41,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-544464121",
+      "name": "望德堂区精品建筑 (544464121)",
+      "nameEn": "São Lázaro Urban Landmark (544464121)",
+      "file": "landmarks/sao-lazaro-lm-544464121.glb",
+      "wgs84": {
+        "lon": 113.549682,
+        "lat": 22.202889,
+        "baseAltM": 36.78
+      },
+      "threejs": {
+        "positionM": [
+          90.95,
+          36.78,
+          -486.007
+        ],
+        "rotationYDeg": 135.51,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -90.95,
+          36.78,
+          -486.007
+        ],
+        "worldEnuPositionM": [
+          90.95,
+          36.78,
+          486.007
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -135.51,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          48600.69,
+          9094.99,
+          3678.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -135.51,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-490965890",
+      "name": "華仁中心 China Plaza",
+      "nameEn": "São Lázaro Urban Landmark (490965890)",
+      "file": "landmarks/sao-lazaro-lm-490965890.glb",
+      "wgs84": {
+        "lon": 113.551368,
+        "lat": 22.20149,
+        "baseAltM": 28.36
+      },
+      "threejs": {
+        "positionM": [
+          264.807,
+          28.36,
+          -331.092
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -264.807,
+          28.36,
+          -331.092
+        ],
+        "worldEnuPositionM": [
+          264.807,
+          28.36,
+          331.092
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          33109.15,
+          26480.66,
+          2836.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-1226649661",
+      "name": "望德堂区精品建筑 (1226649661)",
+      "nameEn": "São Lázaro Urban Landmark (1226649661)",
+      "file": "landmarks/sao-lazaro-lm-1226649661.glb",
+      "wgs84": {
+        "lon": 113.546165,
+        "lat": 22.199296,
+        "baseAltM": 27.13
+      },
+      "threejs": {
+        "positionM": [
+          -271.715,
+          27.13,
+          -88.143
+        ],
+        "rotationYDeg": -129.35,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          271.715,
+          27.13,
+          -88.143
+        ],
+        "worldEnuPositionM": [
+          -271.715,
+          27.13,
+          88.143
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          129.35,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          8814.34,
+          -27171.55,
+          2713.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          129.35,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-544093057",
+      "name": "文苑大廈 Edifício Man Yuen",
+      "nameEn": "São Lázaro Urban Landmark (544093057)",
+      "file": "landmarks/sao-lazaro-lm-544093057.glb",
+      "wgs84": {
+        "lon": 113.550997,
+        "lat": 22.202431,
+        "baseAltM": 31.96
+      },
+      "threejs": {
+        "positionM": [
+          226.55,
+          31.96,
+          -435.291
+        ],
+        "rotationYDeg": 138.48,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -226.55,
+          31.96,
+          -435.291
+        ],
+        "worldEnuPositionM": [
+          226.55,
+          31.96,
+          435.291
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -138.48,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          43529.12,
+          22654.99,
+          3196.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -138.48,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-410460939",
+      "name": "彩虹大廈 Edifício Arco Íris",
+      "nameEn": "São Lázaro Urban Landmark (410460939)",
+      "file": "landmarks/sao-lazaro-lm-410460939.glb",
+      "wgs84": {
+        "lon": 113.548209,
+        "lat": 22.198996,
+        "baseAltM": 27.85
+      },
+      "threejs": {
+        "positionM": [
+          -60.943,
+          27.85,
+          -54.924
+        ],
+        "rotationYDeg": 221.35,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          60.943,
+          27.85,
+          -54.924
+        ],
+        "worldEnuPositionM": [
+          -60.943,
+          27.85,
+          54.924
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -221.35,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          5492.35,
+          -6094.26,
+          2785.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -221.35,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-371523929",
+      "name": "東曦閣 Edifício Tung Hei Kok",
+      "nameEn": "São Lázaro Urban Landmark (371523929)",
+      "file": "landmarks/sao-lazaro-lm-371523929.glb",
+      "wgs84": {
+        "lon": 113.547915,
+        "lat": 22.198717,
+        "baseAltM": 25.44
+      },
+      "threejs": {
+        "positionM": [
+          -91.259,
+          25.44,
+          -24.029
+        ],
+        "rotationYDeg": 131.5,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          91.259,
+          25.44,
+          -24.029
+        ],
+        "worldEnuPositionM": [
+          -91.259,
+          25.44,
+          24.029
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -131.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          2402.9,
+          -9125.93,
+          2544.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -131.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-489843026",
+      "name": "協興大廈",
+      "nameEn": "São Lázaro Urban Landmark (489843026)",
+      "file": "landmarks/sao-lazaro-lm-489843026.glb",
+      "wgs84": {
+        "lon": 113.548439,
+        "lat": 22.199335,
+        "baseAltM": 30.17
+      },
+      "threejs": {
+        "positionM": [
+          -37.226,
+          30.17,
+          -92.462
+        ],
+        "rotationYDeg": -131.07,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          37.226,
+          30.17,
+          -92.462
+        ],
+        "worldEnuPositionM": [
+          -37.226,
+          30.17,
+          92.462
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          131.07,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          9246.2,
+          -3722.55,
+          3017.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          131.07,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-543675159",
+      "name": "市政人員大廈 Edifício Leal Senado",
+      "nameEn": "São Lázaro Urban Landmark (543675159)",
+      "file": "landmarks/sao-lazaro-lm-543675159.glb",
+      "wgs84": {
+        "lon": 113.551771,
+        "lat": 22.201021,
+        "baseAltM": 37.03
+      },
+      "threejs": {
+        "positionM": [
+          306.363,
+          37.03,
+          -279.158
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -306.363,
+          37.03,
+          -279.158
+        ],
+        "worldEnuPositionM": [
+          306.363,
+          37.03,
+          279.158
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          27915.78,
+          30636.31,
+          3703.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-544114238",
+      "name": "利景花園大廈 Edifício Lindoso",
+      "nameEn": "São Lázaro Urban Landmark (544114238)",
+      "file": "landmarks/sao-lazaro-lm-544114238.glb",
+      "wgs84": {
+        "lon": 113.550119,
+        "lat": 22.201231,
+        "baseAltM": 27.4
+      },
+      "threejs": {
+        "positionM": [
+          136.012,
+          27.4,
+          -302.412
+        ],
+        "rotationYDeg": 139.96,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -136.012,
+          27.4,
+          -302.412
+        ],
+        "worldEnuPositionM": [
+          136.012,
+          27.4,
+          302.412
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -139.96,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          30241.17,
+          13601.24,
+          2740.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -139.96,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-325467151",
+      "name": "松濤閣 Edifício Chong Tou Kok",
+      "nameEn": "São Lázaro Urban Landmark (325467151)",
+      "file": "landmarks/sao-lazaro-lm-325467151.glb",
+      "wgs84": {
+        "lon": 113.549864,
+        "lat": 22.195636,
+        "baseAltM": 45.98
+      },
+      "threejs": {
+        "positionM": [
+          109.717,
+          45.98,
+          317.139
+        ],
+        "rotationYDeg": -89.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -109.717,
+          45.98,
+          317.139
+        ],
+        "worldEnuPositionM": [
+          109.717,
+          45.98,
+          -317.139
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          89.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -31713.92,
+          10971.74,
+          4598.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          89.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "sao-lazaro-lm-717255284",
+      "name": "好望閣",
+      "nameEn": "São Lázaro Urban Landmark (717255284)",
+      "file": "landmarks/sao-lazaro-lm-717255284.glb",
+      "wgs84": {
+        "lon": 113.546584,
+        "lat": 22.197065,
+        "baseAltM": 25.42
+      },
+      "threejs": {
+        "positionM": [
+          -228.509,
+          25.42,
+          158.902
+        ],
+        "rotationYDeg": 48.63,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          228.509,
+          25.42,
+          158.902
+        ],
+        "worldEnuPositionM": [
+          -228.509,
+          25.42,
+          -158.902
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -48.63,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -15890.18,
+          -22850.91,
+          2542.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -48.63,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v6-1a2e82ef908f",
+  "id": "asia/china/macau/macau/sao-lourenco",
+  "adcode": "820005",
+  "name": "风顺堂区（妈阁庙 · 西湾湖 · 主教山）",
+  "nameEn": "São Lourenço Parish (A-Ma Temple · Sai Van Lake · Penha Hill)",
+  "description": "澳门名称发源地与山海历史风貌风顺堂区：包含1488年妈阁庙摩崖古刹建筑群、西望洋山顶哥特尖塔主教山小堂、西湾湖畔与南欧风情历史官邸街区。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 113.5342,
+    "lat": 22.1878,
+    "altM": 0.0
+  },
+  "bounds": [
+    113.52,
+    22.172,
+    113.549,
+    22.20446
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "风顺堂区（妈阁庙 · 西湾湖 · 主教山）天际线总览",
+      "lon": 113.5342,
+      "lat": 22.1878,
+      "altM": 460.0,
+      "headingDeg": 35,
+      "pitchDeg": -22
+    },
+    "walk": {
+      "name": "核心街区漫步",
+      "lon": 113.5342,
+      "lat": 22.1878,
+      "altM": 6.5,
+      "headingDeg": 45,
+      "pitchDeg": 4
+    },
+    "drone": {
+      "name": "低空FPV穿越",
+      "lon": 113.5342,
+      "lat": 22.1878,
+      "altM": 125.0,
+      "headingDeg": 60,
+      "pitchDeg": -10
+    },
+    "drive": {
+      "name": "城市主干道巡航",
+      "lon": 113.5342,
+      "lat": 22.1878,
+      "altM": 7.0,
+      "headingDeg": 0,
+      "pitchDeg": -4
+    },
+    "cruise": {
+      "name": "水岸观景巡航",
+      "lon": 113.5342,
+      "lat": 22.1878,
+      "altM": 14.5,
+      "headingDeg": 120,
+      "pitchDeg": 3
+    }
+  },
+  "stats": {
+    "buildingsCount": 1885,
+    "buildingsMidCount": 1768,
+    "landmarkCutouts": 117,
+    "landmarksCount": 117,
+    "landmarkBuildingsCount": 117,
+    "unmodeledOver100mCount": 0,
+    "heightSources": {
+      "osm": 1191,
+      "dsm": 1,
+      "typology": 693
+    },
+    "buildingArchetypes": {
+      "modern_curtain_tower": 528,
+      "academic_campus": 281,
+      "residential_balcony_tower": 895,
+      "jiangnan_heritage": 64
+    },
+    "maxBuildingHeightM": 147.5,
+    "elevationRangeM": [
+      -0.55,
+      173.5
+    ],
+    "bytes": {
+      "terrainLow": 535136,
+      "terrainMid": 3645956,
+      "water": 966780,
+      "roads": 961652,
+      "buildingsLow": 2493380,
+      "buildingsMid": 5936768
+    },
+    "triangles": {
+      "terrainLow": 15470,
+      "terrainMid": 106594,
+      "water": 33136,
+      "roads": 14412,
+      "buildingsLow": 25963,
+      "buildingsMid": 78940
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+  "attribution": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 1,886 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-macau-macau",
+      "notes": "100% >100m towers (3) and city-representative landmarks refined to LoD3."
+    }
+  ]
+}

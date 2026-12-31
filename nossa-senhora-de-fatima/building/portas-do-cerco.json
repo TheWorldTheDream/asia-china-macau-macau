@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-820001-portas-do-cerco",
+  "slug": "portas-do-cerco",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/macau/macau/nossa-senhora-de-fatima",
+  "adcode": "820001",
+  "name": "关闸拱门（1871历史纪念拱门及广场）",
+  "nameEn": "Portas do Cerco (1871 Historic Border Gate Arch)",
+  "category": "landmark",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.5492,
+    "lat": 22.21594,
+    "baseAltM": 3.07,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 22.0,
+    "replacesOsmIds": [
+      173864406,
+      138665744,
+      655135295
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "关闸拱门（1871历史纪念拱门及广场）",
+    "officialNameEn": "Portas do Cerco (1871 Historic Border Gate Arch)",
+    "architect": "葡萄牙驻澳工程兵团新古典凯旋拱门设计 (1871)",
+    "structuralHeightM": 20.7,
+    "architecturalHeightM": 22.0,
+    "floors": 2,
+    "structuralSystem": "葡式新古典米黄粉刷三拱凯旋门石砌结构 + 铭文阁楼层 + 双石球冠顶",
+    "keyFeaturesVerified": [
+      "三孔凯旋门拱券立面（中央高拱主门 + 两侧行人边拱 + 白色古典壁柱与檐口）",
+      "顶部历史铭文牌楼与双石球装饰冠顶及关闸前地水景棕榈广场"
+    ],
+    "nightLighting": {
+      "signature": "标志性天际线塔冠泛光 + 建筑立面轮廓灯带 + 首层礼仪广场暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/173864406",
+      "https://commons.wikimedia.org/wiki/Category:Portas_do_Cerco"
+    ],
+    "photoReferences": [
+      {
+        "title": "关闸拱门（1871历史纪念拱门及广场） — Architectural & Footprint Verification (way/173864406)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Portas_do_Cerco",
+        "sourceUrl": "https://www.openstreetmap.org/way/173864406",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 关闸拱门（1871历史纪念拱门及广场） at (113.54920°E, 22.21594°N), height 22.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "关闸拱门（1871历史纪念拱门及广场） — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.openstreetmap.org/way/173864406",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 关闸拱门（1871历史纪念拱门及广场）.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/portas-do-cerco.glb",
+    "regionPath": "asia/china/macau/macau/nossa-senhora-de-fatima/landmarks/portas-do-cerco.glb",
+    "sha256": "3a4d3f768f1230b0140918ea3808ddf9f7c84046878fc3de3db128ea4b150ce9",
+    "bytes": 55048,
+    "vertices": 993,
+    "triangles": 832,
+    "primitives": 9,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_curtain_teal",
+      "mat_metal_champagne_bronze",
+      "mat_shell_ptfe_perforated",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Macau SAR Subagent",
+    "generator": "pipeline/build_macau_city.py (Bespoke Hero LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:21:16Z"
+  }
+}

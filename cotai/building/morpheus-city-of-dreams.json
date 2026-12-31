@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-820007-morpheus-city-of-dreams",
+  "slug": "morpheus-city-of-dreams",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/macau/macau/cotai",
+  "adcode": "820007",
+  "name": "摩珀斯酒店（新濠天地）",
+  "nameEn": "Morpheus Hotel at City of Dreams",
+  "category": "landmark",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.56659,
+    "lat": 22.14983,
+    "baseAltM": 2.53,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 54.0,
+    "replacesOsmIds": [
+      609387455
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "摩珀斯酒店（新濠天地）",
+    "officialNameEn": "Morpheus Hotel at City of Dreams",
+    "architect": "Zaha Hadid Architects (扎哈·哈迪德建筑事务所 · 2018)",
+    "structuralHeightM": 150.4,
+    "architecturalHeightM": 160.0,
+    "floors": 42,
+    "structuralSystem": "全球首座自由形态高空外骨骼钢网结构摩天大楼：矩形蓝青色玻璃巨构中央镂空三座流体有机洞口，全立面及洞口包裹三维银色铝板斜交外骨骼网架（160.0m）",
+    "keyFeaturesVerified": [
+      "160.0米矩形雕塑感双塔连通玻璃单体，中央自下而上贯穿三座流体自由曲面镂空洞口与两道扭转空中连桥",
+      "全四面幕墙及三座中央洞口内外完整包裹三维银色自由外骨骼斜交网格钢架（Exoskeleton Diagrid）及青白轮廓夜景灯效"
+    ],
+    "nightLighting": {
+      "signature": "标志性天际线塔冠泛光 + 建筑立面轮廓灯带 + 首层礼仪广场暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/609387455",
+      "https://commons.wikimedia.org/wiki/Category:Morpheus_Macau",
+      "https://www.skyscrapercenter.com/building/city-of-dreams-tower-5/16429"
+    ],
+    "photoReferences": [
+      {
+        "title": "摩珀斯酒店（新濠天地） — Architectural & Footprint Verification (way/609387455)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Morpheus_Macau",
+        "sourceUrl": "https://www.openstreetmap.org/way/609387455",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 摩珀斯酒店（新濠天地） at (113.56659°E, 22.14983°N), height 160.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "摩珀斯酒店（新濠天地） — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/city-of-dreams-tower-5/16429",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 摩珀斯酒店（新濠天地）.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/morpheus-city-of-dreams.glb",
+    "regionPath": "asia/china/macau/macau/cotai/landmarks/morpheus-city-of-dreams.glb",
+    "sha256": "8a9c576b00fa694ac8c0ff7e0a5aee31a153f82eed6dc1c595ce12bc9205f477",
+    "bytes": 1798144,
+    "vertices": 46980,
+    "triangles": 23490,
+    "primitives": 8,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_glass_curtain_sky",
+      "mat_glass_curtain_teal",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_shell_ptfe_perforated",
+      "mat_led_accent_primary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Macau SAR Subagent",
+    "generator": "pipeline/build_macau_city.py (Bespoke Hero LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:21:16Z"
+  }
+}

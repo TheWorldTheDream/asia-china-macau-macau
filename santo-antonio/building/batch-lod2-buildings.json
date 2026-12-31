@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "theworld.building-batch-provenance/v1",
+  "batchId": "cn-820002-osm-dsm-urban-buildings",
+  "tier": "LoD1+LoD2-Batch",
+  "regionId": "asia/china/macau/macau/santo-antonio",
+  "adcode": "820002",
+  "name": "圣安多尼堂区/花王堂区（大三巴 · 大炮台 · 新桥） 3,259 栋开源矢量三维化建筑群",
+  "nameEn": "Santo António Parish (Ruins of St. Paul's · Monte Fort · Patane) 3,259 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "bounds": [
+    113.526,
+    22.187,
+    113.55798,
+    22.21573
+  ],
+  "buildingCounts": {
+    "lod1Total": 3259,
+    "lod2WithLandmarkCutouts": 3059,
+    "landmarkCutoutsExcluded": 200,
+    "heightInferenceBreakdown": {
+      "osm": 2038,
+      "dsm": 33,
+      "typology": 1188
+    },
+    "maxInferredHeightM": 224.3
+  },
+  "sourceLineage": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 3,260 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-macau-macau",
+      "notes": "100% >100m towers (19) and city-representative landmarks refined to LoD3."
+    }
+  ],
+  "artifacts": {
+    "lod1": {
+      "file": "buildings/low.glb",
+      "sha256": "732d926ad9f4c51138c6eb182fc07d6938f460f96af5a53bb094b497feb75709",
+      "bytes": 4043508,
+      "vertices": 80475,
+      "triangles": 41767,
+      "primitives": 1,
+      "materialSlots": [
+        "buildings_lod1_massing"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    },
+    "lod2": {
+      "file": "buildings/mid.glb",
+      "sha256": "1324c6d6186727791143eca551c9d1b6f8c57f036f44925df4b5f64b24e56021",
+      "bytes": 9376612,
+      "vertices": 245885,
+      "triangles": 124037,
+      "primitives": 11,
+      "materialSlots": [
+        "mat_glass_curtain_sky",
+        "mat_glass_curtain_teal",
+        "mat_facade_office_stone",
+        "mat_facade_residential_balcony",
+        "mat_facade_residential_modern",
+        "mat_facade_residential_warm",
+        "mat_facade_brick_academic",
+        "mat_facade_jiangnan_whitewall",
+        "mat_facade_retail_podium",
+        "mat_concrete_architectural",
+        "mat_roof_clay_tile_jiangnan"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    }
+  },
+  "verifiedAt": "2026-12-31T17:21:16Z"
+}

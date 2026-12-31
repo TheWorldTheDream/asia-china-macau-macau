@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-820004-grand-lisboa",
+  "slug": "grand-lisboa",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/macau/macau/se",
+  "adcode": "820004",
+  "name": "新葡京酒店",
+  "nameEn": "Grand Lisboa Macau",
+  "category": "landmark",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.54337,
+    "lat": 22.1909,
+    "baseAltM": 12.34,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 55.0,
+    "replacesOsmIds": [
+      192182404,
+      192182405
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "新葡京酒店",
+    "officialNameEn": "Grand Lisboa Macau",
+    "architect": "DLN Architects (刘荣广伍振民建筑师事务所 · 2008)",
+    "structuralHeightM": 245.3,
+    "architecturalHeightM": 261.0,
+    "floors": 52,
+    "structuralSystem": "巨型金色斜交网格球形“法贝热彩蛋”裙房穹顶 + 盛放金色莲花瓣渐变双曲玻璃幕墙摩天塔楼 + 不对称高低错落金色尖瓣塔冠（261.0m）",
+    "keyFeaturesVerified": [
+      "首层巨型金色万花筒蛋形穹顶裙房（香槟金斜交菱形钢网肋 + 鎏金玻璃幕墙 + 礼仪门廊）",
+      "束腰收分后向上盛放的8片叠层金色莲花瓣主塔楼与腰部12枚外展金莲花萼，顶部收束为错落尖刺花瓣冠顶与261米金尖塔"
+    ],
+    "nightLighting": {
+      "signature": "标志性天际线塔冠泛光 + 建筑立面轮廓灯带 + 首层礼仪广场暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/192182404",
+      "https://commons.wikimedia.org/wiki/Category:Grand_Lisboa",
+      "https://www.skyscrapercenter.com/building/grand-lisboa/909"
+    ],
+    "photoReferences": [
+      {
+        "title": "新葡京酒店 — Architectural & Footprint Verification (way/192182404)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Grand_Lisboa",
+        "sourceUrl": "https://www.openstreetmap.org/way/192182404",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 新葡京酒店 at (113.54337°E, 22.19090°N), height 261.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "新葡京酒店 — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/grand-lisboa/909",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 新葡京酒店.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/grand-lisboa.glb",
+    "regionPath": "asia/china/macau/macau/se/landmarks/grand-lisboa.glb",
+    "sha256": "5a62ae599b806bc87dab11a72cec7c345e914c17e6119de8edee3718f7e3703c",
+    "bytes": 455336,
+    "vertices": 10855,
+    "triangles": 7904,
+    "primitives": 9,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_gold",
+      "mat_metal_champagne_bronze",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Macau SAR Subagent",
+    "generator": "pipeline/build_macau_city.py (Bespoke Hero LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:21:16Z"
+  }
+}

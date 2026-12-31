@@ -1,0 +1,6865 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/macau/macau/nossa-senhora-de-fatima",
+  "name": "花地玛堂区（关闸 · 青洲 · 黑沙环 · 港珠澳口岸）",
+  "nameEn": "Nossa Senhora de Fátima Parish (Portas do Cerco · Ilha Verde · Areia Preta · HZMB Port)",
+  "wgs84Origin": {
+    "lon": 113.5515,
+    "lat": 22.2082,
+    "altM": 0.0
+  },
+  "bounds": [
+    113.525,
+    22.191,
+    113.593,
+    22.225
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "portas-do-cerco",
+      "name": "关闸拱门（1871历史纪念拱门及广场）",
+      "nameEn": "Portas do Cerco (1871 Historic Border Gate Arch)",
+      "file": "landmarks/portas-do-cerco.glb",
+      "wgs84": {
+        "lon": 113.5492,
+        "lat": 22.21594,
+        "baseAltM": 3.07
+      },
+      "threejs": {
+        "positionM": [
+          -237.155,
+          3.07,
+          -857.074
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          237.155,
+          3.07,
+          -857.074
+        ],
+        "worldEnuPositionM": [
+          -237.155,
+          3.07,
+          857.074
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          85707.4,
+          -23715.47,
+          307.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1365465818",
+      "name": "樂居大廈 第三座 Edifício Lok Koi (Bloco 3)",
+      "nameEn": "Fátima Parish 158m High-Rise (1365465818)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1365465818.glb",
+      "wgs84": {
+        "lon": 113.558236,
+        "lat": 22.209265,
+        "baseAltM": 6.57
+      },
+      "threejs": {
+        "positionM": [
+          694.554,
+          6.57,
+          -117.931
+        ],
+        "rotationYDeg": 138.85,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -694.554,
+          6.57,
+          -117.931
+        ],
+        "worldEnuPositionM": [
+          694.554,
+          6.57,
+          117.931
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -138.85,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          11793.07,
+          69455.4,
+          657.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -138.85,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-544053343",
+      "name": "寰宇天下5座 Block 5",
+      "nameEn": "Fátima Parish 156m High-Rise (544053343)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-544053343.glb",
+      "wgs84": {
+        "lon": 113.556024,
+        "lat": 22.211159,
+        "baseAltM": 7.37
+      },
+      "threejs": {
+        "positionM": [
+          466.473,
+          7.37,
+          -327.659
+        ],
+        "rotationYDeg": 140.26,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -466.473,
+          7.37,
+          -327.659
+        ],
+        "worldEnuPositionM": [
+          466.473,
+          7.37,
+          327.659
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -140.26,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          32765.92,
+          46647.3,
+          737.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -140.26,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-544053347",
+      "name": "寰宇天下1座 Block 1",
+      "nameEn": "Fátima Parish 156m High-Rise (544053347)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-544053347.glb",
+      "wgs84": {
+        "lon": 113.557134,
+        "lat": 22.211229,
+        "baseAltM": 3.63
+      },
+      "threejs": {
+        "positionM": [
+          580.926,
+          3.63,
+          -335.41
+        ],
+        "rotationYDeg": 45.47,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -580.926,
+          3.63,
+          -335.41
+        ],
+        "worldEnuPositionM": [
+          580.926,
+          3.63,
+          335.41
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -45.47,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          33541.05,
+          58092.6,
+          363.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -45.47,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-544053346",
+      "name": "寰宇天下2座 Block 2",
+      "nameEn": "Fátima Parish 156m High-Rise (544053346)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-544053346.glb",
+      "wgs84": {
+        "lon": 113.55684,
+        "lat": 22.211484,
+        "baseAltM": 3.7
+      },
+      "threejs": {
+        "positionM": [
+          550.611,
+          3.7,
+          -363.647
+        ],
+        "rotationYDeg": -131.6,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -550.611,
+          3.7,
+          -363.647
+        ],
+        "worldEnuPositionM": [
+          550.611,
+          3.7,
+          363.647
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          131.6,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          36364.74,
+          55061.14,
+          370.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          131.6,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-544053344",
+      "name": "寰宇天下4座 Block 4",
+      "nameEn": "Fátima Parish 156m High-Rise (544053344)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-544053344.glb",
+      "wgs84": {
+        "lon": 113.556261,
+        "lat": 22.211473,
+        "baseAltM": 5.25
+      },
+      "threejs": {
+        "positionM": [
+          490.91,
+          5.25,
+          -362.429
+        ],
+        "rotationYDeg": 140.02,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -490.91,
+          5.25,
+          -362.429
+        ],
+        "worldEnuPositionM": [
+          490.91,
+          5.25,
+          362.429
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -140.02,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          36242.94,
+          49091.03,
+          525.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -140.02,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-544053345",
+      "name": "寰宇天下3座 Block 3",
+      "nameEn": "Fátima Parish 156m High-Rise (544053345)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-544053345.glb",
+      "wgs84": {
+        "lon": 113.556544,
+        "lat": 22.211703,
+        "baseAltM": 3.89
+      },
+      "threejs": {
+        "positionM": [
+          520.091,
+          3.89,
+          -387.898
+        ],
+        "rotationYDeg": 135.73,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -520.091,
+          3.89,
+          -387.898
+        ],
+        "worldEnuPositionM": [
+          520.091,
+          3.89,
+          387.898
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -135.73,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          38789.8,
+          52009.06,
+          389.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -135.73,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-821894237",
+      "name": "君悅灣 (1座)",
+      "nameEn": "Fátima Parish 156m High-Rise (821894237)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-821894237.glb",
+      "wgs84": {
+        "lon": 113.557007,
+        "lat": 22.21205,
+        "baseAltM": 2.87
+      },
+      "threejs": {
+        "positionM": [
+          567.831,
+          2.87,
+          -426.322
+        ],
+        "rotationYDeg": -45.99,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -567.831,
+          2.87,
+          -426.322
+        ],
+        "worldEnuPositionM": [
+          567.831,
+          2.87,
+          426.322
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          45.99,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          42632.24,
+          56783.09,
+          287.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          45.99,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-206823690",
+      "name": "澳門皇冠假日酒店 Crowne Plaza Macau",
+      "nameEn": "Crowne Plaza Macau",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-206823690.glb",
+      "wgs84": {
+        "lon": 113.55819,
+        "lat": 22.212199,
+        "baseAltM": 2.56
+      },
+      "threejs": {
+        "positionM": [
+          689.811,
+          2.56,
+          -442.822
+        ],
+        "rotationYDeg": 136.84,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -689.811,
+          2.56,
+          -442.822
+        ],
+        "worldEnuPositionM": [
+          689.811,
+          2.56,
+          442.822
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -136.84,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          44282.16,
+          68981.09,
+          256.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -136.84,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-821894238",
+      "name": "君悅灣 (2座)",
+      "nameEn": "Fátima Parish 153m High-Rise (821894238)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-821894238.glb",
+      "wgs84": {
+        "lon": 113.557136,
+        "lat": 22.211878,
+        "baseAltM": 2.91
+      },
+      "threejs": {
+        "positionM": [
+          581.132,
+          2.91,
+          -407.276
+        ],
+        "rotationYDeg": 224.26,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -581.132,
+          2.91,
+          -407.276
+        ],
+        "worldEnuPositionM": [
+          581.132,
+          2.91,
+          407.276
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -224.26,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          40727.63,
+          58113.22,
+          291.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -224.26,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-544053010",
+      "name": "海上居 第二座 La Marina (Tower 2)",
+      "nameEn": "Fátima Parish 153m High-Rise (544053010)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-544053010.glb",
+      "wgs84": {
+        "lon": 113.556362,
+        "lat": 22.212872,
+        "baseAltM": 2.76
+      },
+      "threejs": {
+        "positionM": [
+          501.324,
+          2.76,
+          -517.345
+        ],
+        "rotationYDeg": -43.25,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -501.324,
+          2.76,
+          -517.345
+        ],
+        "worldEnuPositionM": [
+          501.324,
+          2.76,
+          517.345
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          43.25,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          51734.49,
+          50132.45,
+          276.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          43.25,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-544053009",
+      "name": "海上居 第一座 La Marina (Tower 1)",
+      "nameEn": "Fátima Parish 153m High-Rise (544053009)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-544053009.glb",
+      "wgs84": {
+        "lon": 113.556744,
+        "lat": 22.212736,
+        "baseAltM": 2.67
+      },
+      "threejs": {
+        "positionM": [
+          540.713,
+          2.67,
+          -502.285
+        ],
+        "rotationYDeg": -42.81,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -540.713,
+          2.67,
+          -502.285
+        ],
+        "worldEnuPositionM": [
+          540.713,
+          2.67,
+          502.285
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          42.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          50228.53,
+          54071.28,
+          267.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          42.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-544053006",
+      "name": "海上居 第四座 La Marina (Tower 4)",
+      "nameEn": "Fátima Parish 153m High-Rise (544053006)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-544053006.glb",
+      "wgs84": {
+        "lon": 113.555596,
+        "lat": 22.213151,
+        "baseAltM": 3.19
+      },
+      "threejs": {
+        "positionM": [
+          422.342,
+          3.19,
+          -548.239
+        ],
+        "rotationYDeg": 138.7,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -422.342,
+          3.19,
+          -548.239
+        ],
+        "worldEnuPositionM": [
+          422.342,
+          3.19,
+          548.239
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -138.7,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          54823.95,
+          42234.16,
+          319.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -138.7,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-544053008",
+      "name": "海上居 第三座 La Marina (Tower 3)",
+      "nameEn": "Fátima Parish 153m High-Rise (544053008)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-544053008.glb",
+      "wgs84": {
+        "lon": 113.555991,
+        "lat": 22.21301,
+        "baseAltM": 2.92
+      },
+      "threejs": {
+        "positionM": [
+          463.07,
+          2.92,
+          -532.626
+        ],
+        "rotationYDeg": -40.88,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -463.07,
+          2.92,
+          -532.626
+        ],
+        "worldEnuPositionM": [
+          463.07,
+          2.92,
+          532.626
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          40.88,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          53262.61,
+          46307.04,
+          292.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          40.88,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-544053007",
+      "name": "海上居 第六座 La Marina (Tower 6)",
+      "nameEn": "Fátima Parish 153m High-Rise (544053007)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-544053007.glb",
+      "wgs84": {
+        "lon": 113.555135,
+        "lat": 22.21276,
+        "baseAltM": 4.89
+      },
+      "threejs": {
+        "positionM": [
+          374.808,
+          4.89,
+          -504.943
+        ],
+        "rotationYDeg": -38.81,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -374.808,
+          4.89,
+          -504.943
+        ],
+        "worldEnuPositionM": [
+          374.808,
+          4.89,
+          504.943
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          38.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          50494.28,
+          37480.76,
+          489.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          38.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-544053005",
+      "name": "海上居 第五座 La Marina (Tower 5)",
+      "nameEn": "Fátima Parish 153m High-Rise (544053005)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-544053005.glb",
+      "wgs84": {
+        "lon": 113.555165,
+        "lat": 22.213151,
+        "baseAltM": 3.9
+      },
+      "threejs": {
+        "positionM": [
+          377.901,
+          3.9,
+          -548.239
+        ],
+        "rotationYDeg": -40.93,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -377.901,
+          3.9,
+          -548.239
+        ],
+        "worldEnuPositionM": [
+          377.901,
+          3.9,
+          548.239
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          40.93,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          54823.95,
+          37790.09,
+          390.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          40.93,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-821894239",
+      "name": "君悅灣 (3座)",
+      "nameEn": "Fátima Parish 150m High-Rise (821894239)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-821894239.glb",
+      "wgs84": {
+        "lon": 113.557321,
+        "lat": 22.211756,
+        "baseAltM": 2.85
+      },
+      "threejs": {
+        "positionM": [
+          600.208,
+          2.85,
+          -393.767
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -600.208,
+          2.85,
+          -393.767
+        ],
+        "worldEnuPositionM": [
+          600.208,
+          2.85,
+          393.767
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          39376.68,
+          60020.77,
+          285.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-734371063",
+      "name": "君薈",
+      "nameEn": "Fátima Parish 150m High-Rise (734371063)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-734371063.glb",
+      "wgs84": {
+        "lon": 113.557993,
+        "lat": 22.211917,
+        "baseAltM": 2.56
+      },
+      "threejs": {
+        "positionM": [
+          669.498,
+          2.56,
+          -411.595
+        ],
+        "rotationYDeg": 138.74,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -669.498,
+          2.56,
+          -411.595
+        ],
+        "worldEnuPositionM": [
+          669.498,
+          2.56,
+          411.595
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -138.74,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          41159.49,
+          66949.81,
+          256.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -138.74,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-821894240",
+      "name": "君悅灣 (4座)",
+      "nameEn": "Fátima Parish 147m High-Rise (821894240)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-821894240.glb",
+      "wgs84": {
+        "lon": 113.557555,
+        "lat": 22.211723,
+        "baseAltM": 2.75
+      },
+      "threejs": {
+        "positionM": [
+          624.336,
+          2.75,
+          -390.113
+        ],
+        "rotationYDeg": -91.97,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -624.336,
+          2.75,
+          -390.113
+        ],
+        "worldEnuPositionM": [
+          624.336,
+          2.75,
+          390.113
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          91.97,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          39011.26,
+          62433.56,
+          275.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          91.97,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-544053894",
+      "name": "海天居 (第二座) Block II",
+      "nameEn": "Fátima Parish 147m High-Rise (544053894)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-544053894.glb",
+      "wgs84": {
+        "lon": 113.558891,
+        "lat": 22.211172,
+        "baseAltM": 2.42
+      },
+      "threejs": {
+        "positionM": [
+          762.092,
+          2.42,
+          -329.099
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -762.092,
+          2.42,
+          -329.099
+        ],
+        "worldEnuPositionM": [
+          762.092,
+          2.42,
+          329.099
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          32909.87,
+          76209.15,
+          242.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-544053891",
+      "name": "海天居 (第五座) Villa de Mer (Block V)",
+      "nameEn": "Fátima Parish 147m High-Rise (544053891)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-544053891.glb",
+      "wgs84": {
+        "lon": 113.558224,
+        "lat": 22.211418,
+        "baseAltM": 2.61
+      },
+      "threejs": {
+        "positionM": [
+          693.317,
+          2.61,
+          -356.339
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -693.317,
+          2.61,
+          -356.339
+        ],
+        "worldEnuPositionM": [
+          693.317,
+          2.61,
+          356.339
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          35633.91,
+          69331.67,
+          261.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-544053895",
+      "name": "海天居 (第四座) Block IV",
+      "nameEn": "Fátima Parish 147m High-Rise (544053895)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-544053895.glb",
+      "wgs84": {
+        "lon": 113.558616,
+        "lat": 22.2108,
+        "baseAltM": 2.7
+      },
+      "threejs": {
+        "positionM": [
+          733.736,
+          2.7,
+          -287.906
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -733.736,
+          2.7,
+          -287.906
+        ],
+        "worldEnuPositionM": [
+          733.736,
+          2.7,
+          287.906
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          28790.6,
+          73373.61,
+          270.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-544053892",
+      "name": "海天居 (第三座) Villa de Mer (Block III)",
+      "nameEn": "Fátima Parish 147m High-Rise (544053892)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-544053892.glb",
+      "wgs84": {
+        "lon": 113.558489,
+        "lat": 22.211716,
+        "baseAltM": 2.47
+      },
+      "threejs": {
+        "positionM": [
+          720.641,
+          2.47,
+          -389.338
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -720.641,
+          2.47,
+          -389.338
+        ],
+        "worldEnuPositionM": [
+          720.641,
+          2.47,
+          389.338
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          38933.75,
+          72064.1,
+          247.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-544053893",
+      "name": "海天居 (第一座) Villa de Mer (Block I)",
+      "nameEn": "Fátima Parish 147m High-Rise (544053893)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-544053893.glb",
+      "wgs84": {
+        "lon": 113.558779,
+        "lat": 22.211968,
+        "baseAltM": 2.34
+      },
+      "threejs": {
+        "positionM": [
+          750.543,
+          2.34,
+          -417.242
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -750.543,
+          2.34,
+          -417.242
+        ],
+        "worldEnuPositionM": [
+          750.543,
+          2.34,
+          417.242
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          41724.22,
+          75054.31,
+          234.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-821894241",
+      "name": "君悅灣 (5座)",
+      "nameEn": "Fátima Parish 144m High-Rise (821894241)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-821894241.glb",
+      "wgs84": {
+        "lon": 113.557784,
+        "lat": 22.211784,
+        "baseAltM": 2.64
+      },
+      "threejs": {
+        "positionM": [
+          647.948,
+          2.64,
+          -396.867
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -647.948,
+          2.64,
+          -396.867
+        ],
+        "worldEnuPositionM": [
+          647.948,
+          2.64,
+          396.867
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          39686.74,
+          64794.79,
+          264.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-622819154",
+      "name": "海名居 第3座 Block 3",
+      "nameEn": "Fátima Parish 130m High-Rise (622819154)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-622819154.glb",
+      "wgs84": {
+        "lon": 113.55819,
+        "lat": 22.210283,
+        "baseAltM": 3.59
+      },
+      "threejs": {
+        "positionM": [
+          689.811,
+          3.59,
+          -230.657
+        ],
+        "rotationYDeg": -132.18,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -689.811,
+          3.59,
+          -230.657
+        ],
+        "worldEnuPositionM": [
+          689.811,
+          3.59,
+          230.657
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          132.18,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          23065.7,
+          68981.09,
+          359.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          132.18,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-622819159",
+      "name": "海名居 第5座 Block 5",
+      "nameEn": "Fátima Parish 130m High-Rise (622819159)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-622819159.glb",
+      "wgs84": {
+        "lon": 113.557628,
+        "lat": 22.210739,
+        "baseAltM": 3.7
+      },
+      "threejs": {
+        "positionM": [
+          631.863,
+          3.7,
+          -281.151
+        ],
+        "rotationYDeg": -132.17,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -631.863,
+          3.7,
+          -281.151
+        ],
+        "worldEnuPositionM": [
+          631.863,
+          3.7,
+          281.151
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          132.17,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          28115.13,
+          63186.27,
+          370.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          132.17,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-622819152",
+      "name": "海名居 第2座 Block 2",
+      "nameEn": "Fátima Parish 130m High-Rise (622819152)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-622819152.glb",
+      "wgs84": {
+        "lon": 113.557966,
+        "lat": 22.209992,
+        "baseAltM": 4.63
+      },
+      "threejs": {
+        "positionM": [
+          666.714,
+          4.63,
+          -198.434
+        ],
+        "rotationYDeg": -42.12,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -666.714,
+          4.63,
+          -198.434
+        ],
+        "worldEnuPositionM": [
+          666.714,
+          4.63,
+          198.434
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          42.12,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          19843.37,
+          66671.41,
+          463.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          42.12,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-622819157",
+      "name": "海名居 第4座 Block 4",
+      "nameEn": "Fátima Parish 130m High-Rise (622819157)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-622819157.glb",
+      "wgs84": {
+        "lon": 113.557941,
+        "lat": 22.210544,
+        "baseAltM": 3.54
+      },
+      "threejs": {
+        "positionM": [
+          664.136,
+          3.54,
+          -259.558
+        ],
+        "rotationYDeg": -132.11,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -664.136,
+          3.54,
+          -259.558
+        ],
+        "worldEnuPositionM": [
+          664.136,
+          3.54,
+          259.558
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          132.11,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          25955.83,
+          66413.63,
+          354.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          132.11,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1238790006",
+      "name": "合富188(第二座)",
+      "nameEn": "Fátima Parish 129m High-Rise (1238790006)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1238790006.glb",
+      "wgs84": {
+        "lon": 113.552093,
+        "lat": 22.206402,
+        "baseAltM": 26.14
+      },
+      "threejs": {
+        "positionM": [
+          61.145,
+          26.14,
+          199.098
+        ],
+        "rotationYDeg": 134.42,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -61.145,
+          26.14,
+          199.098
+        ],
+        "worldEnuPositionM": [
+          61.145,
+          26.14,
+          -199.098
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -134.42,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -19909.81,
+          6114.47,
+          2614.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -134.42,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-622819149",
+      "name": "海名居 第1座 Block 1",
+      "nameEn": "Fátima Parish 127m High-Rise (622819149)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-622819149.glb",
+      "wgs84": {
+        "lon": 113.557679,
+        "lat": 22.209748,
+        "baseAltM": 6.39
+      },
+      "threejs": {
+        "positionM": [
+          637.121,
+          6.39,
+          -171.415
+        ],
+        "rotationYDeg": -132.17,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -637.121,
+          6.39,
+          -171.415
+        ],
+        "worldEnuPositionM": [
+          637.121,
+          6.39,
+          171.415
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          132.17,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          17141.48,
+          63712.13,
+          639.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          132.17,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1238790007",
+      "name": "合富188(第一座)",
+      "nameEn": "Fátima Parish 118m High-Rise (1238790007)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1238790007.glb",
+      "wgs84": {
+        "lon": 113.552368,
+        "lat": 22.206404,
+        "baseAltM": 28.41
+      },
+      "threejs": {
+        "positionM": [
+          89.5,
+          28.41,
+          198.877
+        ],
+        "rotationYDeg": -45.16,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -89.5,
+          28.41,
+          198.877
+        ],
+        "worldEnuPositionM": [
+          89.5,
+          28.41,
+          -198.877
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          45.16,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -19887.66,
+          8950.01,
+          2841.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          45.16,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-18182569",
+      "name": "政府長者公寓 Residencia do Governo para Idosos",
+      "nameEn": "Fátima Parish 117m High-Rise (18182569)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-18182569.glb",
+      "wgs84": {
+        "lon": 113.557842,
+        "lat": 22.20873,
+        "baseAltM": 7.66
+      },
+      "threejs": {
+        "positionM": [
+          653.928,
+          7.66,
+          -58.689
+        ],
+        "rotationYDeg": -132.68,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -653.928,
+          7.66,
+          -58.689
+        ],
+        "worldEnuPositionM": [
+          653.928,
+          7.66,
+          58.689
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          132.68,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          5868.85,
+          65392.84,
+          766.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          132.68,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-206823922",
+      "name": "御景灣 (第四座) The Bayview (Block IV)",
+      "nameEn": "The Bayview (Block IV)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-206823922.glb",
+      "wgs84": {
+        "lon": 113.558773,
+        "lat": 22.206402,
+        "baseAltM": 8.79
+      },
+      "threejs": {
+        "positionM": [
+          749.924,
+          8.79,
+          199.098
+        ],
+        "rotationYDeg": -132.13,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -749.924,
+          8.79,
+          199.098
+        ],
+        "worldEnuPositionM": [
+          749.924,
+          8.79,
+          -199.098
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          132.13,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -19909.81,
+          74992.45,
+          879.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          132.13,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-320028410",
+      "name": "御景灣 (第三座) The Bayview (Block III)",
+      "nameEn": "The Bayview (Block III)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-320028410.glb",
+      "wgs84": {
+        "lon": 113.559146,
+        "lat": 22.206099,
+        "baseAltM": 9.08
+      },
+      "threejs": {
+        "positionM": [
+          788.385,
+          9.08,
+          232.65
+        ],
+        "rotationYDeg": 48.11,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -788.385,
+          9.08,
+          232.65
+        ],
+        "worldEnuPositionM": [
+          788.385,
+          9.08,
+          -232.65
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -48.11,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -23265.02,
+          78838.48,
+          908.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -48.11,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-320028414",
+      "name": "御景灣 (第五座) The Bayview (Block V)",
+      "nameEn": "The Bayview (Block V)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-320028414.glb",
+      "wgs84": {
+        "lon": 113.557916,
+        "lat": 22.207107,
+        "baseAltM": 12.49
+      },
+      "threejs": {
+        "positionM": [
+          661.559,
+          12.49,
+          121.031
+        ],
+        "rotationYDeg": -132.63,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -661.559,
+          12.49,
+          121.031
+        ],
+        "worldEnuPositionM": [
+          661.559,
+          12.49,
+          -121.031
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          132.63,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -12103.13,
+          66155.86,
+          1249.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          132.63,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-320028413",
+      "name": "御景灣 (第二座) The Bayview (Block II)",
+      "nameEn": "The Bayview (Block II)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-320028413.glb",
+      "wgs84": {
+        "lon": 113.55786,
+        "lat": 22.206113,
+        "baseAltM": 11.37
+      },
+      "threejs": {
+        "positionM": [
+          655.784,
+          11.37,
+          231.1
+        ],
+        "rotationYDeg": -134.73,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -655.784,
+          11.37,
+          231.1
+        ],
+        "worldEnuPositionM": [
+          655.784,
+          11.37,
+          -231.1
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          134.73,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -23109.99,
+          65578.44,
+          1137.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          134.73,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-320028406",
+      "name": "御景灣 (第一座) The Bayview (Block I)",
+      "nameEn": "The Bayview (Block I)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-320028406.glb",
+      "wgs84": {
+        "lon": 113.557343,
+        "lat": 22.206524,
+        "baseAltM": 12.46
+      },
+      "threejs": {
+        "positionM": [
+          602.476,
+          12.46,
+          185.589
+        ],
+        "rotationYDeg": -131.96,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -602.476,
+          12.46,
+          185.589
+        ],
+        "worldEnuPositionM": [
+          602.476,
+          12.46,
+          -185.589
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          131.96,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -18558.86,
+          60247.61,
+          1246.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          131.96,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-668949330",
+      "name": "青洲坊大廈第三座 Edifício do Bairro da Ilha Verde (Bloco III)",
+      "nameEn": "Fátima Parish 110m High-Rise (668949330)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-668949330.glb",
+      "wgs84": {
+        "lon": 113.543632,
+        "lat": 22.211611,
+        "baseAltM": 5.43
+      },
+      "threejs": {
+        "positionM": [
+          -811.275,
+          5.43,
+          -377.711
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          811.275,
+          5.43,
+          -377.711
+        ],
+        "worldEnuPositionM": [
+          -811.275,
+          5.43,
+          377.711
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          37771.05,
+          -81127.54,
+          543.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-668950079",
+      "name": "青洲坊大廈第四座 Edifício do Bairro da Ilha Verde (Bloco IV)",
+      "nameEn": "Fátima Parish 110m High-Rise (668950079)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-668950079.glb",
+      "wgs84": {
+        "lon": 113.542395,
+        "lat": 22.211773,
+        "baseAltM": 3.33
+      },
+      "threejs": {
+        "positionM": [
+          -938.823,
+          3.33,
+          -395.649
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          938.823,
+          3.33,
+          -395.649
+        ],
+        "worldEnuPositionM": [
+          -938.823,
+          3.33,
+          395.649
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          39564.93,
+          -93882.34,
+          333.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-668949326",
+      "name": "青洲坊大廈第二座 Edifício do Bairro da Ilha Verde (Bloco II)",
+      "nameEn": "Fátima Parish 110m High-Rise (668949326)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-668949326.glb",
+      "wgs84": {
+        "lon": 113.54356,
+        "lat": 22.212085,
+        "baseAltM": 4.33
+      },
+      "threejs": {
+        "positionM": [
+          -818.699,
+          4.33,
+          -430.198
+        ],
+        "rotationYDeg": 6.72,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          818.699,
+          4.33,
+          -430.198
+        ],
+        "worldEnuPositionM": [
+          -818.699,
+          4.33,
+          430.198
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -6.72,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          43019.8,
+          -81869.93,
+          433.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -6.72,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-668949337",
+      "name": "青洲坊大廈第五座 Edifício do Bairro da Ilha Verde (Bloco V)",
+      "nameEn": "Fátima Parish 110m High-Rise (668949337)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-668949337.glb",
+      "wgs84": {
+        "lon": 113.542585,
+        "lat": 22.212158,
+        "baseAltM": 3.04
+      },
+      "threejs": {
+        "positionM": [
+          -919.232,
+          3.04,
+          -438.282
+        ],
+        "rotationYDeg": 9.25,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          919.232,
+          3.04,
+          -438.282
+        ],
+        "worldEnuPositionM": [
+          -919.232,
+          3.04,
+          438.282
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -9.25,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          43828.15,
+          -91923.23,
+          304.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -9.25,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-668949333",
+      "name": "青洲坊大廈第一座 Edifício do Bairro da Ilha Verde (Bloco I)",
+      "nameEn": "Fátima Parish 110m High-Rise (668949333)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-668949333.glb",
+      "wgs84": {
+        "lon": 113.543068,
+        "lat": 22.211918,
+        "baseAltM": 3.75
+      },
+      "threejs": {
+        "positionM": [
+          -869.43,
+          3.75,
+          -411.706
+        ],
+        "rotationYDeg": 163.5,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          869.43,
+          3.75,
+          -411.706
+        ],
+        "worldEnuPositionM": [
+          -869.43,
+          3.75,
+          411.706
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -163.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          41170.56,
+          -86942.98,
+          375.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -163.5,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1365465810",
+      "name": "東城大廈(第四座) Edifício Tong Seng (Bloco IV)",
+      "nameEn": "Fátima Parish 107m High-Rise (1365465810)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1365465810.glb",
+      "wgs84": {
+        "lon": 113.565391,
+        "lat": 22.204941,
+        "baseAltM": 2.52
+      },
+      "threejs": {
+        "positionM": [
+          1432.311,
+          2.52,
+          360.879
+        ],
+        "rotationYDeg": 16.26,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1432.311,
+          2.52,
+          360.879
+        ],
+        "worldEnuPositionM": [
+          1432.311,
+          2.52,
+          -360.879
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -16.26,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -36087.91,
+          143231.14,
+          252.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -16.26,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1365465811",
+      "name": "東城大廈(第一座) Edifício Tong Seng (Bloco I)",
+      "nameEn": "Fátima Parish 107m High-Rise (1365465811)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1365465811.glb",
+      "wgs84": {
+        "lon": 113.565107,
+        "lat": 22.205356,
+        "baseAltM": 2.52
+      },
+      "threejs": {
+        "positionM": [
+          1403.028,
+          2.52,
+          314.925
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1403.028,
+          2.52,
+          314.925
+        ],
+        "worldEnuPositionM": [
+          1403.028,
+          2.52,
+          -314.925
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -31492.49,
+          140302.8,
+          252.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1365465813",
+      "name": "東城大廈(第三座) Edifício Tong Seng (Bloco III)",
+      "nameEn": "Fátima Parish 107m High-Rise (1365465813)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1365465813.glb",
+      "wgs84": {
+        "lon": 113.565917,
+        "lat": 22.205071,
+        "baseAltM": 2.52
+      },
+      "threejs": {
+        "positionM": [
+          1486.548,
+          2.52,
+          346.484
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1486.548,
+          2.52,
+          346.484
+        ],
+        "worldEnuPositionM": [
+          1486.548,
+          2.52,
+          -346.484
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -34648.38,
+          148654.77,
+          252.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1365465812",
+      "name": "東城大廈(第二座) Edifício Tong Seng (Bloco II)",
+      "nameEn": "Fátima Parish 107m High-Rise (1365465812)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1365465812.glb",
+      "wgs84": {
+        "lon": 113.565649,
+        "lat": 22.205425,
+        "baseAltM": 2.52
+      },
+      "threejs": {
+        "positionM": [
+          1458.914,
+          2.52,
+          307.284
+        ],
+        "rotationYDeg": -72.86,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1458.914,
+          2.52,
+          307.284
+        ],
+        "worldEnuPositionM": [
+          1458.914,
+          2.52,
+          -307.284
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          72.86,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -30728.43,
+          145891.4,
+          252.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          72.86,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-4356414882",
+      "name": "青葱大廈 Edifício Cheng Chong",
+      "nameEn": "Fátima Parish 106m High-Rise (4356414882)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-4356414882.glb",
+      "wgs84": {
+        "lon": 113.54118,
+        "lat": 22.212182,
+        "baseAltM": 2.63
+      },
+      "threejs": {
+        "positionM": [
+          -1064.103,
+          2.63,
+          -440.939
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1064.103,
+          2.63,
+          -440.939
+        ],
+        "worldEnuPositionM": [
+          -1064.103,
+          2.63,
+          440.939
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          44093.91,
+          -106410.29,
+          263.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-4356414881",
+      "name": "青葱大廈 Edifício Cheng Chong",
+      "nameEn": "Fátima Parish 106m High-Rise (4356414881)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-4356414881.glb",
+      "wgs84": {
+        "lon": 113.541585,
+        "lat": 22.212165,
+        "baseAltM": 2.67
+      },
+      "threejs": {
+        "positionM": [
+          -1022.343,
+          2.67,
+          -439.057
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1022.343,
+          2.67,
+          -439.057
+        ],
+        "worldEnuPositionM": [
+          -1022.343,
+          2.67,
+          439.057
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          43905.67,
+          -102234.31,
+          267.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-231209358",
+      "name": "青洲社屋 - 青松樓 Edifício Cheng Chong",
+      "nameEn": "Fátima Parish 106m High-Rise (231209358)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-231209358.glb",
+      "wgs84": {
+        "lon": 113.538575,
+        "lat": 22.212631,
+        "baseAltM": 5.5
+      },
+      "threejs": {
+        "positionM": [
+          -1332.706,
+          5.5,
+          -490.658
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1332.706,
+          5.5,
+          -490.658
+        ],
+        "worldEnuPositionM": [
+          -1332.706,
+          5.5,
+          490.658
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          49065.83,
+          -133270.64,
+          550.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-335249727",
+      "name": "新益花園(第四座)",
+      "nameEn": "Fátima Parish 106m High-Rise (335249727)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-335249727.glb",
+      "wgs84": {
+        "lon": 113.550393,
+        "lat": 22.205934,
+        "baseAltM": 20.57
+      },
+      "threejs": {
+        "positionM": [
+          -114.144,
+          20.57,
+          250.921
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          114.144,
+          20.57,
+          250.921
+        ],
+        "worldEnuPositionM": [
+          -114.144,
+          20.57,
+          -250.921
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -25092.12,
+          -11414.36,
+          2057.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1450663884",
+      "name": "東民大廈(第四座) Edifício Tong Man Bloco 4",
+      "nameEn": "Fátima Parish 105m High-Rise (1450663884)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1450663884.glb",
+      "wgs84": {
+        "lon": 113.564121,
+        "lat": 22.206042,
+        "baseAltM": 2.42
+      },
+      "threejs": {
+        "positionM": [
+          1301.361,
+          2.42,
+          238.962
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1301.361,
+          2.42,
+          238.962
+        ],
+        "worldEnuPositionM": [
+          1301.361,
+          2.42,
+          -238.962
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -23896.2,
+          130136.08,
+          242.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1450663883",
+      "name": "東民大廈(第三座) Edifício Tong Man Bloco 3",
+      "nameEn": "Fátima Parish 105m High-Rise (1450663883)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1450663883.glb",
+      "wgs84": {
+        "lon": 113.564042,
+        "lat": 22.206366,
+        "baseAltM": 2.42
+      },
+      "threejs": {
+        "positionM": [
+          1293.215,
+          2.42,
+          203.084
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1293.215,
+          2.42,
+          203.084
+        ],
+        "worldEnuPositionM": [
+          1293.215,
+          2.42,
+          -203.084
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -20308.45,
+          129321.5,
+          242.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-231209205",
+      "name": "青翠樓 Edifício Cheng Choi",
+      "nameEn": "Fátima Parish 105m High-Rise (231209205)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-231209205.glb",
+      "wgs84": {
+        "lon": 113.537908,
+        "lat": 22.212484,
+        "baseAltM": 6.42
+      },
+      "threejs": {
+        "positionM": [
+          -1401.481,
+          6.42,
+          -474.381
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1401.481,
+          6.42,
+          -474.381
+        ],
+        "worldEnuPositionM": [
+          -1401.481,
+          6.42,
+          474.381
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          47438.05,
+          -140148.13,
+          642.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-784532953",
+      "name": "寶利閣 Edifício Pou Lei Kok",
+      "nameEn": "Fátima Parish 104m High-Rise (784532953)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-784532953.glb",
+      "wgs84": {
+        "lon": 113.552979,
+        "lat": 22.21421,
+        "baseAltM": 13.96
+      },
+      "threejs": {
+        "positionM": [
+          152.501,
+          13.96,
+          -665.506
+        ],
+        "rotationYDeg": -149.07,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -152.501,
+          13.96,
+          -665.506
+        ],
+        "worldEnuPositionM": [
+          152.501,
+          13.96,
+          665.506
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          149.07,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          66550.58,
+          15250.08,
+          1396.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          149.07,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1351607366",
+      "name": "東啟大廈 第1座 Edifício Tong Kai Bloco 1",
+      "nameEn": "Fátima Parish 102m High-Rise (1351607366)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1351607366.glb",
+      "wgs84": {
+        "lon": 113.566903,
+        "lat": 22.204652,
+        "baseAltM": 2.52
+      },
+      "threejs": {
+        "positionM": [
+          1588.215,
+          2.52,
+          392.881
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1588.215,
+          2.52,
+          392.881
+        ],
+        "worldEnuPositionM": [
+          1588.215,
+          2.52,
+          -392.881
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -39288.1,
+          158821.49,
+          252.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1351607367",
+      "name": "東啟大廈 第2座 Edifício Tong Kai Bloco 2",
+      "nameEn": "Fátima Parish 102m High-Rise (1351607367)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1351607367.glb",
+      "wgs84": {
+        "lon": 113.567237,
+        "lat": 22.204133,
+        "baseAltM": 2.52
+      },
+      "threejs": {
+        "positionM": [
+          1622.654,
+          2.52,
+          450.351
+        ],
+        "rotationYDeg": 88.3,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1622.654,
+          2.52,
+          450.351
+        ],
+        "worldEnuPositionM": [
+          1622.654,
+          2.52,
+          -450.351
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -88.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -45035.14,
+          162265.39,
+          252.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -88.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1193763832",
+      "name": "青怡大廈 (第I座) Edifício Cheng I (Bloco I)",
+      "nameEn": "Fátima Parish 102m High-Rise (1193763832)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1193763832.glb",
+      "wgs84": {
+        "lon": 113.543393,
+        "lat": 22.211088,
+        "baseAltM": 7.93
+      },
+      "threejs": {
+        "positionM": [
+          -835.919,
+          7.93,
+          -319.797
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          835.919,
+          7.93,
+          -319.797
+        ],
+        "worldEnuPositionM": [
+          -835.919,
+          7.93,
+          319.797
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          31979.71,
+          -83591.88,
+          793.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1193763831",
+      "name": "青怡大廈(第II座) Edifício Cheng I (Bloco II)",
+      "nameEn": "Fátima Parish 102m High-Rise (1193763831)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1193763831.glb",
+      "wgs84": {
+        "lon": 113.543877,
+        "lat": 22.211129,
+        "baseAltM": 9.56
+      },
+      "threejs": {
+        "positionM": [
+          -786.013,
+          9.56,
+          -324.337
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          786.013,
+          9.56,
+          -324.337
+        ],
+        "worldEnuPositionM": [
+          -786.013,
+          9.56,
+          324.337
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          32433.72,
+          -78601.32,
+          956.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-330769816",
+      "name": "望善樓 Edifício Mong Sin I",
+      "nameEn": "Fátima Parish 102m High-Rise (330769816)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-330769816.glb",
+      "wgs84": {
+        "lon": 113.552,
+        "lat": 22.206783,
+        "baseAltM": 23.38
+      },
+      "threejs": {
+        "positionM": [
+          51.555,
+          23.38,
+          156.909
+        ],
+        "rotationYDeg": -128.58,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -51.555,
+          23.38,
+          156.909
+        ],
+        "worldEnuPositionM": [
+          51.555,
+          23.38,
+          -156.909
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          128.58,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -15690.88,
+          5155.54,
+          2338.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          128.58,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-330769815",
+      "name": "望善樓II Edifício Mong Sin II",
+      "nameEn": "Fátima Parish 102m High-Rise (330769815)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-330769815.glb",
+      "wgs84": {
+        "lon": 113.551796,
+        "lat": 22.206556,
+        "baseAltM": 23.53
+      },
+      "threejs": {
+        "positionM": [
+          30.521,
+          23.53,
+          182.045
+        ],
+        "rotationYDeg": -128.66,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -30.521,
+          23.53,
+          182.045
+        ],
+        "worldEnuPositionM": [
+          30.521,
+          23.53,
+          -182.045
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          128.66,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -18204.52,
+          3052.08,
+          2353.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          128.66,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-230731011",
+      "name": "望賢樓 Edifício Mong In",
+      "nameEn": "Fátima Parish 101m High-Rise (230731011)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-230731011.glb",
+      "wgs84": {
+        "lon": 113.549804,
+        "lat": 22.205716,
+        "baseAltM": 20.89
+      },
+      "threejs": {
+        "positionM": [
+          -174.876,
+          20.89,
+          275.061
+        ],
+        "rotationYDeg": 141.78,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          174.876,
+          20.89,
+          275.061
+        ],
+        "worldEnuPositionM": [
+          -174.876,
+          20.89,
+          -275.061
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -141.78,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -27506.1,
+          -17487.58,
+          2089.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -141.78,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1394088685",
+      "name": "花地玛堂区101米超高层地标 (1394088685)",
+      "nameEn": "Fátima Parish 101m High-Rise (1394088685)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1394088685.glb",
+      "wgs84": {
+        "lon": 113.546222,
+        "lat": 22.210946,
+        "baseAltM": 13.17
+      },
+      "threejs": {
+        "positionM": [
+          -544.219,
+          13.17,
+          -304.073
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          544.219,
+          13.17,
+          -304.073
+        ],
+        "worldEnuPositionM": [
+          -544.219,
+          13.17,
+          304.073
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          30407.3,
+          -54421.85,
+          1317.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1351607364",
+      "name": "東創大廈 北座 Edifício Tong Chong Bloco Norte",
+      "nameEn": "Fátima Parish 101m High-Rise (1351607364)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1351607364.glb",
+      "wgs84": {
+        "lon": 113.566589,
+        "lat": 22.205688,
+        "baseAltM": 2.52
+      },
+      "threejs": {
+        "positionM": [
+          1555.838,
+          2.52,
+          278.161
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1555.838,
+          2.52,
+          278.161
+        ],
+        "worldEnuPositionM": [
+          1555.838,
+          2.52,
+          -278.161
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -27816.15,
+          155583.81,
+          252.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1351607365",
+      "name": "東創大廈 南座 Edifício Tong Chong Bloco Sul",
+      "nameEn": "Fátima Parish 101m High-Rise (1351607365)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1351607365.glb",
+      "wgs84": {
+        "lon": 113.566733,
+        "lat": 22.205252,
+        "baseAltM": 2.52
+      },
+      "threejs": {
+        "positionM": [
+          1570.686,
+          2.52,
+          326.441
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1570.686,
+          2.52,
+          326.441
+        ],
+        "worldEnuPositionM": [
+          1570.686,
+          2.52,
+          -326.441
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -32644.11,
+          157068.6,
+          252.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-880020463",
+      "name": "東方海岸第一座 Waterfront Duet (Bloco I)",
+      "nameEn": "Waterfront Duet (Bloco I)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-880020463.glb",
+      "wgs84": {
+        "lon": 113.53825,
+        "lat": 22.206466,
+        "baseAltM": 1.72
+      },
+      "threejs": {
+        "positionM": [
+          -1366.217,
+          1.72,
+          192.011
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1366.217,
+          1.72,
+          192.011
+        ],
+        "worldEnuPositionM": [
+          -1366.217,
+          1.72,
+          -192.011
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -19201.12,
+          -136621.74,
+          172.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-880020464",
+      "name": "東方海岸第二座 Waterfront Duet (Bloco II)",
+      "nameEn": "Waterfront Duet (Bloco II)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-880020464.glb",
+      "wgs84": {
+        "lon": 113.538398,
+        "lat": 22.206001,
+        "baseAltM": 1.61
+      },
+      "threejs": {
+        "positionM": [
+          -1350.957,
+          1.61,
+          243.502
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1350.957,
+          1.61,
+          243.502
+        ],
+        "worldEnuPositionM": [
+          -1350.957,
+          1.61,
+          -243.502
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -24350.2,
+          -135095.7,
+          161.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-330666094",
+      "name": "澳門日報大樓 Building of Macao Daily News",
+      "nameEn": "Building of Macao Daily News",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-330666094.glb",
+      "wgs84": {
+        "lon": 113.553531,
+        "lat": 22.205315,
+        "baseAltM": 19.08
+      },
+      "threejs": {
+        "positionM": [
+          209.418,
+          19.08,
+          319.465
+        ],
+        "rotationYDeg": 139.22,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -209.418,
+          19.08,
+          319.465
+        ],
+        "worldEnuPositionM": [
+          209.418,
+          19.08,
+          -319.465
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -139.22,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -31946.49,
+          20941.79,
+          1908.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -139.22,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1309653203",
+      "name": "花地玛堂区精品建筑 (1309653203)",
+      "nameEn": "Fátima Parish Urban Landmark (1309653203)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1309653203.glb",
+      "wgs84": {
+        "lon": 113.557553,
+        "lat": 22.204699,
+        "baseAltM": 24.87
+      },
+      "threejs": {
+        "positionM": [
+          624.129,
+          24.87,
+          387.677
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -624.129,
+          24.87,
+          387.677
+        ],
+        "worldEnuPositionM": [
+          624.129,
+          24.87,
+          -387.677
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -38767.65,
+          62412.94,
+          2487.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1388196782",
+      "name": "花地玛堂区精品建筑 (1388196782)",
+      "nameEn": "Fátima Parish Urban Landmark (1388196782)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1388196782.glb",
+      "wgs84": {
+        "lon": 113.540599,
+        "lat": 22.210791,
+        "baseAltM": 3.75
+      },
+      "threejs": {
+        "positionM": [
+          -1124.01,
+          3.75,
+          -286.909
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1124.01,
+          3.75,
+          -286.909
+        ],
+        "worldEnuPositionM": [
+          -1124.01,
+          3.75,
+          286.909
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          28690.94,
+          -112401.03,
+          375.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-831861888",
+      "name": "海景園(第二座) Edifício Jardim Hoi Keng",
+      "nameEn": "Fátima Parish Urban Landmark (831861888)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-831861888.glb",
+      "wgs84": {
+        "lon": 113.553504,
+        "lat": 22.213547,
+        "baseAltM": 11.92
+      },
+      "threejs": {
+        "positionM": [
+          206.634,
+          11.92,
+          -592.09
+        ],
+        "rotationYDeg": 21.35,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -206.634,
+          11.92,
+          -592.09
+        ],
+        "worldEnuPositionM": [
+          206.634,
+          11.92,
+          592.09
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -21.35,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          59208.98,
+          20663.39,
+          1192.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -21.35,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-693772798",
+      "name": "灣景園(第一座)",
+      "nameEn": "Fátima Parish Urban Landmark (693772798)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-693772798.glb",
+      "wgs84": {
+        "lon": 113.553837,
+        "lat": 22.212426,
+        "baseAltM": 18.71
+      },
+      "threejs": {
+        "positionM": [
+          240.97,
+          18.71,
+          -467.958
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -240.97,
+          18.71,
+          -467.958
+        ],
+        "worldEnuPositionM": [
+          240.97,
+          18.71,
+          467.958
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          46795.8,
+          24096.98,
+          1871.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-747363454",
+      "name": "綠洲(第三座) Green Island-Tower 3",
+      "nameEn": "Fátima Parish Urban Landmark (747363454)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-747363454.glb",
+      "wgs84": {
+        "lon": 113.5363,
+        "lat": 22.20878,
+        "baseAltM": 4.78
+      },
+      "threejs": {
+        "positionM": [
+          -1567.283,
+          4.78,
+          -64.225
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1567.283,
+          4.78,
+          -64.225
+        ],
+        "worldEnuPositionM": [
+          -1567.283,
+          4.78,
+          64.225
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          6422.52,
+          -156728.34,
+          478.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-747363453",
+      "name": "綠洲(第二座) Green Island-Tower 2",
+      "nameEn": "Fátima Parish Urban Landmark (747363453)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-747363453.glb",
+      "wgs84": {
+        "lon": 113.536121,
+        "lat": 22.20924,
+        "baseAltM": 5.26
+      },
+      "threejs": {
+        "positionM": [
+          -1585.74,
+          5.26,
+          -115.162
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1585.74,
+          5.26,
+          -115.162
+        ],
+        "worldEnuPositionM": [
+          -1585.74,
+          5.26,
+          115.162
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          11516.24,
+          -158574.02,
+          526.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-747363452",
+      "name": "綠洲(第一座) Green Island-Tower 1",
+      "nameEn": "Fátima Parish Urban Landmark (747363452)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-747363452.glb",
+      "wgs84": {
+        "lon": 113.535958,
+        "lat": 22.209667,
+        "baseAltM": 4.97
+      },
+      "threejs": {
+        "positionM": [
+          -1602.547,
+          4.97,
+          -162.445
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1602.547,
+          4.97,
+          -162.445
+        ],
+        "worldEnuPositionM": [
+          -1602.547,
+          4.97,
+          162.445
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          16244.54,
+          -160254.73,
+          497.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-335249724",
+      "name": "新益花園(第二座)",
+      "nameEn": "Fátima Parish Urban Landmark (335249724)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-335249724.glb",
+      "wgs84": {
+        "lon": 113.550127,
+        "lat": 22.206128,
+        "baseAltM": 21.1
+      },
+      "threejs": {
+        "positionM": [
+          -141.571,
+          21.1,
+          229.439
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          141.571,
+          21.1,
+          229.439
+        ],
+        "worldEnuPositionM": [
+          -141.571,
+          21.1,
+          -229.439
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -22943.89,
+          -14157.11,
+          2110.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1502367601",
+      "name": "東業大廈(第五座) Edifício Tong Ip (Bloco 5)",
+      "nameEn": "Fátima Parish Urban Landmark (1502367601)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1502367601.glb",
+      "wgs84": {
+        "lon": 113.566646,
+        "lat": 22.207524,
+        "baseAltM": 2.48
+      },
+      "threejs": {
+        "positionM": [
+          1561.715,
+          2.48,
+          74.856
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1561.715,
+          2.48,
+          74.856
+        ],
+        "worldEnuPositionM": [
+          1561.715,
+          2.48,
+          -74.856
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -7485.56,
+          156171.54,
+          248.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1502367602",
+      "name": "東業大廈(第四座) Edifício Tong Ip (Bloco 4)",
+      "nameEn": "Fátima Parish Urban Landmark (1502367602)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1502367602.glb",
+      "wgs84": {
+        "lon": 113.566434,
+        "lat": 22.207878,
+        "baseAltM": 2.47
+      },
+      "threejs": {
+        "positionM": [
+          1539.856,
+          2.47,
+          35.656
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1539.856,
+          2.47,
+          35.656
+        ],
+        "worldEnuPositionM": [
+          1539.856,
+          2.47,
+          -35.656
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -3565.61,
+          153985.59,
+          247.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1316564370",
+      "name": "花地玛堂区精品建筑 (1316564370)",
+      "nameEn": "Fátima Parish Urban Landmark (1316564370)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1316564370.glb",
+      "wgs84": {
+        "lon": 113.553716,
+        "lat": 22.203911,
+        "baseAltM": 30.82
+      },
+      "threejs": {
+        "positionM": [
+          228.493,
+          30.82,
+          474.934
+        ],
+        "rotationYDeg": -169.34,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -228.493,
+          30.82,
+          474.934
+        ],
+        "worldEnuPositionM": [
+          228.493,
+          30.82,
+          -474.934
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          169.34,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -47493.42,
+          22849.34,
+          3082.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          169.34,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1238800959",
+      "name": "花地玛堂区精品建筑 (1238800959)",
+      "nameEn": "Fátima Parish Urban Landmark (1238800959)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1238800959.glb",
+      "wgs84": {
+        "lon": 113.551564,
+        "lat": 22.206151,
+        "baseAltM": 22.61
+      },
+      "threejs": {
+        "positionM": [
+          6.599,
+          22.61,
+          226.892
+        ],
+        "rotationYDeg": 118.57,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -6.599,
+          22.61,
+          226.892
+        ],
+        "worldEnuPositionM": [
+          6.599,
+          22.61,
+          -226.892
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -118.57,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -22689.21,
+          659.91,
+          2261.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -118.57,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-622819164",
+      "name": "保利達花園(第三座) Bloco 3",
+      "nameEn": "Fátima Parish Urban Landmark (622819164)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-622819164.glb",
+      "wgs84": {
+        "lon": 113.557005,
+        "lat": 22.20903,
+        "baseAltM": 15.89
+      },
+      "threejs": {
+        "positionM": [
+          567.625,
+          15.89,
+          -91.908
+        ],
+        "rotationYDeg": -41.8,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -567.625,
+          15.89,
+          -91.908
+        ],
+        "worldEnuPositionM": [
+          567.625,
+          15.89,
+          91.908
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          41.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          9190.85,
+          56762.47,
+          1589.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          41.8,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-8847154",
+      "name": "港珠澳邊檢西廣場 Praça Oeste Fronteiriça de Hong Kong-Zhuhai-Macau",
+      "nameEn": "Fátima Parish Urban Landmark (8847154)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-8847154.glb",
+      "wgs84": {
+        "lon": 113.574787,
+        "lat": 22.201864,
+        "baseAltM": 2.52
+      },
+      "threejs": {
+        "positionM": [
+          2401.14,
+          2.52,
+          701.605
+        ],
+        "rotationYDeg": -89.7,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2401.14,
+          2.52,
+          701.605
+        ],
+        "worldEnuPositionM": [
+          2401.14,
+          2.52,
+          -701.605
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          89.7,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -70160.48,
+          240114.0,
+          252.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          89.7,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-8993475",
+      "name": "港珠澳大橋邊檢大樓東停車場 Auto-Silo Este do Posto Fronteiriço da Ponte Hong Kong-Zhuhai-Macau",
+      "nameEn": "East Car Park of the Hong Kong-Zhuhai-Macau Bridge Frontier Post",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-8993475.glb",
+      "wgs84": {
+        "lon": 113.578158,
+        "lat": 22.201734,
+        "baseAltM": 2.52
+      },
+      "threejs": {
+        "positionM": [
+          2748.726,
+          2.52,
+          716.0
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2748.726,
+          2.52,
+          716.0
+        ],
+        "worldEnuPositionM": [
+          2748.726,
+          2.52,
+          -716.0
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -71600.01,
+          274872.63,
+          252.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-8910917",
+      "name": "港珠澳大橋邊檢大樓西停車場 Auto-Silo Oeste do Posto Fronteirico da Ponte Hong Kong-Zhuhai-Macau",
+      "nameEn": "West Car Park of the Hong Kong-Zhuhai-Macau Bridge Frontier Post",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-8910917.glb",
+      "wgs84": {
+        "lon": 113.57295,
+        "lat": 22.201732,
+        "baseAltM": 2.4
+      },
+      "threejs": {
+        "positionM": [
+          2211.726,
+          2.4,
+          716.222
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2211.726,
+          2.4,
+          716.222
+        ],
+        "worldEnuPositionM": [
+          2211.726,
+          2.4,
+          -716.222
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -71622.16,
+          221172.56,
+          240.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-545592041",
+      "name": "珠澳旅检楼",
+      "nameEn": "Zhuhai-Macao Arrival and Departure Halls",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-545592041.glb",
+      "wgs84": {
+        "lon": 113.576227,
+        "lat": 22.204999,
+        "baseAltM": 2.52
+      },
+      "threejs": {
+        "positionM": [
+          2549.619,
+          2.52,
+          354.457
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2549.619,
+          2.52,
+          354.457
+        ],
+        "worldEnuPositionM": [
+          2549.619,
+          2.52,
+          -354.457
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -35445.66,
+          254961.95,
+          252.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-548115237",
+      "name": "港珠澳大橋澳門邊檢大樓 Edifício do Posto Fronteiriço da Ponte Hong Kong-Zhuhai-Macau",
+      "nameEn": "Fátima Parish Urban Landmark (548115237)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-548115237.glb",
+      "wgs84": {
+        "lon": 113.57617,
+        "lat": 22.201701,
+        "baseAltM": 2.52
+      },
+      "threejs": {
+        "positionM": [
+          2543.742,
+          2.52,
+          719.654
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2543.742,
+          2.52,
+          719.654
+        ],
+        "worldEnuPositionM": [
+          2543.742,
+          2.52,
+          -719.654
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -71965.43,
+          254374.22,
+          252.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-777897162",
+      "name": "明珠都匯 Pearl Metropolitan",
+      "nameEn": "Pearl Metropolitan",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-777897162.glb",
+      "wgs84": {
+        "lon": 113.560203,
+        "lat": 22.208933,
+        "baseAltM": 2.17
+      },
+      "threejs": {
+        "positionM": [
+          897.373,
+          2.17,
+          -81.167
+        ],
+        "rotationYDeg": 83.06,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -897.373,
+          2.17,
+          -81.167
+        ],
+        "worldEnuPositionM": [
+          897.373,
+          2.17,
+          81.167
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -83.06,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          8116.73,
+          89737.28,
+          217.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -83.06,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-836658032",
+      "name": "青茂口岸北联检大楼 青茂口岸北聯檢大樓 Edifício do Posto Fronteiriço Qingmao Norte",
+      "nameEn": "Fátima Parish Urban Landmark (836658032)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-836658032.glb",
+      "wgs84": {
+        "lon": 113.542663,
+        "lat": 22.215376,
+        "baseAltM": 8.09
+      },
+      "threejs": {
+        "positionM": [
+          -911.19,
+          8.09,
+          -794.621
+        ],
+        "rotationYDeg": 125.88,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          911.19,
+          8.09,
+          -794.621
+        ],
+        "worldEnuPositionM": [
+          -911.19,
+          8.09,
+          794.621
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -125.88,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          79462.06,
+          -91118.97,
+          809.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -125.88,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-330085143",
+      "name": "海濱花園 Edifício Jardim Hoi Pan",
+      "nameEn": "Fátima Parish Urban Landmark (330085143)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-330085143.glb",
+      "wgs84": {
+        "lon": 113.55482,
+        "lat": 22.207366,
+        "baseAltM": 28.69
+      },
+      "threejs": {
+        "positionM": [
+          342.328,
+          28.69,
+          92.351
+        ],
+        "rotationYDeg": -42.99,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -342.328,
+          28.69,
+          92.351
+        ],
+        "worldEnuPositionM": [
+          342.328,
+          28.69,
+          -92.351
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          42.99,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -9235.14,
+          34232.77,
+          2869.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          42.99,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-330085142",
+      "name": "東華新邨 Edifício Tong Wa",
+      "nameEn": "Fátima Parish Urban Landmark (330085142)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-330085142.glb",
+      "wgs84": {
+        "lon": 113.555906,
+        "lat": 22.206447,
+        "baseAltM": 23.38
+      },
+      "threejs": {
+        "positionM": [
+          454.306,
+          23.38,
+          194.115
+        ],
+        "rotationYDeg": 136.66,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -454.306,
+          23.38,
+          194.115
+        ],
+        "worldEnuPositionM": [
+          454.306,
+          23.38,
+          -194.115
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -136.66,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -19411.51,
+          45430.6,
+          2338.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -136.66,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-780230635",
+      "name": "東達大廈 Edifício Tong Tat",
+      "nameEn": "Fátima Parish Urban Landmark (780230635)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-780230635.glb",
+      "wgs84": {
+        "lon": 113.564087,
+        "lat": 22.209028,
+        "baseAltM": 2.45
+      },
+      "threejs": {
+        "positionM": [
+          1297.855,
+          2.45,
+          -91.687
+        ],
+        "rotationYDeg": 238.62,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1297.855,
+          2.45,
+          -91.687
+        ],
+        "worldEnuPositionM": [
+          1297.855,
+          2.45,
+          91.687
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -238.62,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          9168.7,
+          129785.5,
+          245.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -238.62,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-14628641",
+      "name": "建華大廈 Edifício Kin Wa",
+      "nameEn": "Fátima Parish Urban Landmark (14628641)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-14628641.glb",
+      "wgs84": {
+        "lon": 113.553809,
+        "lat": 22.208193,
+        "baseAltM": 24.2
+      },
+      "threejs": {
+        "positionM": [
+          238.083,
+          24.2,
+          0.775
+        ],
+        "rotationYDeg": -43.36,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -238.083,
+          24.2,
+          0.775
+        ],
+        "worldEnuPositionM": [
+          238.083,
+          24.2,
+          -0.775
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          43.36,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -77.51,
+          23808.27,
+          2420.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          43.36,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-548115235",
+      "name": "澳門來往珠海邊檢大樓 Sala de Inspecção de Passageiros Zhuhai-Macau",
+      "nameEn": "Zhuhai-Macao Passenger Inspection Hall",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-548115235.glb",
+      "wgs84": {
+        "lon": 113.576201,
+        "lat": 22.203396,
+        "baseAltM": 2.52
+      },
+      "threejs": {
+        "positionM": [
+          2546.939,
+          2.52,
+          531.962
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2546.939,
+          2.52,
+          531.962
+        ],
+        "worldEnuPositionM": [
+          2546.939,
+          2.52,
+          -531.962
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -53196.17,
+          254693.86,
+          252.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1018712905",
+      "name": "東榮大廈 Edifício Tong Weng",
+      "nameEn": "Fátima Parish Urban Landmark (1018712905)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1018712905.glb",
+      "wgs84": {
+        "lon": 113.562969,
+        "lat": 22.208734,
+        "baseAltM": 1.4
+      },
+      "threejs": {
+        "positionM": [
+          1182.577,
+          1.4,
+          -59.131
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1182.577,
+          1.4,
+          -59.131
+        ],
+        "worldEnuPositionM": [
+          1182.577,
+          1.4,
+          59.131
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          5913.15,
+          118257.72,
+          140.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-315140103",
+      "name": "青洲坊大廈 Edifício do Bairro da Ilha Verde",
+      "nameEn": "Fátima Parish Urban Landmark (315140103)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-315140103.glb",
+      "wgs84": {
+        "lon": 113.543031,
+        "lat": 22.211875,
+        "baseAltM": 3.77
+      },
+      "threejs": {
+        "positionM": [
+          -873.245,
+          3.77,
+          -406.944
+        ],
+        "rotationYDeg": -169.49,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          873.245,
+          3.77,
+          -406.944
+        ],
+        "worldEnuPositionM": [
+          -873.245,
+          3.77,
+          406.944
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          169.49,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          40694.41,
+          -87324.49,
+          377.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          169.49,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-14934127",
+      "name": "花地玛堂区精品建筑 (14934127)",
+      "nameEn": "Fátima Parish Urban Landmark (14934127)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-14934127.glb",
+      "wgs84": {
+        "lon": 113.55686,
+        "lat": 22.207416,
+        "baseAltM": 18.69
+      },
+      "threejs": {
+        "positionM": [
+          552.674,
+          18.69,
+          86.815
+        ],
+        "rotationYDeg": 137.04,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -552.674,
+          18.69,
+          86.815
+        ],
+        "worldEnuPositionM": [
+          552.674,
+          18.69,
+          -86.815
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -137.04,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -8681.47,
+          55267.36,
+          1869.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -137.04,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-1024757215",
+      "name": "花地玛堂区精品建筑 (1024757215)",
+      "nameEn": "Fátima Parish Urban Landmark (1024757215)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-1024757215.glb",
+      "wgs84": {
+        "lon": 113.549108,
+        "lat": 22.217622,
+        "baseAltM": 4.14
+      },
+      "threejs": {
+        "positionM": [
+          -246.641,
+          4.14,
+          -1043.327
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          246.641,
+          4.14,
+          -1043.327
+        ],
+        "worldEnuPositionM": [
+          -246.641,
+          4.14,
+          1043.327
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          104332.71,
+          -24664.09,
+          414.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-206824052",
+      "name": "污水處理站停車場 Auto-Silo da ETAR",
+      "nameEn": "Fátima Parish Urban Landmark (206824052)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-206824052.glb",
+      "wgs84": {
+        "lon": 113.558882,
+        "lat": 22.20768,
+        "baseAltM": 11.67
+      },
+      "threejs": {
+        "positionM": [
+          761.164,
+          11.67,
+          57.581
+        ],
+        "rotationYDeg": -136.81,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -761.164,
+          11.67,
+          57.581
+        ],
+        "worldEnuPositionM": [
+          761.164,
+          11.67,
+          -57.581
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          136.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -5758.12,
+          76116.35,
+          1167.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          136.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-330666091",
+      "name": "御景灣 The Bayview",
+      "nameEn": "The Bayview",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-330666091.glb",
+      "wgs84": {
+        "lon": 113.558064,
+        "lat": 22.206537,
+        "baseAltM": 10.18
+      },
+      "threejs": {
+        "positionM": [
+          676.819,
+          10.18,
+          184.149
+        ],
+        "rotationYDeg": -133.18,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -676.819,
+          10.18,
+          184.149
+        ],
+        "worldEnuPositionM": [
+          676.819,
+          10.18,
+          -184.149
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          133.18,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -18414.91,
+          67681.9,
+          1018.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          133.18,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-330085734",
+      "name": "海名居 La Baie du Noble",
+      "nameEn": "Fátima Parish Urban Landmark (330085734)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-330085734.glb",
+      "wgs84": {
+        "lon": 113.557654,
+        "lat": 22.210248,
+        "baseAltM": 4.76
+      },
+      "threejs": {
+        "positionM": [
+          634.544,
+          4.76,
+          -226.781
+        ],
+        "rotationYDeg": 137.87,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -634.544,
+          4.76,
+          -226.781
+        ],
+        "worldEnuPositionM": [
+          634.544,
+          4.76,
+          226.781
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -137.87,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          22678.13,
+          63454.35,
+          476.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -137.87,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-330085735",
+      "name": "海天居 Villa de Mer",
+      "nameEn": "Fátima Parish Urban Landmark (330085735)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-330085735.glb",
+      "wgs84": {
+        "lon": 113.558571,
+        "lat": 22.211356,
+        "baseAltM": 2.5
+      },
+      "threejs": {
+        "positionM": [
+          729.096,
+          2.5,
+          -349.474
+        ],
+        "rotationYDeg": -43.01,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -729.096,
+          2.5,
+          -349.474
+        ],
+        "worldEnuPositionM": [
+          729.096,
+          2.5,
+          349.474
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          43.01,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          34947.36,
+          72909.61,
+          250.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          43.01,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-435643371",
+      "name": "寰宇天下 La Cité",
+      "nameEn": "Fátima Parish Urban Landmark (435643371)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-435643371.glb",
+      "wgs84": {
+        "lon": 113.55657,
+        "lat": 22.211174,
+        "baseAltM": 5.03
+      },
+      "threejs": {
+        "positionM": [
+          522.771,
+          5.03,
+          -329.32
+        ],
+        "rotationYDeg": -43.49,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -522.771,
+          5.03,
+          -329.32
+        ],
+        "worldEnuPositionM": [
+          522.771,
+          5.03,
+          329.32
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          43.49,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          32932.02,
+          52277.15,
+          503.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          43.49,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-402305299",
+      "name": "海上居 La Marina",
+      "nameEn": "Fátima Parish Urban Landmark (402305299)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-402305299.glb",
+      "wgs84": {
+        "lon": 113.555826,
+        "lat": 22.212857,
+        "baseAltM": 3.24
+      },
+      "threejs": {
+        "positionM": [
+          446.057,
+          3.24,
+          -515.684
+        ],
+        "rotationYDeg": 19.01,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -446.057,
+          3.24,
+          -515.684
+        ],
+        "worldEnuPositionM": [
+          446.057,
+          3.24,
+          515.684
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -19.01,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          51568.4,
+          44605.71,
+          324.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -19.01,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-330085730",
+      "name": "裕華大廈 Edifício U Wa",
+      "nameEn": "Fátima Parish Urban Landmark (330085730)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-330085730.glb",
+      "wgs84": {
+        "lon": 113.554753,
+        "lat": 22.209178,
+        "baseAltM": 22.48
+      },
+      "threejs": {
+        "positionM": [
+          335.419,
+          22.48,
+          -108.297
+        ],
+        "rotationYDeg": 137.16,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -335.419,
+          22.48,
+          -108.297
+        ],
+        "worldEnuPositionM": [
+          335.419,
+          22.48,
+          108.297
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -137.16,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          10829.7,
+          33541.93,
+          2248.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -137.16,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nossa-senhora-de-fatima-lm-330085731",
+      "name": "金海山花園 Edifício Kam Hoi San",
+      "nameEn": "Fátima Parish Urban Landmark (330085731)",
+      "file": "landmarks/nossa-senhora-de-fatima-lm-330085731.glb",
+      "wgs84": {
+        "lon": 113.555747,
+        "lat": 22.208355,
+        "baseAltM": 28.57
+      },
+      "threejs": {
+        "positionM": [
+          437.911,
+          28.57,
+          -17.164
+        ],
+        "rotationYDeg": 134.82,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -437.911,
+          28.57,
+          -17.164
+        ],
+        "worldEnuPositionM": [
+          437.911,
+          28.57,
+          17.164
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -134.82,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1716.36,
+          43791.14,
+          2857.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -134.82,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}
