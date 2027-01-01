@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820003-guia-lighthouse",
   "slug": "guia-lighthouse",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/sao-lazaro",
   "adcode": "820003",
   "name": "东望洋炮台、灯塔及圣母雪地殿圣堂",
@@ -49,7 +50,9 @@
       "https://www.openstreetmap.org/way/230576208",
       "https://commons.wikimedia.org/wiki/Category:Guia_Lighthouse"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "东望洋炮台、灯塔及圣母雪地殿圣堂 — Architectural & Footprint Verification (way/230576208)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Guia_Lighthouse",

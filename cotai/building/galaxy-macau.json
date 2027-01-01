@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820007-galaxy-macau",
   "slug": "galaxy-macau",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/macau/macau/cotai",
   "adcode": "820007",
   "name": "澳门银河综合度假城",
@@ -48,7 +49,9 @@
       "https://www.openstreetmap.org/way/378848867",
       "https://commons.wikimedia.org/wiki/Category:Galaxy_Macau"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "澳门银河综合度假城 — Architectural & Footprint Verification (way/378848867)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Galaxy_Macau",

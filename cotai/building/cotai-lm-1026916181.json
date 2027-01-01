@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820007-cotai-lm-1026916181",
   "slug": "cotai-lm-1026916181",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/cotai",
   "adcode": "820007",
-  "name": "路氹城精品建筑 (1026916181)",
-  "nameEn": "Cotai Strip Urban Landmark (1026916181)",
-  "category": "cylindrical_tower",
+  "name": "cotai 建筑 (1026916181)",
+  "nameEn": "Building 1026916181",
+  "category": "masonry_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.579117,
-    "lat": 22.15111,
+    "lon": 113.5791167,
+    "lat": 22.1511097,
     "baseAltM": 2.49,
     "yawDeg": 90.0,
     "cutoutRadiusM": 0.0,
@@ -20,19 +21,18 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "路氹城精品建筑 (1026916181)",
-    "officialNameEn": "Cotai Strip Urban Landmark (1026916181)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 25.6,
+    "officialName": "cotai 建筑 (1026916181)",
+    "officialNameEn": "Building 1026916181",
+    "architect": "未核实",
     "architecturalHeightM": 27.0,
-    "floors": 7,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "Retained previous compiler estimate; no mapped reliable architectural height.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "360° 外向法线校验圆柱渐收玻璃幕墙摩天楼（直径 134.0m × 高 27.0m，绝无单侧背向剔除空洞）",
-      "环形商业裙房 + 多道金属避难层环箍 + 折面玻璃塔冠与夜景环形光晕"
+      "OSM way/1026916181 mapped exterior outline and any courtyard holes retained; height 27.00m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 8/8). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,57 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/1026916181",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-      "https://www.skyscrapercenter.com/city/macau"
+      "https://www.openstreetmap.org/way/1026916181"
     ],
-    "photoReferences": [
-      {
-        "title": "路氹城精品建筑 (1026916181) — Architectural & Footprint Verification (way/1026916181)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-        "sourceUrl": "https://www.openstreetmap.org/way/1026916181",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 路氹城精品建筑 (1026916181) at (113.57912°E, 22.15111°N), height 27.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "路氹城精品建筑 (1026916181) — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 路氹城精品建筑 (1026916181).",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/cotai-lm-1026916181.glb",
     "regionPath": "asia/china/macau/macau/cotai/landmarks/cotai-lm-1026916181.glb",
-    "sha256": "9869c04d947511872df27382a4b4a5152f170bc78c3e33a0d979d100b37aa68b",
-    "bytes": 79328,
-    "vertices": 1328,
-    "triangles": 1832,
-    "primitives": 10,
+    "sha256": "d22a038b2889c1b1e8b061d87b7a0e4f1189066a39f6f05d755c6fd24c1b7ebf",
+    "bytes": 33364,
+    "vertices": 684,
+    "triangles": 340,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_charcoal",
+      "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
-      "mat_steel_structural_dark",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary"
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Macau SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (cylindrical_tower OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; masonry_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:21:16Z"
+    "verifiedAt": "2027-01-01T01:51:38Z"
   }
 }

@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820002-santo-antonio-lm-306158822",
   "slug": "santo-antonio-lm-306158822",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/santo-antonio",
   "adcode": "820002",
   "name": "海擎天 第三座 The Praia T3",
-  "nameEn": "Santo António 176m High-Rise (306158822)",
+  "nameEn": "Building 306158822",
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.540852,
-    "lat": 22.20598,
+    "lon": 113.5408515,
+    "lat": 22.2059797,
     "baseAltM": 7.64,
     "yawDeg": 90.0,
     "cutoutRadiusM": 0.0,
@@ -21,18 +22,17 @@
   },
   "architecturalAudit": {
     "officialName": "海擎天 第三座 The Praia T3",
-    "officialNameEn": "Santo António 176m High-Rise (306158822)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 166.7,
+    "officialNameEn": "Building 306158822",
+    "architect": "未核实",
     "architecturalHeightM": 175.5,
-    "floors": 45,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "The mapped OSM height tag; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "现代高层阳台住宅塔楼（高 175.5m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
-      "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+      "OSM way/306158822 mapped exterior outline and any courtyard holes retained; height 175.50m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 9/54). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,58 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/306158822",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-      "https://www.skyscrapercenter.com/city/macau"
+      "https://www.openstreetmap.org/way/306158822"
     ],
-    "photoReferences": [
-      {
-        "title": "海擎天 第三座 The Praia T3 — Architectural & Footprint Verification (way/306158822)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-        "sourceUrl": "https://www.openstreetmap.org/way/306158822",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 海擎天 第三座 The Praia T3 at (113.54085°E, 22.20598°N), height 175.5m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "海擎天 第三座 The Praia T3 — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 海擎天 第三座 The Praia T3.",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/santo-antonio-lm-306158822.glb",
     "regionPath": "asia/china/macau/macau/santo-antonio/landmarks/santo-antonio-lm-306158822.glb",
-    "sha256": "f57ec335bd1665a94846da407df4840c3bd17bc4efccc5a7acdcc432b1417b46",
-    "bytes": 43232,
-    "vertices": 662,
-    "triangles": 418,
-    "primitives": 11,
+    "sha256": "91a65a1eafa82b99ef102e0371133c052e74bf645d059abde650f2e751506f5e",
+    "bytes": 67496,
+    "vertices": 1584,
+    "triangles": 780,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_facade_residential_balcony",
-      "mat_glass_curtain_sky",
       "mat_metal_anodized_silver",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Macau SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; residential_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:21:16Z"
+    "verifiedAt": "2027-01-01T01:51:41Z"
   }
 }

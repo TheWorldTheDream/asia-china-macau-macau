@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820001-nossa-senhora-de-fatima-lm-1351607364",
   "slug": "nossa-senhora-de-fatima-lm-1351607364",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/nossa-senhora-de-fatima",
   "adcode": "820001",
   "name": "東創大廈 北座 Edifício Tong Chong Bloco Norte",
-  "nameEn": "Fátima Parish 101m High-Rise (1351607364)",
+  "nameEn": "Building 1351607364",
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.566589,
-    "lat": 22.205688,
+    "lon": 113.5665889,
+    "lat": 22.2056883,
     "baseAltM": 2.52,
     "yawDeg": 0.0,
     "cutoutRadiusM": 0.0,
@@ -21,18 +22,17 @@
   },
   "architecturalAudit": {
     "officialName": "東創大廈 北座 Edifício Tong Chong Bloco Norte",
-    "officialNameEn": "Fátima Parish 101m High-Rise (1351607364)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 95.7,
+    "officialNameEn": "Building 1351607364",
+    "architect": "未核实",
     "architecturalHeightM": 100.7,
-    "floors": 26,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "The mapped OSM height tag; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "基于 OSM 实测基底（49.7m × 38.6m）与高度（100.7m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
-      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+      "OSM way/1351607364 mapped exterior outline and any courtyard holes retained; height 100.70m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 22/30). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,59 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/1351607364",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-      "https://www.skyscrapercenter.com/city/macau"
+      "https://www.openstreetmap.org/way/1351607364"
     ],
-    "photoReferences": [
-      {
-        "title": "東創大廈 北座 Edifício Tong Chong Bloco Norte — Architectural & Footprint Verification (way/1351607364)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-        "sourceUrl": "https://www.openstreetmap.org/way/1351607364",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 東創大廈 北座 Edifício Tong Chong Bloco Norte at (113.56659°E, 22.20569°N), height 100.7m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "東創大廈 北座 Edifício Tong Chong Bloco Norte — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 東創大廈 北座 Edifício Tong Chong Bloco Norte.",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/nossa-senhora-de-fatima-lm-1351607364.glb",
     "regionPath": "asia/china/macau/macau/nossa-senhora-de-fatima/landmarks/nossa-senhora-de-fatima-lm-1351607364.glb",
-    "sha256": "2c2352df3b71a4631875d58c8bda66178089f53b94085b167cdc067301d86092",
-    "bytes": 210140,
-    "vertices": 5023,
-    "triangles": 2612,
-    "primitives": 12,
+    "sha256": "cbb32bfa3c4359998a91eddc6aa2a55f6792a9a26c1760296f0be9af33e4ba63",
+    "bytes": 55800,
+    "vertices": 1272,
+    "triangles": 632,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_gold",
+      "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
-      "mat_metal_champagne_bronze",
-      "mat_steel_structural_dark",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Macau SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; masonry_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:21:16Z"
+    "verifiedAt": "2027-01-01T01:51:40Z"
   }
 }

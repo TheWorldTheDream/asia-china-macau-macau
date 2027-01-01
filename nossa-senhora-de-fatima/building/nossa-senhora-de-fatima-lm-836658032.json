@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820001-nossa-senhora-de-fatima-lm-836658032",
   "slug": "nossa-senhora-de-fatima-lm-836658032",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/nossa-senhora-de-fatima",
   "adcode": "820001",
   "name": "青茂口岸北联检大楼 青茂口岸北聯檢大樓 Edifício do Posto Fronteiriço Qingmao Norte",
-  "nameEn": "Fátima Parish Urban Landmark (836658032)",
-  "category": "commercial_landmark",
+  "nameEn": "Building 836658032",
+  "category": "masonry_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.542663,
-    "lat": 22.215376,
+    "lon": 113.5426633,
+    "lat": 22.2153755,
     "baseAltM": 8.09,
     "yawDeg": 125.88,
     "cutoutRadiusM": 0.0,
@@ -21,18 +22,17 @@
   },
   "architecturalAudit": {
     "officialName": "青茂口岸北联检大楼 青茂口岸北聯檢大樓 Edifício do Posto Fronteiriço Qingmao Norte",
-    "officialNameEn": "Fátima Parish Urban Landmark (836658032)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 22.8,
+    "officialNameEn": "Building 836658032",
+    "architect": "未核实",
     "architecturalHeightM": 24.0,
-    "floors": 6,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "Retained previous compiler estimate; no mapped reliable architectural height.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "基于 OSM 实测基底（260.0m × 145.3m）与高度（24.0m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
-      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+      "OSM way/836658032 mapped exterior outline and any courtyard holes retained; height 24.00m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 3/7). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,59 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/836658032",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-      "https://www.skyscrapercenter.com/city/macau"
+      "https://www.openstreetmap.org/way/836658032"
     ],
-    "photoReferences": [
-      {
-        "title": "青茂口岸北联检大楼 青茂口岸北聯檢大樓 Edifício do Posto Fronteiriço Qingmao Norte — Architectural & Footprint Verification (way/836658032)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-        "sourceUrl": "https://www.openstreetmap.org/way/836658032",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 青茂口岸北联检大楼 青茂口岸北聯檢大樓 Edifício do Posto Fronteiriço Qingmao Norte at (113.54266°E, 22.21538°N), height 24.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "青茂口岸北联检大楼 青茂口岸北聯檢大樓 Edifício do Posto Fronteiriço Qingmao Norte — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 青茂口岸北联检大楼 青茂口岸北聯檢大樓 Edifício do Posto Fronteiriço Qingmao Norte.",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/nossa-senhora-de-fatima-lm-836658032.glb",
     "regionPath": "asia/china/macau/macau/nossa-senhora-de-fatima/landmarks/nossa-senhora-de-fatima-lm-836658032.glb",
-    "sha256": "fbe576582d042a61abe0b03995dceeeb249c31bfcdd536ad1b5d9a9ffc18db7f",
-    "bytes": 82692,
-    "vertices": 1678,
-    "triangles": 926,
-    "primitives": 12,
+    "sha256": "a1a1a9bb9e75d259420bfebf1a122915e7771d595b46f67a16ca839b6759c9e9",
+    "bytes": 124672,
+    "vertices": 3096,
+    "triangles": 1508,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_teal",
-      "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary",
-      "mat_led_accent_secondary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Macau SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; masonry_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:21:16Z"
+    "verifiedAt": "2027-01-01T01:51:40Z"
   }
 }

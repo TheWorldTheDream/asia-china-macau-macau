@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820007-venetian-macao",
   "slug": "venetian-macao",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/cotai",
   "adcode": "820007",
   "name": "澳门威尼斯人度假村",
@@ -48,7 +49,9 @@
       "https://commons.wikimedia.org/wiki/Category:The_Venetian_Macao",
       "https://www.skyscrapercenter.com/building/the-venetian/1472"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "澳门威尼斯人度假村 — Architectural & Footprint Verification (way/192095915)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:The_Venetian_Macao",

@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820006-macau-intl-airport-terminal",
   "slug": "macau-intl-airport-terminal",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/taipa",
   "adcode": "820006",
   "name": "澳门国际机场客运大楼及控制塔台",
@@ -49,7 +50,9 @@
       "https://www.openstreetmap.org/way/138258237",
       "https://commons.wikimedia.org/wiki/Category:Macau_International_Airport"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "澳门国际机场客运大楼及控制塔台 — Architectural & Footprint Verification (way/138258237)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Macau_International_Airport",

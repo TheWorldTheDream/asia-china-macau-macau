@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820004-macao-science-center",
   "slug": "macao-science-center",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/macau/macau/se",
   "adcode": "820004",
   "name": "澳门科学馆",
@@ -45,7 +46,9 @@
       "https://commons.wikimedia.org/wiki/Category:Macau_Science_Center",
       "https://www.openstreetmap.org/relation/2590433"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "澳门科学馆 — Architectural & Footprint Verification (way/2590433)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Macau_Science_Center",

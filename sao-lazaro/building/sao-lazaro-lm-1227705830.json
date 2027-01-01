@@ -2,15 +2,16 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820003-sao-lazaro-lm-1227705830",
   "slug": "sao-lazaro-lm-1227705830",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/sao-lazaro",
   "adcode": "820003",
-  "name": "望德堂区127米超高层地标 (1227705830)",
-  "nameEn": "São Lázaro 127m High-Rise (1227705830)",
+  "name": "sao-lazaro 建筑 (1227705830)",
+  "nameEn": "Building 1227705830",
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.552193,
+    "lon": 113.5521931,
     "lat": 22.201906,
     "baseAltM": 23.96,
     "yawDeg": 112.8,
@@ -20,19 +21,18 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "望德堂区127米超高层地标 (1227705830)",
-    "officialNameEn": "São Lázaro 127m High-Rise (1227705830)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 121.0,
+    "officialName": "sao-lazaro 建筑 (1227705830)",
+    "officialNameEn": "Building 1227705830",
+    "architect": "未核实",
     "architecturalHeightM": 127.4,
-    "floors": 33,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "The mapped OSM height tag; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "基于 OSM 实测基底（39.3m × 32.6m）与高度（127.4m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
-      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+      "OSM way/1227705830 mapped exterior outline and any courtyard holes retained; height 127.40m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 12/37). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,59 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/1227705830",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-      "https://www.skyscrapercenter.com/city/macau"
+      "https://www.openstreetmap.org/way/1227705830"
     ],
-    "photoReferences": [
-      {
-        "title": "望德堂区127米超高层地标 (1227705830) — Architectural & Footprint Verification (way/1227705830)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-        "sourceUrl": "https://www.openstreetmap.org/way/1227705830",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 望德堂区127米超高层地标 (1227705830) at (113.55219°E, 22.20191°N), height 127.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "望德堂区127米超高层地标 (1227705830) — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 望德堂区127米超高层地标 (1227705830).",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/sao-lazaro-lm-1227705830.glb",
     "regionPath": "asia/china/macau/macau/sao-lazaro/landmarks/sao-lazaro-lm-1227705830.glb",
-    "sha256": "79a9e8ad03961d29eb941fc73d0cfe6375b5256f48c4de9ad6ac79bc3bb97307",
-    "bytes": 214656,
-    "vertices": 5143,
-    "triangles": 2672,
-    "primitives": 12,
+    "sha256": "febeba0c43ce2eca3e0961cd00b0339683be9f8e16328b365390a71cb9ef75b5",
+    "bytes": 59580,
+    "vertices": 1374,
+    "triangles": 678,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_gold",
+      "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
-      "mat_metal_champagne_bronze",
-      "mat_steel_structural_dark",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Macau SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; masonry_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:21:16Z"
+    "verifiedAt": "2027-01-01T01:51:39Z"
   }
 }

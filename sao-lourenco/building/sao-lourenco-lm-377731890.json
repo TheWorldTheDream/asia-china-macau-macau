@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820005-sao-lourenco-lm-377731890",
   "slug": "sao-lourenco-lm-377731890",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/sao-lourenco",
   "adcode": "820005",
   "name": "富都大廈 Edifício Fu Tou",
-  "nameEn": "São Lourenço Urban Landmark (377731890)",
-  "category": "cylindrical_tower",
+  "nameEn": "Building 377731890",
+  "category": "masonry_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.537186,
-    "lat": 22.187855,
+    "lon": 113.5371863,
+    "lat": 22.1878546,
     "baseAltM": 22.6,
     "yawDeg": 139.17,
     "cutoutRadiusM": 0.0,
@@ -21,18 +22,17 @@
   },
   "architecturalAudit": {
     "officialName": "富都大廈 Edifício Fu Tou",
-    "officialNameEn": "São Lourenço Urban Landmark (377731890)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 51.1,
+    "officialNameEn": "Building 377731890",
+    "architect": "未核实",
     "architecturalHeightM": 53.8,
-    "floors": 14,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "The mapped OSM height tag; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "360° 外向法线校验圆柱渐收玻璃幕墙摩天楼（直径 20.8m × 高 53.8m，绝无单侧背向剔除空洞）",
-      "环形商业裙房 + 多道金属避难层环箍 + 折面玻璃塔冠与夜景环形光晕"
+      "OSM way/377731890 mapped exterior outline and any courtyard holes retained; height 53.80m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 16/16). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,57 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/377731890",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-      "https://www.skyscrapercenter.com/city/macau"
+      "https://www.openstreetmap.org/way/377731890"
     ],
-    "photoReferences": [
-      {
-        "title": "富都大廈 Edifício Fu Tou — Architectural & Footprint Verification (way/377731890)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-        "sourceUrl": "https://www.openstreetmap.org/way/377731890",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 富都大廈 Edifício Fu Tou at (113.53719°E, 22.18785°N), height 53.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "富都大廈 Edifício Fu Tou — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 富都大廈 Edifício Fu Tou.",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/sao-lourenco-lm-377731890.glb",
     "regionPath": "asia/china/macau/macau/sao-lourenco/landmarks/sao-lourenco-lm-377731890.glb",
-    "sha256": "0545ee370fa17240606fa5e15571489d7b8e91c935b7b022ae6e4b0e7f70a768",
-    "bytes": 80008,
-    "vertices": 1328,
-    "triangles": 1832,
-    "primitives": 10,
+    "sha256": "273c3218b3090c61326711c73e72ad8a05537bf2221e3e5c57ccf2bcb1549d60",
+    "bytes": 44544,
+    "vertices": 978,
+    "triangles": 486,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_gold",
+      "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
-      "mat_metal_champagne_bronze",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Macau SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (cylindrical_tower OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; masonry_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:21:16Z"
+    "verifiedAt": "2027-01-01T01:51:41Z"
   }
 }

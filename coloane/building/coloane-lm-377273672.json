@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820008-coloane-lm-377273672",
   "slug": "coloane-lm-377273672",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/coloane",
   "adcode": "820008",
   "name": "安順大廈 (第一座) Edifício On Sun (Bloco I)",
-  "nameEn": "Coloane Urban Landmark (377273672)",
-  "category": "residential_highrise",
+  "nameEn": "Building 377273672",
+  "category": "residential_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.559064,
-    "lat": 22.128897,
+    "lon": 113.5590642,
+    "lat": 22.1288973,
     "baseAltM": 7.77,
     "yawDeg": 83.63,
     "cutoutRadiusM": 0.0,
@@ -21,18 +22,17 @@
   },
   "architecturalAudit": {
     "officialName": "安順大廈 (第一座) Edifício On Sun (Bloco I)",
-    "officialNameEn": "Coloane Urban Landmark (377273672)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 66.6,
+    "officialNameEn": "Building 377273672",
+    "architect": "未核实",
     "architecturalHeightM": 70.1,
-    "floors": 18,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "The mapped OSM height tag; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "现代高层阳台住宅塔楼（高 70.1m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
-      "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+      "OSM way/377273672 mapped exterior outline and any courtyard holes retained; height 70.10m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 2/23). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,58 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/377273672",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-      "https://www.skyscrapercenter.com/city/macau"
+      "https://www.openstreetmap.org/way/377273672"
     ],
-    "photoReferences": [
-      {
-        "title": "安順大廈 (第一座) Edifício On Sun (Bloco I) — Architectural & Footprint Verification (way/377273672)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-        "sourceUrl": "https://www.openstreetmap.org/way/377273672",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 安順大廈 (第一座) Edifício On Sun (Bloco I) at (113.55906°E, 22.12890°N), height 70.1m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "安順大廈 (第一座) Edifício On Sun (Bloco I) — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 安順大廈 (第一座) Edifício On Sun (Bloco I).",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/coloane-lm-377273672.glb",
     "regionPath": "asia/china/macau/macau/coloane/landmarks/coloane-lm-377273672.glb",
-    "sha256": "a802d4da69fc9f3fa7d40432fc03da7ff127cde88f7bdc70c281a484d62ba708",
-    "bytes": 36340,
-    "vertices": 482,
-    "triangles": 328,
-    "primitives": 11,
+    "sha256": "a4d9340c3f465071c3c45d18f2f186df96c51cd07930325368c2713a8aa83a31",
+    "bytes": 157816,
+    "vertices": 3974,
+    "triangles": 1930,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_facade_residential_balcony",
-      "mat_glass_curtain_sky",
       "mat_metal_anodized_silver",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Macau SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; residential_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:21:16Z"
+    "verifiedAt": "2027-01-01T01:51:38Z"
   }
 }

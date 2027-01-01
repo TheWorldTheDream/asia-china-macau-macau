@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820008-coloane-lm-1109685834",
   "slug": "coloane-lm-1109685834",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/coloane",
   "adcode": "820008",
   "name": "政府(路環)辦公大樓 Edifício de Escritórios do Governo (Coloane)",
   "nameEn": "Government Office Building (Coloane)",
-  "category": "commercial_landmark",
+  "category": "commercial_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.554925,
-    "lat": 22.125781,
+    "lon": 113.5549246,
+    "lat": 22.1257814,
     "baseAltM": 5.69,
     "yawDeg": 90.0,
     "cutoutRadiusM": 0.0,
@@ -22,17 +23,16 @@
   "architecturalAudit": {
     "officialName": "政府(路環)辦公大樓 Edifício de Escritórios do Governo (Coloane)",
     "officialNameEn": "Government Office Building (Coloane)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 65.5,
+    "architect": "未核实",
     "architecturalHeightM": 68.9,
-    "floors": 18,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "Retained previous compiler estimate; no mapped reliable architectural height.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "基于 OSM 实测基底（129.0m × 67.2m）与高度（68.9m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
-      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+      "OSM way/1109685834 mapped exterior outline and any courtyard holes retained; height 68.90m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 14/18). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,58 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/1109685834",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-      "https://www.skyscrapercenter.com/city/macau"
+      "https://www.openstreetmap.org/way/1109685834"
     ],
-    "photoReferences": [
-      {
-        "title": "政府(路環)辦公大樓 Edifício de Escritórios do Governo (Coloane) — Architectural & Footprint Verification (way/1109685834)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-        "sourceUrl": "https://www.openstreetmap.org/way/1109685834",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 政府(路環)辦公大樓 Edifício de Escritórios do Governo (Coloane) at (113.55492°E, 22.12578°N), height 68.9m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "政府(路環)辦公大樓 Edifício de Escritórios do Governo (Coloane) — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 政府(路環)辦公大樓 Edifício de Escritórios do Governo (Coloane).",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/coloane-lm-1109685834.glb",
     "regionPath": "asia/china/macau/macau/coloane/landmarks/coloane-lm-1109685834.glb",
-    "sha256": "28dab5386fdec468cad33bd2392ed1a56d66bc1202af0d95620d12da51c0dc61",
-    "bytes": 115272,
-    "vertices": 2558,
-    "triangles": 1366,
-    "primitives": 11,
+    "sha256": "57da42b62c0fb6824e1f6f5cae70119cf9cf5c5b9becffb7b1b86f3a7c2fac36",
+    "bytes": 55480,
+    "vertices": 1266,
+    "triangles": 626,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_gold",
+      "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
-      "mat_metal_champagne_bronze",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Macau SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; commercial_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:21:16Z"
+    "verifiedAt": "2027-01-01T01:51:38Z"
   }
 }

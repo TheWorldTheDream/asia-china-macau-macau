@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820001-nossa-senhora-de-fatima-lm-544053891",
   "slug": "nossa-senhora-de-fatima-lm-544053891",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/nossa-senhora-de-fatima",
   "adcode": "820001",
   "name": "海天居 (第五座) Villa de Mer (Block V)",
-  "nameEn": "Fátima Parish 147m High-Rise (544053891)",
+  "nameEn": "Building 544053891",
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.558224,
-    "lat": 22.211418,
+    "lon": 113.5582237,
+    "lat": 22.2114176,
     "baseAltM": 2.61,
     "yawDeg": 0.0,
     "cutoutRadiusM": 0.0,
@@ -21,18 +22,17 @@
   },
   "architecturalAudit": {
     "officialName": "海天居 (第五座) Villa de Mer (Block V)",
-    "officialNameEn": "Fátima Parish 147m High-Rise (544053891)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 139.3,
+    "officialNameEn": "Building 544053891",
+    "architect": "未核实",
     "architecturalHeightM": 146.6,
-    "floors": 38,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "The mapped OSM height tag; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "现代高层阳台住宅塔楼（高 146.6m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
-      "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+      "OSM way/544053891 mapped exterior outline and any courtyard holes retained; height 146.60m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 33/46). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,58 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/544053891",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-      "https://www.skyscrapercenter.com/city/macau"
+      "https://www.openstreetmap.org/way/544053891"
     ],
-    "photoReferences": [
-      {
-        "title": "海天居 (第五座) Villa de Mer (Block V) — Architectural & Footprint Verification (way/544053891)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-        "sourceUrl": "https://www.openstreetmap.org/way/544053891",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 海天居 (第五座) Villa de Mer (Block V) at (113.55822°E, 22.21142°N), height 146.6m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "海天居 (第五座) Villa de Mer (Block V) — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 海天居 (第五座) Villa de Mer (Block V).",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/nossa-senhora-de-fatima-lm-544053891.glb",
     "regionPath": "asia/china/macau/macau/nossa-senhora-de-fatima/landmarks/nossa-senhora-de-fatima-lm-544053891.glb",
-    "sha256": "92a18d483a93326bf23fe5b97b14e67f9c3c59d22ea6ca0d6eeb0f6ceacde57a",
-    "bytes": 40956,
-    "vertices": 602,
-    "triangles": 388,
-    "primitives": 11,
+    "sha256": "35d40c5a36c5fedb5aea17fae698b6ed00a853e1d79cf22d5d97159de38b8f1f",
+    "bytes": 57188,
+    "vertices": 1308,
+    "triangles": 652,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_facade_residential_modern",
-      "mat_glass_curtain_sky",
       "mat_metal_anodized_silver",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Macau SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; residential_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:21:16Z"
+    "verifiedAt": "2027-01-01T01:51:40Z"
   }
 }

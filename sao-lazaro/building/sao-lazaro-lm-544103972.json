@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820003-sao-lazaro-lm-544103972",
   "slug": "sao-lazaro-lm-544103972",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/sao-lazaro",
   "adcode": "820003",
   "name": "福富花園 Edifício Fok Fu",
-  "nameEn": "São Lázaro Urban Landmark (544103972)",
-  "category": "residential_highrise",
+  "nameEn": "Building 544103972",
+  "category": "residential_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.549853,
-    "lat": 22.201017,
+    "lon": 113.5498532,
+    "lat": 22.2010168,
     "baseAltM": 28.49,
     "yawDeg": -131.2,
     "cutoutRadiusM": 0.0,
@@ -21,18 +22,17 @@
   },
   "architecturalAudit": {
     "officialName": "福富花園 Edifício Fok Fu",
-    "officialNameEn": "São Lázaro Urban Landmark (544103972)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 63.5,
+    "officialNameEn": "Building 544103972",
+    "architect": "未核实",
     "architecturalHeightM": 66.8,
-    "floors": 17,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "The mapped OSM height tag; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "现代高层阳台住宅塔楼（高 66.8m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
-      "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+      "OSM way/544103972 mapped exterior outline and any courtyard holes retained; height 66.80m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 21/21). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,58 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/544103972",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-      "https://www.skyscrapercenter.com/city/macau"
+      "https://www.openstreetmap.org/way/544103972"
     ],
-    "photoReferences": [
-      {
-        "title": "福富花園 Edifício Fok Fu — Architectural & Footprint Verification (way/544103972)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-        "sourceUrl": "https://www.openstreetmap.org/way/544103972",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 福富花園 Edifício Fok Fu at (113.54985°E, 22.20102°N), height 66.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "福富花園 Edifício Fok Fu — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 福富花園 Edifício Fok Fu.",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/sao-lazaro-lm-544103972.glb",
     "regionPath": "asia/china/macau/macau/sao-lazaro/landmarks/sao-lazaro-lm-544103972.glb",
-    "sha256": "dda7ae11aff2f3c09f62806c69f06d5da899aa8f38fa54a93584455d7f9749b8",
-    "bytes": 36392,
-    "vertices": 482,
-    "triangles": 328,
-    "primitives": 11,
+    "sha256": "54aa4b8e2dada6b1d8ad4ff3acc764546fd0df5c83adbd6cca94b4687671214e",
+    "bytes": 43428,
+    "vertices": 948,
+    "triangles": 472,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_facade_residential_modern",
-      "mat_glass_curtain_sky",
-      "mat_metal_champagne_bronze",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Macau SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; residential_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:21:16Z"
+    "verifiedAt": "2027-01-01T01:51:39Z"
   }
 }

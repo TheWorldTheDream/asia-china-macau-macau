@@ -302,15 +302,15 @@
       "nameEn": "L'Arc Hotel Macau",
       "file": "landmarks/se-lm-192179994.glb",
       "wgs84": {
-        "lon": 113.548669,
-        "lat": 22.188584,
+        "lon": 113.5486689,
+        "lat": 22.1885843,
         "baseAltM": 7.63
       },
       "threejs": {
         "positionM": [
-          429.932,
+          429.921,
           7.63,
-          -120.034
+          -120.068
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -322,14 +322,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -429.932,
+          -429.921,
           7.63,
-          -120.034
+          -120.068
         ],
         "worldEnuPositionM": [
-          429.932,
+          429.921,
           7.63,
-          120.034
+          120.068
         ],
         "rotationEulerDeg": [
           0.0,
@@ -345,8 +345,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          12003.44,
-          42993.17,
+          12006.76,
+          42992.14,
           763.0
         ],
         "rotationPYRDeg": [
@@ -367,15 +367,15 @@
       "nameEn": "Encore",
       "file": "landmarks/se-lm-192179934.glb",
       "wgs84": {
-        "lon": 113.547737,
-        "lat": 22.1879,
+        "lon": 113.5477375,
+        "lat": 22.1878995,
         "baseAltM": 5.44
       },
       "threejs": {
         "positionM": [
-          333.818,
+          333.87,
           5.44,
-          -44.293
+          -44.238
         ],
         "rotationYDeg": 56.15,
         "scale": [
@@ -387,14 +387,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -333.818,
+          -333.87,
           5.44,
-          -44.293
+          -44.238
         ],
         "worldEnuPositionM": [
-          333.818,
+          333.87,
           5.44,
-          44.293
+          44.238
         ],
         "rotationEulerDeg": [
           0.0,
@@ -410,8 +410,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          4429.31,
-          33381.84,
+          4423.78,
+          33387.0,
           544.0
         ],
         "rotationPYRDeg": [
@@ -428,19 +428,19 @@
     },
     {
       "id": "se-lm-356056416",
-      "name": "大堂区166米超高层地标 (356056416)",
-      "nameEn": "Sé Parish 166m High-Rise (356056416)",
+      "name": "se 建筑 (356056416)",
+      "nameEn": "Building 356056416",
       "file": "landmarks/se-lm-356056416.glb",
       "wgs84": {
-        "lon": 113.542824,
-        "lat": 22.189938,
+        "lon": 113.5428245,
+        "lat": 22.1899382,
         "baseAltM": 15.15
       },
       "threejs": {
         "positionM": [
-          -172.839,
+          -172.787,
           15.15,
-          -269.967
+          -269.989
         ],
         "rotationYDeg": 136.4,
         "scale": [
@@ -452,14 +452,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          172.839,
+          172.787,
           15.15,
-          -269.967
+          -269.989
         ],
         "worldEnuPositionM": [
-          -172.839,
+          -172.787,
           15.15,
-          269.967
+          269.989
         ],
         "rotationEulerDeg": [
           0.0,
@@ -475,8 +475,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          26996.66,
-          -17283.89,
+          26998.87,
+          -17278.74,
           1515.0
         ],
         "rotationPYRDeg": [
@@ -493,19 +493,19 @@
     },
     {
       "id": "se-lm-422413327",
-      "name": "大堂区162米超高层地标 (422413327)",
-      "nameEn": "Sé Parish 162m High-Rise (422413327)",
+      "name": "se 建筑 (422413327)",
+      "nameEn": "Building 422413327",
       "file": "landmarks/se-lm-422413327.glb",
       "wgs84": {
-        "lon": 113.5481,
-        "lat": 22.189605,
+        "lon": 113.5481003,
+        "lat": 22.1896046,
         "baseAltM": 8.97
       },
       "threejs": {
         "positionM": [
-          371.253,
+          371.284,
           8.97,
-          -233.093
+          -233.048
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -517,14 +517,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -371.253,
+          -371.284,
           8.97,
-          -233.093
+          -233.048
         ],
         "worldEnuPositionM": [
-          371.253,
+          371.284,
           8.97,
-          233.093
+          233.048
         ],
         "rotationEulerDeg": [
           0.0,
@@ -540,8 +540,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          23309.25,
-          37125.31,
+          23304.82,
+          37128.4,
           897.0
         ],
         "rotationPYRDeg": [
@@ -558,19 +558,19 @@
     },
     {
       "id": "se-lm-192180002",
-      "name": "大堂区141米超高层地标 (192180002)",
-      "nameEn": "Sé Parish 141m High-Rise (192180002)",
+      "name": "se 建筑 (192180002)",
+      "nameEn": "Building 192180002",
       "file": "landmarks/se-lm-192180002.glb",
       "wgs84": {
-        "lon": 113.546424,
-        "lat": 22.185888,
+        "lon": 113.5464239,
+        "lat": 22.1858876,
         "baseAltM": 4.94
       },
       "threejs": {
         "positionM": [
-          198.414,
+          198.404,
           4.94,
-          178.501
+          178.546
         ],
         "rotationYDeg": 64.37,
         "scale": [
@@ -582,14 +582,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -198.414,
+          -198.404,
           4.94,
-          178.501
+          178.546
         ],
         "worldEnuPositionM": [
-          198.414,
+          198.404,
           4.94,
-          -178.501
+          -178.546
         ],
         "rotationEulerDeg": [
           0.0,
@@ -605,8 +605,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -17850.13,
-          19841.42,
+          -17854.56,
+          19840.38,
           494.0
         ],
         "rotationPYRDeg": [
@@ -623,19 +623,19 @@
     },
     {
       "id": "se-lm-192179979",
-      "name": "大堂区141米超高层地标 (192179979)",
-      "nameEn": "Sé Parish 141m High-Rise (192179979)",
+      "name": "se 建筑 (192179979)",
+      "nameEn": "Building 192179979",
       "file": "landmarks/se-lm-192179979.glb",
       "wgs84": {
-        "lon": 113.547016,
-        "lat": 22.185222,
+        "lon": 113.5470158,
+        "lat": 22.1852225,
         "baseAltM": 4.38
       },
       "threejs": {
         "positionM": [
-          259.465,
+          259.444,
           4.38,
-          252.249
+          252.194
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -647,14 +647,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -259.465,
+          -259.444,
           4.38,
-          252.249
+          252.194
         ],
         "worldEnuPositionM": [
-          259.465,
+          259.444,
           4.38,
-          -252.249
+          -252.194
         ],
         "rotationEulerDeg": [
           0.0,
@@ -670,8 +670,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -25224.93,
-          25946.47,
+          -25219.39,
+          25944.4,
           438.0
         ],
         "rotationPYRDeg": [
@@ -692,15 +692,15 @@
       "nameEn": "MGM Macau",
       "file": "landmarks/se-lm-605485397.glb",
       "wgs84": {
-        "lon": 113.548301,
-        "lat": 22.185587,
+        "lon": 113.5483011,
+        "lat": 22.1855868,
         "baseAltM": 4.52
       },
       "threejs": {
         "positionM": [
-          391.981,
+          391.992,
           4.52,
-          211.832
+          211.854
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -712,14 +712,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -391.981,
+          -391.992,
           4.52,
-          211.832
+          211.854
         ],
         "worldEnuPositionM": [
-          391.981,
+          391.992,
           4.52,
-          -211.832
+          -211.854
         ],
         "rotationEulerDeg": [
           0.0,
@@ -735,8 +735,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -21183.18,
-          39198.14,
+          -21185.4,
+          39199.17,
           452.0
         ],
         "rotationPYRDeg": [
@@ -753,19 +753,19 @@
     },
     {
       "id": "se-lm-1201888817",
-      "name": "大堂区117米超高层地标 (1201888817)",
-      "nameEn": "Sé Parish 117m High-Rise (1201888817)",
+      "name": "se 建筑 (1201888817)",
+      "nameEn": "Building 1201888817",
       "file": "landmarks/se-lm-1201888817.glb",
       "wgs84": {
-        "lon": 113.554988,
-        "lat": 22.190985,
+        "lon": 113.5549876,
+        "lat": 22.1909852,
         "baseAltM": 6.96
       },
       "threejs": {
         "positionM": [
-          1081.584,
+          1081.543,
           6.96,
-          -385.904
+          -385.926
         ],
         "rotationYDeg": 68.45,
         "scale": [
@@ -777,14 +777,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -1081.584,
+          -1081.543,
           6.96,
-          -385.904
+          -385.926
         ],
         "worldEnuPositionM": [
-          1081.584,
+          1081.543,
           6.96,
-          385.904
+          385.926
         ],
         "rotationEulerDeg": [
           0.0,
@@ -800,8 +800,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          38590.38,
-          108158.41,
+          38592.59,
+          108154.28,
           696.0
         ],
         "rotationPYRDeg": [
@@ -822,13 +822,13 @@
       "nameEn": "Bank of China Building",
       "file": "landmarks/se-lm-699456294.glb",
       "wgs84": {
-        "lon": 113.542859,
+        "lon": 113.5428594,
         "lat": 22.189905,
         "baseAltM": 15.59
       },
       "threejs": {
         "positionM": [
-          -169.23,
+          -169.188,
           15.59,
           -266.312
         ],
@@ -842,12 +842,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          169.23,
+          169.188,
           15.59,
           -266.312
         ],
         "worldEnuPositionM": [
-          -169.23,
+          -169.188,
           15.59,
           266.312
         ],
@@ -866,7 +866,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           26631.24,
-          -16922.95,
+          -16918.83,
           1559.0
         ],
         "rotationPYRDeg": [
@@ -883,19 +883,19 @@
     },
     {
       "id": "se-lm-346900296",
-      "name": "大堂区113米超高层地标 (346900296)",
-      "nameEn": "Sé Parish 113m High-Rise (346900296)",
+      "name": "se 建筑 (346900296)",
+      "nameEn": "Building 346900296",
       "file": "landmarks/se-lm-346900296.glb",
       "wgs84": {
-        "lon": 113.542362,
-        "lat": 22.188696,
+        "lon": 113.5423624,
+        "lat": 22.1886957,
         "baseAltM": 4.28
       },
       "threejs": {
         "positionM": [
-          -220.483,
+          -220.442,
           4.28,
-          -132.436
+          -132.403
         ],
         "rotationYDeg": 140.57,
         "scale": [
@@ -907,14 +907,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          220.483,
+          220.442,
           4.28,
-          -132.436
+          -132.403
         ],
         "worldEnuPositionM": [
-          -220.483,
+          -220.442,
           4.28,
-          132.436
+          132.403
         ],
         "rotationEulerDeg": [
           0.0,
@@ -930,8 +930,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          13243.64,
-          -22048.31,
+          13240.32,
+          -22044.18,
           428.0
         ],
         "rotationPYRDeg": [
@@ -948,19 +948,19 @@
     },
     {
       "id": "se-lm-377932742",
-      "name": "大堂区103米超高层地标 (377932742)",
-      "nameEn": "Sé Parish 103m High-Rise (377932742)",
+      "name": "se 建筑 (377932742)",
+      "nameEn": "Building 377932742",
       "file": "landmarks/se-lm-377932742.glb",
       "wgs84": {
-        "lon": 113.540826,
-        "lat": 22.191601,
+        "lon": 113.5408263,
+        "lat": 22.1916009,
         "baseAltM": 20.36
       },
       "threejs": {
         "positionM": [
-          -378.884,
+          -378.853,
           20.36,
-          -454.115
+          -454.104
         ],
         "rotationYDeg": 225.34,
         "scale": [
@@ -972,14 +972,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          378.884,
+          378.853,
           20.36,
-          -454.115
+          -454.104
         ],
         "worldEnuPositionM": [
-          -378.884,
+          -378.853,
           20.36,
-          454.115
+          454.104
         ],
         "rotationEulerDeg": [
           0.0,
@@ -995,8 +995,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          45411.52,
-          -37888.44,
+          45410.41,
+          -37885.35,
           2036.0
         ],
         "rotationPYRDeg": [
@@ -1017,15 +1017,15 @@
       "nameEn": "Finance and Information Technology (FIT) Centre of Macau",
       "file": "landmarks/se-lm-192184204.glb",
       "wgs84": {
-        "lon": 113.542079,
-        "lat": 22.189425,
+        "lon": 113.5420788,
+        "lat": 22.1894246,
         "baseAltM": 9.67
       },
       "threejs": {
         "positionM": [
-          -249.668,
+          -249.688,
           9.67,
-          -213.161
+          -213.116
         ],
         "rotationYDeg": -45.04,
         "scale": [
@@ -1037,14 +1037,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          249.668,
+          249.688,
           9.67,
-          -213.161
+          -213.116
         ],
         "worldEnuPositionM": [
-          -249.668,
+          -249.688,
           9.67,
-          213.161
+          213.116
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1060,8 +1060,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          21316.06,
-          -24966.77,
+          21311.63,
+          -24968.83,
           967.0
         ],
         "rotationPYRDeg": [
@@ -1078,17 +1078,17 @@
     },
     {
       "id": "se-lm-1190152642",
-      "name": "大堂区精品建筑 (1190152642)",
-      "nameEn": "Sé Parish Urban Landmark (1190152642)",
+      "name": "se 建筑 (1190152642)",
+      "nameEn": "Building 1190152642",
       "file": "landmarks/se-lm-1190152642.glb",
       "wgs84": {
-        "lon": 113.544015,
+        "lon": 113.5440149,
         "lat": 22.194031,
         "baseAltM": 31.03
       },
       "threejs": {
         "positionM": [
-          -50.016,
+          -50.026,
           31.03,
           -723.196
         ],
@@ -1102,12 +1102,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          50.016,
+          50.026,
           31.03,
           -723.196
         ],
         "worldEnuPositionM": [
-          -50.016,
+          -50.026,
           31.03,
           723.196
         ],
@@ -1126,7 +1126,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           72319.59,
-          -5001.6,
+          -5002.64,
           3103.0
         ],
         "rotationPYRDeg": [
@@ -1144,18 +1144,18 @@
     {
       "id": "se-lm-205784403",
       "name": "怡濤閣",
-      "nameEn": "Sé Parish Urban Landmark (205784403)",
+      "nameEn": "Building 205784403",
       "file": "landmarks/se-lm-205784403.glb",
       "wgs84": {
-        "lon": 113.54766,
-        "lat": 22.190766,
+        "lon": 113.5476602,
+        "lat": 22.1907657,
         "baseAltM": 38.13
       },
       "threejs": {
         "positionM": [
-          325.878,
+          325.898,
           38.13,
-          -361.653
+          -361.62
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -1167,14 +1167,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -325.878,
+          -325.898,
           38.13,
-          -361.653
+          -361.62
         ],
         "worldEnuPositionM": [
-          325.878,
+          325.898,
           38.13,
-          361.653
+          361.62
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1190,8 +1190,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          36165.33,
-          32587.77,
+          36162.01,
+          32589.84,
           3813.0
         ],
         "rotationPYRDeg": [
@@ -1209,18 +1209,18 @@
     {
       "id": "se-lm-377932736",
       "name": "國際銀行大廈 Edifício Banco Luso Internacional",
-      "nameEn": "Sé Parish Urban Landmark (377932736)",
+      "nameEn": "Building 377932736",
       "file": "landmarks/se-lm-377932736.glb",
       "wgs84": {
         "lon": 113.540843,
-        "lat": 22.191614,
+        "lat": 22.1916143,
         "baseAltM": 20.38
       },
       "threejs": {
         "positionM": [
           -377.131,
           20.38,
-          -455.555
+          -455.588
         ],
         "rotationYDeg": 45.21,
         "scale": [
@@ -1234,12 +1234,12 @@
         "positionM": [
           377.131,
           20.38,
-          -455.555
+          -455.588
         ],
         "worldEnuPositionM": [
           -377.131,
           20.38,
-          455.555
+          455.588
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1255,7 +1255,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          45555.47,
+          45558.8,
           -37713.13,
           2038.0
         ],
@@ -1277,15 +1277,15 @@
       "nameEn": "Holiday Inn Express",
       "file": "landmarks/se-lm-335249717.glb",
       "wgs84": {
-        "lon": 113.547785,
-        "lat": 22.192429,
+        "lon": 113.5477854,
+        "lat": 22.1924295,
         "baseAltM": 29.63
       },
       "threejs": {
         "positionM": [
-          338.768,
+          338.81,
           29.63,
-          -545.802
+          -545.857
         ],
         "rotationYDeg": -28.23,
         "scale": [
@@ -1297,14 +1297,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -338.768,
+          -338.81,
           29.63,
-          -545.802
+          -545.857
         ],
         "worldEnuPositionM": [
-          338.768,
+          338.81,
           29.63,
-          545.802
+          545.857
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1320,8 +1320,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          54580.2,
-          33876.85,
+          54585.73,
+          33880.97,
           2963.0
         ],
         "rotationPYRDeg": [
@@ -1342,15 +1342,15 @@
       "nameEn": "Wynn",
       "file": "landmarks/se-lm-192179929.glb",
       "wgs84": {
-        "lon": 113.545984,
-        "lat": 22.188299,
+        "lon": 113.5459841,
+        "lat": 22.1882986,
         "baseAltM": 6.73
       },
       "threejs": {
         "positionM": [
-          153.039,
+          153.049,
           6.73,
-          -88.476
+          -88.431
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -1362,14 +1362,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -153.039,
+          -153.049,
           6.73,
-          -88.476
+          -88.431
         ],
         "worldEnuPositionM": [
-          153.039,
+          153.049,
           6.73,
-          88.476
+          88.431
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1385,8 +1385,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          8847.55,
-          15303.88,
+          8843.12,
+          15304.91,
           673.0
         ],
         "rotationPYRDeg": [
@@ -1407,15 +1407,15 @@
       "nameEn": "People's Liberation Army Macau Garrison Headquaters",
       "file": "landmarks/se-lm-205784489.glb",
       "wgs84": {
-        "lon": 113.550706,
-        "lat": 22.193447,
+        "lon": 113.5507062,
+        "lat": 22.1934467,
         "baseAltM": 14.93
       },
       "threejs": {
         "positionM": [
-          639.999,
+          640.02,
           14.93,
-          -658.528
+          -658.495
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -1427,14 +1427,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -639.999,
+          -640.02,
           14.93,
-          -658.528
+          -658.495
         ],
         "worldEnuPositionM": [
-          639.999,
+          640.02,
           14.93,
-          658.528
+          658.495
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1450,8 +1450,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          65852.8,
-          63999.91,
+          65849.47,
+          64001.97,
           1493.0
         ],
         "rotationPYRDeg": [
@@ -1468,19 +1468,19 @@
     },
     {
       "id": "se-lm-1336769903",
-      "name": "大堂区精品建筑 (1336769903)",
-      "nameEn": "Sé Parish Urban Landmark (1336769903)",
+      "name": "se 建筑 (1336769903)",
+      "nameEn": "Building 1336769903",
       "file": "landmarks/se-lm-1336769903.glb",
       "wgs84": {
-        "lon": 113.549544,
-        "lat": 22.1933,
+        "lon": 113.5495442,
+        "lat": 22.1932998,
         "baseAltM": 28.14
       },
       "threejs": {
         "positionM": [
-          520.167,
+          520.187,
           28.14,
-          -642.25
+          -642.228
         ],
         "rotationYDeg": 73.09,
         "scale": [
@@ -1492,14 +1492,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -520.167,
+          -520.187,
           28.14,
-          -642.25
+          -642.228
         ],
         "worldEnuPositionM": [
-          520.167,
+          520.187,
           28.14,
-          642.25
+          642.228
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1515,8 +1515,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          64225.02,
-          52016.69,
+          64222.81,
+          52018.75,
           2814.0
         ],
         "rotationPYRDeg": [
@@ -1537,15 +1537,15 @@
       "nameEn": "Ascott Macau",
       "file": "landmarks/se-lm-376509793.glb",
       "wgs84": {
-        "lon": 113.549292,
-        "lat": 22.186989,
+        "lon": 113.5492917,
+        "lat": 22.1869894,
         "baseAltM": 9.21
       },
       "threejs": {
         "positionM": [
-          494.179,
+          494.148,
           9.21,
-          56.584
+          56.54
         ],
         "rotationYDeg": 138.1,
         "scale": [
@@ -1557,14 +1557,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -494.179,
+          -494.148,
           9.21,
-          56.584
+          56.54
         ],
         "worldEnuPositionM": [
-          494.179,
+          494.148,
           9.21,
-          -56.584
+          -56.54
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1580,8 +1580,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -5658.45,
-          49417.91,
+          -5654.02,
+          49414.82,
           921.0
         ],
         "rotationPYRDeg": [
@@ -1598,19 +1598,19 @@
     },
     {
       "id": "se-lm-1190152643",
-      "name": "大堂区精品建筑 (1190152643)",
-      "nameEn": "Sé Parish Urban Landmark (1190152643)",
+      "name": "se 建筑 (1190152643)",
+      "nameEn": "Building 1190152643",
       "file": "landmarks/se-lm-1190152643.glb",
       "wgs84": {
-        "lon": 113.54431,
-        "lat": 22.194415,
+        "lon": 113.5443105,
+        "lat": 22.1944153,
         "baseAltM": 32.62
       },
       "threejs": {
         "positionM": [
-          -19.594,
+          -19.542,
           32.62,
-          -765.717
+          -765.751
         ],
         "rotationYDeg": -31.02,
         "scale": [
@@ -1622,14 +1622,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          19.594,
+          19.542,
           32.62,
-          -765.717
+          -765.751
         ],
         "worldEnuPositionM": [
-          -19.594,
+          -19.542,
           32.62,
-          765.717
+          765.751
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1645,8 +1645,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          76571.73,
-          -1959.39,
+          76575.05,
+          -1954.24,
           3262.0
         ],
         "rotationPYRDeg": [
@@ -1664,18 +1664,18 @@
     {
       "id": "se-lm-192179984",
       "name": "中航大廈 Edifício CNAC",
-      "nameEn": "Sé Parish Urban Landmark (192179984)",
+      "nameEn": "Building 192179984",
       "file": "landmarks/se-lm-192179984.glb",
       "wgs84": {
-        "lon": 113.550783,
-        "lat": 22.190594,
+        "lon": 113.5507827,
+        "lat": 22.1905945,
         "baseAltM": 31.41
       },
       "threejs": {
         "positionM": [
-          647.94,
+          647.909,
           31.41,
-          -342.607
+          -342.663
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -1687,14 +1687,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -647.94,
+          -647.909,
           31.41,
-          -342.607
+          -342.663
         ],
         "worldEnuPositionM": [
-          647.94,
+          647.909,
           31.41,
-          342.607
+          342.663
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1710,8 +1710,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          34260.73,
-          64793.98,
+          34266.26,
+          64790.89,
           3141.0
         ],
         "rotationPYRDeg": [
@@ -1729,18 +1729,18 @@
     {
       "id": "se-lm-192179981",
       "name": "金龍中心 Centro Golden Dragon",
-      "nameEn": "Sé Parish Urban Landmark (192179981)",
+      "nameEn": "Building 192179981",
       "file": "landmarks/se-lm-192179981.glb",
       "wgs84": {
-        "lon": 113.553953,
-        "lat": 22.188742,
+        "lon": 113.5539529,
+        "lat": 22.1887424,
         "baseAltM": 11.94
       },
       "threejs": {
         "positionM": [
-          974.849,
+          974.838,
           11.94,
-          -137.53
+          -137.574
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -1752,14 +1752,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -974.849,
+          -974.838,
           11.94,
-          -137.53
+          -137.574
         ],
         "worldEnuPositionM": [
-          974.849,
+          974.838,
           11.94,
-          137.53
+          137.574
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1775,8 +1775,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          13753.01,
-          97484.88,
+          13757.44,
+          97483.85,
           1194.0
         ],
         "rotationPYRDeg": [
@@ -1794,18 +1794,18 @@
     {
       "id": "se-lm-205784384",
       "name": "怡海閣 Edifício I Hoi",
-      "nameEn": "Sé Parish Urban Landmark (205784384)",
+      "nameEn": "Building 205784384",
       "file": "landmarks/se-lm-205784384.glb",
       "wgs84": {
-        "lon": 113.547266,
-        "lat": 22.190652,
+        "lon": 113.5472659,
+        "lat": 22.1906523,
         "baseAltM": 37.87
       },
       "threejs": {
         "positionM": [
-          285.246,
+          285.236,
           37.87,
-          -349.03
+          -349.063
         ],
         "rotationYDeg": 22.15,
         "scale": [
@@ -1817,14 +1817,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -285.246,
+          -285.236,
           37.87,
-          -349.03
+          -349.063
         ],
         "worldEnuPositionM": [
-          285.246,
+          285.236,
           37.87,
-          349.03
+          349.063
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1840,8 +1840,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          34902.98,
-          28524.61,
+          34906.3,
+          28523.58,
           3787.0
         ],
         "rotationPYRDeg": [
@@ -1859,16 +1859,16 @@
     {
       "id": "se-lm-205784390",
       "name": "怡山閣 Edifício I San",
-      "nameEn": "Sé Parish Urban Landmark (205784390)",
+      "nameEn": "Building 205784390",
       "file": "landmarks/se-lm-205784390.glb",
       "wgs84": {
-        "lon": 113.54712,
+        "lon": 113.5471201,
         "lat": 22.190899,
         "baseAltM": 51.41
       },
       "threejs": {
         "positionM": [
-          270.19,
+          270.2,
           51.41,
           -376.381
         ],
@@ -1882,12 +1882,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -270.19,
+          -270.2,
           51.41,
           -376.381
         ],
         "worldEnuPositionM": [
-          270.19,
+          270.2,
           51.41,
           376.381
         ],
@@ -1906,7 +1906,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           37638.08,
-          27018.98,
+          27020.01,
           5141.0
         ],
         "rotationPYRDeg": [
@@ -1923,19 +1923,19 @@
     },
     {
       "id": "se-lm-1190152644",
-      "name": "大堂区精品建筑 (1190152644)",
-      "nameEn": "Sé Parish Urban Landmark (1190152644)",
+      "name": "se 建筑 (1190152644)",
+      "nameEn": "Building 1190152644",
       "file": "landmarks/se-lm-1190152644.glb",
       "wgs84": {
-        "lon": 113.544459,
-        "lat": 22.194672,
+        "lon": 113.5444592,
+        "lat": 22.1946718,
         "baseAltM": 30.64
       },
       "threejs": {
         "positionM": [
-          -4.228,
+          -4.208,
           30.64,
-          -794.176
+          -794.153
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -1947,14 +1947,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          4.228,
+          4.208,
           30.64,
-          -794.176
+          -794.153
         ],
         "worldEnuPositionM": [
-          -4.228,
+          -4.208,
           30.64,
-          794.176
+          794.153
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1970,8 +1970,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          79417.56,
-          -422.82,
+          79415.35,
+          -420.75,
           3064.0
         ],
         "rotationPYRDeg": [
@@ -1989,18 +1989,18 @@
     {
       "id": "se-lm-192184200",
       "name": "中國工商銀行 ICBC",
-      "nameEn": "Sé Parish Urban Landmark (192184200)",
+      "nameEn": "Building 192184200",
       "file": "landmarks/se-lm-192184200.glb",
       "wgs84": {
-        "lon": 113.539824,
-        "lat": 22.190495,
+        "lon": 113.5398245,
+        "lat": 22.1904946,
         "baseAltM": 23.14
       },
       "threejs": {
         "positionM": [
-          -482.217,
+          -482.165,
           23.14,
-          -331.645
+          -331.6
         ],
         "rotationYDeg": -44.86,
         "scale": [
@@ -2012,14 +2012,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          482.217,
+          482.165,
           23.14,
-          -331.645
+          -331.6
         ],
         "worldEnuPositionM": [
-          -482.217,
+          -482.165,
           23.14,
-          331.645
+          331.6
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2035,8 +2035,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          33164.47,
-          -48221.65,
+          33160.04,
+          -48216.5,
           2314.0
         ],
         "rotationPYRDeg": [
@@ -2057,15 +2057,15 @@
       "nameEn": "AIA Tower",
       "file": "landmarks/se-lm-192184199.glb",
       "wgs84": {
-        "lon": 113.540334,
-        "lat": 22.189995,
+        "lon": 113.5403335,
+        "lat": 22.1899946,
         "baseAltM": 19.35
       },
       "threejs": {
         "positionM": [
-          -429.622,
+          -429.674,
           19.35,
-          -276.278
+          -276.234
         ],
         "rotationYDeg": 45.03,
         "scale": [
@@ -2077,14 +2077,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          429.622,
+          429.674,
           19.35,
-          -276.278
+          -276.234
         ],
         "worldEnuPositionM": [
-          -429.622,
+          -429.674,
           19.35,
-          276.278
+          276.234
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2100,8 +2100,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          27627.83,
-          -42962.23,
+          27623.4,
+          -42967.39,
           1935.0
         ],
         "rotationPYRDeg": [
@@ -2119,18 +2119,18 @@
     {
       "id": "se-lm-380360826",
       "name": "第一國際商業中心 Edifício Centro Comercial First Nacional",
-      "nameEn": "Sé Parish Urban Landmark (380360826)",
+      "nameEn": "Building 380360826",
       "file": "landmarks/se-lm-380360826.glb",
       "wgs84": {
-        "lon": 113.549798,
-        "lat": 22.19349,
+        "lon": 113.5497982,
+        "lat": 22.1934902,
         "baseAltM": 23.38
       },
       "threejs": {
         "positionM": [
-          546.361,
+          546.381,
           23.38,
-          -663.289
+          -663.312
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -2142,14 +2142,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -546.361,
+          -546.381,
           23.38,
-          -663.289
+          -663.312
         ],
         "worldEnuPositionM": [
-          546.361,
+          546.381,
           23.38,
-          663.289
+          663.312
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2165,8 +2165,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          66328.95,
-          54636.08,
+          66331.16,
+          54638.14,
           2338.0
         ],
         "rotationPYRDeg": [
@@ -2184,18 +2184,18 @@
     {
       "id": "se-lm-335249718",
       "name": "南成大廈 Edifício Nam Seng",
-      "nameEn": "Sé Parish Urban Landmark (335249718)",
+      "nameEn": "Building 335249718",
       "file": "landmarks/se-lm-335249718.glb",
       "wgs84": {
-        "lon": 113.548132,
-        "lat": 22.192603,
+        "lon": 113.5481322,
+        "lat": 22.1926026,
         "baseAltM": 21.11
       },
       "threejs": {
         "positionM": [
-          374.553,
+          374.574,
           21.11,
-          -565.069
+          -565.025
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -2207,14 +2207,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -374.553,
+          -374.574,
           21.11,
-          -565.069
+          -565.025
         ],
         "worldEnuPositionM": [
-          374.553,
+          374.574,
           21.11,
-          565.069
+          565.025
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2230,8 +2230,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          56506.95,
-          37455.31,
+          56502.52,
+          37457.38,
           2111.0
         ],
         "rotationPYRDeg": [
@@ -2252,15 +2252,15 @@
       "nameEn": "Xin Zhu Building",
       "file": "landmarks/se-lm-453999510.glb",
       "wgs84": {
-        "lon": 113.548942,
-        "lat": 22.194084,
+        "lon": 113.5489416,
+        "lat": 22.1940836,
         "baseAltM": 14.46
       },
       "threejs": {
         "positionM": [
-          458.085,
+          458.044,
           14.46,
-          -729.065
+          -729.02
         ],
         "rotationYDeg": 34.32,
         "scale": [
@@ -2272,14 +2272,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -458.085,
+          -458.044,
           14.46,
-          -729.065
+          -729.02
         ],
         "worldEnuPositionM": [
-          458.085,
+          458.044,
           14.46,
-          729.065
+          729.02
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2295,8 +2295,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          72906.47,
-          45808.51,
+          72902.05,
+          45804.38,
           1446.0
         ],
         "rotationPYRDeg": [
@@ -2314,18 +2314,18 @@
     {
       "id": "se-lm-205784514",
       "name": "怡德商業中心 Edifício Comercial I Tak",
-      "nameEn": "Sé Parish Urban Landmark (205784514)",
+      "nameEn": "Building 205784514",
       "file": "landmarks/se-lm-205784514.glb",
       "wgs84": {
-        "lon": 113.547772,
-        "lat": 22.191492,
+        "lon": 113.5477719,
+        "lat": 22.1914918,
         "baseAltM": 68.78
       },
       "threejs": {
         "positionM": [
-          337.428,
+          337.418,
           68.78,
-          -442.045
+          -442.023
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -2337,14 +2337,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -337.428,
+          -337.418,
           68.78,
-          -442.045
+          -442.023
         ],
         "worldEnuPositionM": [
-          337.428,
+          337.418,
           68.78,
-          442.045
+          442.023
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2360,8 +2360,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          44204.53,
-          33742.78,
+          44202.32,
+          33741.75,
           6878.0
         ],
         "rotationPYRDeg": [
@@ -2379,18 +2379,18 @@
     {
       "id": "se-lm-427420964",
       "name": "澳門維景酒店 Metropark Hotel Macau",
-      "nameEn": "Sé Parish Urban Landmark (427420964)",
+      "nameEn": "Building 427420964",
       "file": "landmarks/se-lm-427420964.glb",
       "wgs84": {
-        "lon": 113.548288,
-        "lat": 22.192221,
+        "lon": 113.5482876,
+        "lat": 22.1922211,
         "baseAltM": 35.47
       },
       "threejs": {
         "positionM": [
-          390.641,
+          390.6,
           35.47,
-          -522.77
+          -522.781
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -2402,14 +2402,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -390.641,
+          -390.6,
           35.47,
-          -522.77
+          -522.781
         ],
         "worldEnuPositionM": [
-          390.641,
+          390.6,
           35.47,
-          522.77
+          522.781
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2425,8 +2425,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          52276.95,
-          39064.08,
+          52278.06,
+          39059.95,
           3547.0
         ],
         "rotationPYRDeg": [
@@ -2444,18 +2444,18 @@
     {
       "id": "se-lm-347053137",
       "name": "中土大廈 Edifício China Civil Plaza",
-      "nameEn": "Sé Parish Urban Landmark (347053137)",
+      "nameEn": "Building 347053137",
       "file": "landmarks/se-lm-347053137.glb",
       "wgs84": {
-        "lon": 113.550105,
-        "lat": 22.188813,
+        "lon": 113.5501052,
+        "lat": 22.1888133,
         "baseAltM": 17.59
       },
       "threejs": {
         "positionM": [
-          578.02,
+          578.041,
           17.59,
-          -145.392
+          -145.425
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -2467,14 +2467,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -578.02,
+          -578.041,
           17.59,
-          -145.392
+          -145.425
         ],
         "worldEnuPositionM": [
-          578.02,
+          578.041,
           17.59,
-          145.392
+          145.425
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2490,8 +2490,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          14539.22,
-          57802.05,
+          14542.54,
+          57804.11,
           1759.0
         ],
         "rotationPYRDeg": [
@@ -2512,15 +2512,15 @@
       "nameEn": "Liaison Office of the Central People's Government in the Macao Special Administrative Region",
       "file": "landmarks/se-lm-380360819.glb",
       "wgs84": {
-        "lon": 113.54953,
-        "lat": 22.194339,
+        "lon": 113.5495298,
+        "lat": 22.1943385,
         "baseAltM": 12.97
       },
       "threejs": {
         "positionM": [
-          518.723,
+          518.702,
           12.97,
-          -757.302
+          -757.246
         ],
         "rotationYDeg": -42.58,
         "scale": [
@@ -2532,14 +2532,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -518.723,
+          -518.702,
           12.97,
-          -757.302
+          -757.246
         ],
         "worldEnuPositionM": [
-          518.723,
+          518.702,
           12.97,
-          757.302
+          757.246
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2555,8 +2555,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          75730.16,
-          51872.31,
+          75724.62,
+          51870.25,
           1297.0
         ],
         "rotationPYRDeg": [
@@ -2577,15 +2577,15 @@
       "nameEn": "Starworld Hotel",
       "file": "landmarks/se-lm-422413329.glb",
       "wgs84": {
-        "lon": 113.548052,
-        "lat": 22.189742,
+        "lon": 113.5480517,
+        "lat": 22.1897422,
         "baseAltM": 9.85
       },
       "threejs": {
         "positionM": [
-          366.303,
+          366.272,
           9.85,
-          -248.263
+          -248.285
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -2597,14 +2597,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -366.303,
+          -366.272,
           9.85,
-          -248.263
+          -248.285
         ],
         "worldEnuPositionM": [
-          366.303,
+          366.272,
           9.85,
-          248.263
+          248.285
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2620,8 +2620,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          24826.29,
-          36630.31,
+          24828.51,
+          36627.21,
           985.0
         ],
         "rotationPYRDeg": [
@@ -2642,15 +2642,15 @@
       "nameEn": "Rio Hotel",
       "file": "landmarks/se-lm-380360822.glb",
       "wgs84": {
-        "lon": 113.549893,
-        "lat": 22.192821,
+        "lon": 113.5498926,
+        "lat": 22.1928213,
         "baseAltM": 28.75
       },
       "threejs": {
         "positionM": [
-          556.158,
+          556.117,
           28.75,
-          -589.209
+          -589.242
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -2662,14 +2662,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -556.158,
+          -556.117,
           28.75,
-          -589.209
+          -589.242
         ],
         "worldEnuPositionM": [
-          556.158,
+          556.117,
           28.75,
-          589.209
+          589.242
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2685,8 +2685,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          58920.92,
-          55615.78,
+          58924.24,
+          55611.65,
           2875.0
         ],
         "rotationPYRDeg": [
@@ -2704,18 +2704,18 @@
     {
       "id": "se-lm-192179976",
       "name": "東南亞商業中心 Tong Nam Ah Central Comércio",
-      "nameEn": "Sé Parish Urban Landmark (192179976)",
+      "nameEn": "Building 192179976",
       "file": "landmarks/se-lm-192179976.glb",
       "wgs84": {
         "lon": 113.551634,
-        "lat": 22.188633,
+        "lat": 22.1886325,
         "baseAltM": 11.0
       },
       "threejs": {
         "positionM": [
           735.7,
           11.0,
-          -125.46
+          -125.405
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -2729,12 +2729,12 @@
         "positionM": [
           -735.7,
           11.0,
-          -125.46
+          -125.405
         ],
         "worldEnuPositionM": [
           735.7,
           11.0,
-          125.46
+          125.405
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2750,7 +2750,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          12546.03,
+          12540.49,
           73569.99,
           1100.0
         ],
@@ -2772,15 +2772,15 @@
       "nameEn": "Holiday Inn Macau",
       "file": "landmarks/se-lm-205784511.glb",
       "wgs84": {
-        "lon": 113.547397,
-        "lat": 22.191362,
+        "lon": 113.5473969,
+        "lat": 22.1913622,
         "baseAltM": 61.79
       },
       "threejs": {
         "positionM": [
-          298.756,
+          298.745,
           61.79,
-          -427.65
+          -427.672
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -2792,14 +2792,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -298.756,
+          -298.745,
           61.79,
-          -427.65
+          -427.672
         ],
         "worldEnuPositionM": [
-          298.756,
+          298.745,
           61.79,
-          427.65
+          427.672
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2815,8 +2815,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          42765.01,
-          29875.56,
+          42767.22,
+          29874.53,
           6179.0
         ],
         "rotationPYRDeg": [
@@ -2834,18 +2834,18 @@
     {
       "id": "se-lm-347053145",
       "name": "光輝集團商業中心 Centro Comercial do Grupo Brilhantismo",
-      "nameEn": "Sé Parish Urban Landmark (347053145)",
+      "nameEn": "Building 347053145",
       "file": "landmarks/se-lm-347053145.glb",
       "wgs84": {
-        "lon": 113.550353,
-        "lat": 22.188178,
+        "lon": 113.5503527,
+        "lat": 22.1881782,
         "baseAltM": 14.87
       },
       "threejs": {
         "positionM": [
-          603.596,
+          603.565,
           14.87,
-          -75.077
+          -75.099
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -2857,14 +2857,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -603.596,
+          -603.565,
           14.87,
-          -75.077
+          -75.099
         ],
         "worldEnuPositionM": [
-          603.596,
+          603.565,
           14.87,
-          75.077
+          75.099
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2880,8 +2880,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          7507.68,
-          60359.57,
+          7509.9,
+          60356.47,
           1487.0
         ],
         "rotationPYRDeg": [
@@ -2902,15 +2902,15 @@
       "nameEn": "Grand Emperor Hotel",
       "file": "landmarks/se-lm-346900297.glb",
       "wgs84": {
-        "lon": 113.540865,
-        "lat": 22.190562,
+        "lon": 113.5408654,
+        "lat": 22.1905625,
         "baseAltM": 15.72
       },
       "threejs": {
         "positionM": [
-          -374.863,
+          -374.821,
           15.72,
-          -339.064
+          -339.119
         ],
         "rotationYDeg": 134.79,
         "scale": [
@@ -2922,14 +2922,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          374.863,
+          374.821,
           15.72,
-          -339.064
+          -339.119
         ],
         "worldEnuPositionM": [
-          -374.863,
+          -374.821,
           15.72,
-          339.064
+          339.119
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2945,8 +2945,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          33906.38,
-          -37486.25,
+          33911.92,
+          -37482.13,
           1572.0
         ],
         "rotationPYRDeg": [
@@ -2964,18 +2964,18 @@
     {
       "id": "se-lm-192179982",
       "name": "建興龍廣場 Praça Kin Heng Long",
-      "nameEn": "Sé Parish Urban Landmark (192179982)",
+      "nameEn": "Building 192179982",
       "file": "landmarks/se-lm-192179982.glb",
       "wgs84": {
-        "lon": 113.551309,
-        "lat": 22.189287,
+        "lon": 113.5513092,
+        "lat": 22.1892874,
         "baseAltM": 19.5
       },
       "threejs": {
         "positionM": [
-          702.184,
+          702.205,
           19.5,
-          -197.88
+          -197.924
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -2987,14 +2987,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -702.184,
+          -702.205,
           19.5,
-          -197.88
+          -197.924
         ],
         "worldEnuPositionM": [
-          702.184,
+          702.205,
           19.5,
-          197.88
+          197.924
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3010,8 +3010,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          19787.95,
-          70218.4,
+          19792.38,
+          70220.46,
           1950.0
         ],
         "rotationPYRDeg": [
@@ -3029,18 +3029,18 @@
     {
       "id": "se-lm-192179989",
       "name": "誠豐商業中心 Centro Comercial Cheng Feng",
-      "nameEn": "Sé Parish Urban Landmark (192179989)",
+      "nameEn": "Building 192179989",
       "file": "landmarks/se-lm-192179989.glb",
       "wgs84": {
-        "lon": 113.551009,
-        "lat": 22.189964,
+        "lon": 113.5510092,
+        "lat": 22.1899639,
         "baseAltM": 30.32
       },
       "threejs": {
         "positionM": [
-          671.246,
+          671.267,
           30.32,
-          -272.846
+          -272.835
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -3052,14 +3052,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -671.246,
+          -671.267,
           30.32,
-          -272.846
+          -272.835
         ],
         "worldEnuPositionM": [
-          671.246,
+          671.267,
           30.32,
-          272.846
+          272.835
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3075,8 +3075,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          27284.56,
-          67124.62,
+          27283.45,
+          67126.69,
           3032.0
         ],
         "rotationPYRDeg": [
@@ -3094,18 +3094,18 @@
     {
       "id": "se-lm-192179980",
       "name": "皇朝廣場 Dynasty Plaza",
-      "nameEn": "Sé Parish Urban Landmark (192179980)",
+      "nameEn": "Building 192179980",
       "file": "landmarks/se-lm-192179980.glb",
       "wgs84": {
-        "lon": 113.549489,
-        "lat": 22.190108,
+        "lon": 113.5494887,
+        "lat": 22.1901079,
         "baseAltM": 18.67
       },
       "threejs": {
         "positionM": [
-          514.495,
+          514.464,
           18.67,
-          -288.791
+          -288.78
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -3117,14 +3117,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -514.495,
+          -514.464,
           18.67,
-          -288.791
+          -288.78
         ],
         "worldEnuPositionM": [
-          514.495,
+          514.464,
           18.67,
-          288.791
+          288.78
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3140,8 +3140,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          28879.11,
-          51449.49,
+          28878.01,
+          51446.4,
           1867.0
         ],
         "rotationPYRDeg": [
@@ -3159,18 +3159,18 @@
     {
       "id": "se-lm-192179990",
       "name": "獲多利中心 Centro Hotline",
-      "nameEn": "Sé Parish Urban Landmark (192179990)",
+      "nameEn": "Building 192179990",
       "file": "landmarks/se-lm-192179990.glb",
       "wgs84": {
-        "lon": 113.549791,
-        "lat": 22.189451,
+        "lon": 113.5497911,
+        "lat": 22.1894506,
         "baseAltM": 17.57
       },
       "threejs": {
         "positionM": [
-          545.639,
+          545.649,
           17.57,
-          -216.04
+          -215.995
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -3182,14 +3182,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -545.639,
+          -545.649,
           17.57,
-          -216.04
+          -215.995
         ],
         "worldEnuPositionM": [
-          545.639,
+          545.649,
           17.57,
-          216.04
+          215.995
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3205,8 +3205,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          21603.97,
-          54563.89,
+          21599.54,
+          54564.93,
           1757.0
         ],
         "rotationPYRDeg": [
@@ -3223,19 +3223,19 @@
     },
     {
       "id": "se-lm-1201888820",
-      "name": "大堂区精品建筑 (1201888820)",
-      "nameEn": "Sé Parish Urban Landmark (1201888820)",
+      "name": "se 建筑 (1201888820)",
+      "nameEn": "Building 1201888820",
       "file": "landmarks/se-lm-1201888820.glb",
       "wgs84": {
-        "lon": 113.54671,
-        "lat": 22.190698,
+        "lon": 113.5467096,
+        "lat": 22.1906985,
         "baseAltM": 45.67
       },
       "threejs": {
         "positionM": [
-          227.908,
+          227.867,
           45.67,
-          -354.123
+          -354.179
         ],
         "rotationYDeg": -156.42,
         "scale": [
@@ -3247,14 +3247,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -227.908,
+          -227.867,
           45.67,
-          -354.123
+          -354.179
         ],
         "worldEnuPositionM": [
-          227.908,
+          227.867,
           45.67,
-          354.123
+          354.179
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3270,8 +3270,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          35412.35,
-          22790.82,
+          35417.89,
+          22786.69,
           4567.0
         ],
         "rotationPYRDeg": [
@@ -3289,16 +3289,16 @@
     {
       "id": "se-lm-457931708",
       "name": "志豪大廈 Edifício Great Will",
-      "nameEn": "Sé Parish Urban Landmark (457931708)",
+      "nameEn": "Building 457931708",
       "file": "landmarks/se-lm-457931708.glb",
       "wgs84": {
-        "lon": 113.541783,
+        "lon": 113.5417828,
         "lat": 22.192881,
         "baseAltM": 26.97
       },
       "threejs": {
         "positionM": [
-          -280.193,
+          -280.214,
           26.97,
           -595.853
         ],
@@ -3312,12 +3312,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          280.193,
+          280.214,
           26.97,
           -595.853
         ],
         "worldEnuPositionM": [
-          -280.193,
+          -280.214,
           26.97,
           595.853
         ],
@@ -3336,7 +3336,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           59585.32,
-          -28019.3,
+          -28021.36,
           2697.0
         ],
         "rotationPYRDeg": [
@@ -3354,18 +3354,18 @@
     {
       "id": "se-lm-205784393",
       "name": "怡景閣 Edifício I Keng",
-      "nameEn": "Sé Parish Urban Landmark (205784393)",
+      "nameEn": "Building 205784393",
       "file": "landmarks/se-lm-205784393.glb",
       "wgs84": {
-        "lon": 113.546511,
-        "lat": 22.191033,
+        "lon": 113.5465113,
+        "lat": 22.1910329,
         "baseAltM": 45.79
       },
       "threejs": {
         "positionM": [
-          207.386,
+          207.417,
           45.79,
-          -391.219
+          -391.208
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -3377,14 +3377,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -207.386,
+          -207.417,
           45.79,
-          -391.219
+          -391.208
         ],
         "worldEnuPositionM": [
-          207.386,
+          207.417,
           45.79,
-          391.219
+          391.208
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3400,8 +3400,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          39121.9,
-          20738.61,
+          39120.79,
+          20741.7,
           4579.0
         ],
         "rotationPYRDeg": [
@@ -3419,18 +3419,18 @@
     {
       "id": "se-lm-205784391",
       "name": "怡珍閣 Edifício I Chan Kok",
-      "nameEn": "Sé Parish Urban Landmark (205784391)",
+      "nameEn": "Building 205784391",
       "file": "landmarks/se-lm-205784391.glb",
       "wgs84": {
-        "lon": 113.546926,
-        "lat": 22.191197,
+        "lon": 113.5469258,
+        "lat": 22.1911967,
         "baseAltM": 51.69
       },
       "threejs": {
         "positionM": [
-          250.183,
+          250.163,
           51.69,
-          -409.379
+          -409.346
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -3442,14 +3442,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -250.183,
+          -250.163,
           51.69,
-          -409.379
+          -409.346
         ],
         "worldEnuPositionM": [
-          250.183,
+          250.163,
           51.69,
-          409.379
+          409.346
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3465,8 +3465,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          40937.92,
-          25018.33,
+          40934.59,
+          25016.27,
           5169.0
         ],
         "rotationPYRDeg": [
@@ -3487,15 +3487,15 @@
       "nameEn": "Macau Landmark",
       "file": "landmarks/se-lm-205784466.glb",
       "wgs84": {
-        "lon": 113.549094,
-        "lat": 22.191444,
+        "lon": 113.5490945,
+        "lat": 22.1914438,
         "baseAltM": 24.33
       },
       "threejs": {
         "positionM": [
-          473.76,
+          473.812,
           24.33,
-          -436.73
+          -436.708
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -3507,14 +3507,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -473.76,
+          -473.812,
           24.33,
-          -436.73
+          -436.708
         ],
         "worldEnuPositionM": [
-          473.76,
+          473.812,
           24.33,
-          436.73
+          436.708
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3530,8 +3530,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          43673.02,
-          47376.02,
+          43670.8,
+          47381.18,
           2433.0
         ],
         "rotationPYRDeg": [
@@ -3549,7 +3549,7 @@
     {
       "id": "se-lm-205784534",
       "name": "怡寶閣",
-      "nameEn": "Sé Parish Urban Landmark (205784534)",
+      "nameEn": "Building 205784534",
       "file": "landmarks/se-lm-205784534.glb",
       "wgs84": {
         "lon": 113.547532,
@@ -3614,18 +3614,18 @@
     {
       "id": "se-lm-205784373",
       "name": "新東方置地酒店 New Orient Landmark Hotel",
-      "nameEn": "Sé Parish Urban Landmark (205784373)",
+      "nameEn": "Building 205784373",
       "file": "landmarks/se-lm-205784373.glb",
       "wgs84": {
-        "lon": 113.548631,
-        "lat": 22.191267,
+        "lon": 113.5486315,
+        "lat": 22.1912669,
         "baseAltM": 47.55
       },
       "threejs": {
         "positionM": [
-          426.013,
+          426.065,
           47.55,
-          -417.13
+          -417.119
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -3637,14 +3637,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -426.013,
+          -426.065,
           47.55,
-          -417.13
+          -417.119
         ],
         "worldEnuPositionM": [
-          426.013,
+          426.065,
           47.55,
-          417.13
+          417.119
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3660,8 +3660,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          41713.05,
-          42601.29,
+          41711.94,
+          42606.45,
           4755.0
         ],
         "rotationPYRDeg": [
@@ -3682,15 +3682,15 @@
       "nameEn": "New Orient Landmark Hotel",
       "file": "landmarks/se-lm-205784375.glb",
       "wgs84": {
-        "lon": 113.548519,
-        "lat": 22.191252,
+        "lon": 113.5485187,
+        "lat": 22.1912522,
         "baseAltM": 54.82
       },
       "threejs": {
         "positionM": [
-          414.463,
+          414.432,
           54.82,
-          -415.469
+          -415.492
         ],
         "rotationYDeg": 164.44,
         "scale": [
@@ -3702,14 +3702,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -414.463,
+          -414.432,
           54.82,
-          -415.469
+          -415.492
         ],
         "worldEnuPositionM": [
-          414.463,
+          414.432,
           54.82,
-          415.469
+          415.492
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3725,8 +3725,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          41546.95,
-          41446.28,
+          41549.16,
+          41443.19,
           5482.0
         ],
         "rotationPYRDeg": [
@@ -3743,19 +3743,19 @@
     },
     {
       "id": "se-lm-1204412823",
-      "name": "大堂区精品建筑 (1204412823)",
-      "nameEn": "Sé Parish Urban Landmark (1204412823)",
+      "name": "se 建筑 (1204412823)",
+      "nameEn": "Building 1204412823",
       "file": "landmarks/se-lm-1204412823.glb",
       "wgs84": {
-        "lon": 113.540958,
-        "lat": 22.192646,
+        "lon": 113.5409584,
+        "lat": 22.1926458,
         "baseAltM": 28.65
       },
       "threejs": {
         "positionM": [
-          -365.272,
+          -365.231,
           28.65,
-          -569.831
+          -569.809
         ],
         "rotationYDeg": 49.6,
         "scale": [
@@ -3767,14 +3767,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          365.272,
+          365.231,
           28.65,
-          -569.831
+          -569.809
         ],
         "worldEnuPositionM": [
-          -365.272,
+          -365.231,
           28.65,
-          569.831
+          569.809
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3790,8 +3790,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          56983.1,
-          -36527.18,
+          56980.88,
+          -36523.06,
           2865.0
         ],
         "rotationPYRDeg": [
@@ -3812,15 +3812,15 @@
       "nameEn": "Emperor Hotel Macau",
       "file": "landmarks/se-lm-205784481.glb",
       "wgs84": {
-        "lon": 113.547973,
-        "lat": 22.191032,
+        "lon": 113.5479725,
+        "lat": 22.1910323,
         "baseAltM": 56.56
       },
       "threejs": {
         "positionM": [
-          358.156,
+          358.105,
           56.56,
-          -391.108
+          -391.141
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -3832,14 +3832,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -358.156,
+          -358.105,
           56.56,
-          -391.108
+          -391.141
         ],
         "worldEnuPositionM": [
-          358.156,
+          358.105,
           56.56,
-          391.108
+          391.141
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3855,8 +3855,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          39110.82,
-          35815.61,
+          39114.15,
+          35810.46,
           5656.0
         ],
         "rotationPYRDeg": [
@@ -3874,18 +3874,18 @@
     {
       "id": "se-lm-205784478",
       "name": "總統酒店 Hotel Presidente",
-      "nameEn": "Sé Parish Urban Landmark (205784478)",
+      "nameEn": "Building 205784478",
       "file": "landmarks/se-lm-205784478.glb",
       "wgs84": {
-        "lon": 113.546929,
-        "lat": 22.190319,
+        "lon": 113.5469291,
+        "lat": 22.1903185,
         "baseAltM": 26.14
       },
       "threejs": {
         "positionM": [
-          250.493,
+          250.503,
           26.14,
-          -312.156
+          -312.1
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -3897,14 +3897,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -250.493,
+          -250.503,
           26.14,
-          -312.156
+          -312.1
         ],
         "worldEnuPositionM": [
-          250.493,
+          250.503,
           26.14,
-          312.156
+          312.1
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3920,8 +3920,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          31215.58,
-          25049.27,
+          31210.04,
+          25050.3,
           2614.0
         ],
         "rotationPYRDeg": [
@@ -3938,19 +3938,19 @@
     },
     {
       "id": "se-lm-807699988",
-      "name": "大堂区精品建筑 (807699988)",
-      "nameEn": "Sé Parish Urban Landmark (807699988)",
+      "name": "se 建筑 (807699988)",
+      "nameEn": "Building 807699988",
       "file": "landmarks/se-lm-807699988.glb",
       "wgs84": {
         "lon": 113.544373,
-        "lat": 22.190081,
+        "lat": 22.1900806,
         "baseAltM": 22.97
       },
       "threejs": {
         "positionM": [
           -13.097,
           22.97,
-          -285.801
+          -285.757
         ],
         "rotationYDeg": 214.79,
         "scale": [
@@ -3964,12 +3964,12 @@
         "positionM": [
           13.097,
           22.97,
-          -285.801
+          -285.757
         ],
         "worldEnuPositionM": [
           -13.097,
           22.97,
-          285.801
+          285.757
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3985,7 +3985,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          28580.14,
+          28575.71,
           -1309.7,
           2297.0
         ],
@@ -4004,18 +4004,18 @@
     {
       "id": "se-lm-377732395",
       "name": "華榕大廈 Edifício Va Iong",
-      "nameEn": "Sé Parish Urban Landmark (377732395)",
+      "nameEn": "Building 377732395",
       "file": "landmarks/se-lm-377732395.glb",
       "wgs84": {
-        "lon": 113.542308,
-        "lat": 22.190428,
+        "lon": 113.5423077,
+        "lat": 22.1904284,
         "baseAltM": 11.86
       },
       "threejs": {
         "positionM": [
-          -226.052,
+          -226.083,
           11.86,
-          -324.226
+          -324.27
         ],
         "rotationYDeg": -45.08,
         "scale": [
@@ -4027,14 +4027,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          226.052,
+          226.083,
           11.86,
-          -324.226
+          -324.27
         ],
         "worldEnuPositionM": [
-          -226.052,
+          -226.083,
           11.86,
-          324.226
+          324.27
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4050,8 +4050,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          32422.56,
-          -22605.19,
+          32426.99,
+          -22608.28,
           1186.0
         ],
         "rotationPYRDeg": [
@@ -4069,18 +4069,18 @@
     {
       "id": "se-lm-205784395",
       "name": "保怡中心 Edifício Royal Center",
-      "nameEn": "Sé Parish Urban Landmark (205784395)",
+      "nameEn": "Building 205784395",
       "file": "landmarks/se-lm-205784395.glb",
       "wgs84": {
-        "lon": 113.547215,
-        "lat": 22.191867,
+        "lon": 113.5472146,
+        "lat": 22.1918669,
         "baseAltM": 46.51
       },
       "threejs": {
         "positionM": [
-          279.987,
+          279.945,
           46.51,
-          -483.57
+          -483.559
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -4092,14 +4092,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -279.987,
+          -279.945,
           46.51,
-          -483.57
+          -483.559
         ],
         "worldEnuPositionM": [
-          279.987,
+          279.945,
           46.51,
-          483.57
+          483.559
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4115,8 +4115,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          48357.01,
-          27998.67,
+          48355.91,
+          27994.55,
           4651.0
         ],
         "rotationPYRDeg": [
@@ -4134,18 +4134,18 @@
     {
       "id": "se-lm-377732394",
       "name": "群發花園 Edifício Kuan Fat Fa Yuen",
-      "nameEn": "Sé Parish Urban Landmark (377732394)",
+      "nameEn": "Building 377732394",
       "file": "landmarks/se-lm-377732394.glb",
       "wgs84": {
-        "lon": 113.542576,
-        "lat": 22.190176,
+        "lon": 113.5425759,
+        "lat": 22.1901765,
         "baseAltM": 12.53
       },
       "threejs": {
         "positionM": [
-          -198.414,
+          -198.424,
           12.53,
-          -296.321
+          -296.376
         ],
         "rotationYDeg": -45.63,
         "scale": [
@@ -4157,14 +4157,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          198.414,
+          198.424,
           12.53,
-          -296.321
+          -296.376
         ],
         "worldEnuPositionM": [
-          -198.414,
+          -198.424,
           12.53,
-          296.321
+          296.376
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4180,8 +4180,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          29632.1,
-          -19841.42,
+          29637.63,
+          -19842.45,
           1253.0
         ],
         "rotationPYRDeg": [
@@ -4199,18 +4199,18 @@
     {
       "id": "se-lm-785853994",
       "name": "東望洋大廈 Edifício Ocean View",
-      "nameEn": "Sé Parish Urban Landmark (785853994)",
+      "nameEn": "Building 785853994",
       "file": "landmarks/se-lm-785853994.glb",
       "wgs84": {
-        "lon": 113.546716,
-        "lat": 22.19531,
+        "lon": 113.5467157,
+        "lat": 22.1953102,
         "baseAltM": 43.45
       },
       "threejs": {
         "positionM": [
-          228.527,
+          228.496,
           43.45,
-          -864.823
+          -864.845
         ],
         "rotationYDeg": 216.76,
         "scale": [
@@ -4222,14 +4222,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -228.527,
+          -228.496,
           43.45,
-          -864.823
+          -864.845
         ],
         "worldEnuPositionM": [
-          228.527,
+          228.496,
           43.45,
-          864.823
+          864.845
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4245,8 +4245,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          86482.32,
-          22852.69,
+          86484.53,
+          22849.6,
           4345.0
         ],
         "rotationPYRDeg": [
@@ -4264,18 +4264,18 @@
     {
       "id": "se-lm-750519667",
       "name": "利高大廈 Edifício Lei Kou",
-      "nameEn": "Sé Parish Urban Landmark (750519667)",
+      "nameEn": "Building 750519667",
       "file": "landmarks/se-lm-750519667.glb",
       "wgs84": {
-        "lon": 113.543548,
-        "lat": 22.1923,
+        "lon": 113.5435481,
+        "lat": 22.1922995,
         "baseAltM": 16.15
       },
       "threejs": {
         "positionM": [
-          -98.176,
+          -98.166,
           16.15,
-          -531.517
+          -531.462
         ],
         "rotationYDeg": -44.69,
         "scale": [
@@ -4287,14 +4287,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          98.176,
+          98.166,
           16.15,
-          -531.517
+          -531.462
         ],
         "worldEnuPositionM": [
-          -98.176,
+          -98.166,
           16.15,
-          531.517
+          531.462
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4310,8 +4310,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          53151.74,
-          -9817.58,
+          53146.21,
+          -9816.55,
           1615.0
         ],
         "rotationPYRDeg": [
@@ -4329,18 +4329,18 @@
     {
       "id": "se-lm-205784521",
       "name": "中華廣場 Edifício China Plaza",
-      "nameEn": "Sé Parish Urban Landmark (205784521)",
+      "nameEn": "Building 205784521",
       "file": "landmarks/se-lm-205784521.glb",
       "wgs84": {
-        "lon": 113.542939,
-        "lat": 22.192483,
+        "lon": 113.5429393,
+        "lat": 22.1924831,
         "baseAltM": 25.41
       },
       "threejs": {
         "positionM": [
-          -160.979,
+          -160.949,
           25.41,
-          -551.782
+          -551.793
         ],
         "rotationYDeg": 45.34,
         "scale": [
@@ -4352,14 +4352,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          160.979,
+          160.949,
           25.41,
-          -551.782
+          -551.793
         ],
         "worldEnuPositionM": [
-          -160.979,
+          -160.949,
           25.41,
-          551.782
+          551.793
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4375,8 +4375,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          55178.15,
-          -16097.95,
+          55179.26,
+          -16094.85,
           2541.0
         ],
         "rotationPYRDeg": [
@@ -4394,7 +4394,7 @@
     {
       "id": "se-lm-750519666",
       "name": "利富大廈 Edifício Lei Fu",
-      "nameEn": "Sé Parish Urban Landmark (750519666)",
+      "nameEn": "Building 750519666",
       "file": "landmarks/se-lm-750519666.glb",
       "wgs84": {
         "lon": 113.543353,
@@ -4462,15 +4462,15 @@
       "nameEn": "New Yaohan",
       "file": "landmarks/se-lm-346900294.glb",
       "wgs84": {
-        "lon": 113.540407,
-        "lat": 22.190985,
+        "lon": 113.5404073,
+        "lat": 22.1909852,
         "baseAltM": 19.26
       },
       "threejs": {
         "positionM": [
-          -422.094,
+          -422.063,
           19.26,
-          -385.904
+          -385.926
         ],
         "rotationYDeg": 135.65,
         "scale": [
@@ -4482,14 +4482,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          422.094,
+          422.063,
           19.26,
-          -385.904
+          -385.926
         ],
         "worldEnuPositionM": [
-          -422.094,
+          -422.063,
           19.26,
-          385.904
+          385.926
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4505,8 +4505,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          38590.38,
-          -42209.42,
+          38592.59,
+          -42206.32,
           1926.0
         ],
         "rotationPYRDeg": [
@@ -4527,15 +4527,15 @@
       "nameEn": "The Macau Square",
       "file": "landmarks/se-lm-377932737.glb",
       "wgs84": {
-        "lon": 113.541285,
-        "lat": 22.191404,
+        "lon": 113.5412849,
+        "lat": 22.1914044,
         "baseAltM": 16.75
       },
       "threejs": {
         "positionM": [
-          -331.55,
+          -331.56,
           16.75,
-          -432.301
+          -432.345
         ],
         "rotationYDeg": 134.85,
         "scale": [
@@ -4547,14 +4547,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          331.55,
+          331.56,
           16.75,
-          -432.301
+          -432.345
         ],
         "worldEnuPositionM": [
-          -331.55,
+          -331.56,
           16.75,
-          432.301
+          432.345
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4570,8 +4570,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          43230.08,
-          -33154.97,
+          43234.51,
+          -33156.0,
           1675.0
         ],
         "rotationPYRDeg": [
@@ -4588,19 +4588,19 @@
     },
     {
       "id": "se-lm-1190152651",
-      "name": "大堂区精品建筑 (1190152651)",
-      "nameEn": "Sé Parish Urban Landmark (1190152651)",
+      "name": "se 建筑 (1190152651)",
+      "nameEn": "Building 1190152651",
       "file": "landmarks/se-lm-1190152651.glb",
       "wgs84": {
-        "lon": 113.547006,
-        "lat": 22.19551,
+        "lon": 113.5470063,
+        "lat": 22.1955103,
         "baseAltM": 44.86
       },
       "threejs": {
         "positionM": [
-          258.433,
+          258.464,
           44.86,
-          -886.97
+          -887.003
         ],
         "rotationYDeg": -87.46,
         "scale": [
@@ -4612,14 +4612,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -258.433,
+          -258.464,
           44.86,
-          -886.97
+          -887.003
         ],
         "worldEnuPositionM": [
-          258.433,
+          258.464,
           44.86,
-          886.97
+          887.003
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4635,8 +4635,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          88696.97,
-          25843.34,
+          88700.29,
+          25846.44,
           4486.0
         ],
         "rotationPYRDeg": [
@@ -4654,18 +4654,18 @@
     {
       "id": "se-lm-330238654",
       "name": "才能商業中心 Centro Comercial Talento",
-      "nameEn": "Sé Parish Urban Landmark (330238654)",
+      "nameEn": "Building 330238654",
       "file": "landmarks/se-lm-330238654.glb",
       "wgs84": {
-        "lon": 113.543199,
-        "lat": 22.192976,
+        "lon": 113.5431986,
+        "lat": 22.1929759,
         "baseAltM": 25.07
       },
       "threejs": {
         "positionM": [
-          -134.167,
+          -134.208,
           25.07,
-          -606.373
+          -606.362
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -4677,14 +4677,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          134.167,
+          134.208,
           25.07,
-          -606.373
+          -606.362
         ],
         "worldEnuPositionM": [
-          -134.167,
+          -134.208,
           25.07,
-          606.373
+          606.362
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4700,8 +4700,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          60637.28,
-          -13416.67,
+          60636.17,
+          -13420.8,
           2507.0
         ],
         "rotationPYRDeg": [
@@ -4718,19 +4718,19 @@
     },
     {
       "id": "se-lm-1303673991",
-      "name": "大堂区精品建筑 (1303673991)",
-      "nameEn": "Sé Parish Urban Landmark (1303673991)",
+      "name": "se 建筑 (1303673991)",
+      "nameEn": "Building 1303673991",
       "file": "landmarks/se-lm-1303673991.glb",
       "wgs84": {
-        "lon": 113.543757,
-        "lat": 22.191827,
+        "lon": 113.5437568,
+        "lat": 22.1918271,
         "baseAltM": 14.01
       },
       "threejs": {
         "positionM": [
-          -76.623,
+          -76.643,
           14.01,
-          -479.141
+          -479.152
         ],
         "rotationYDeg": -43.22,
         "scale": [
@@ -4742,14 +4742,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          76.623,
+          76.643,
           14.01,
-          -479.141
+          -479.152
         ],
         "worldEnuPositionM": [
-          -76.623,
+          -76.643,
           14.01,
-          479.141
+          479.152
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4765,8 +4765,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          47914.08,
-          -7662.25,
+          47915.19,
+          -7664.31,
           1401.0
         ],
         "rotationPYRDeg": [
@@ -4787,15 +4787,15 @@
       "nameEn": "Judiciary Police Building",
       "file": "landmarks/se-lm-654134260.glb",
       "wgs84": {
-        "lon": 113.551265,
-        "lat": 22.192093,
+        "lon": 113.5512655,
+        "lat": 22.1920925,
         "baseAltM": 43.17
       },
       "threejs": {
         "positionM": [
-          697.646,
+          697.698,
           43.17,
-          -508.596
+          -508.54
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -4807,14 +4807,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -697.646,
+          -697.698,
           43.17,
-          -508.596
+          -508.54
         ],
         "worldEnuPositionM": [
-          697.646,
+          697.698,
           43.17,
-          508.596
+          508.54
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4830,8 +4830,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          50859.57,
-          69764.65,
+          50854.04,
+          69769.8,
           4317.0
         ],
         "rotationPYRDeg": [
@@ -4848,19 +4848,19 @@
     },
     {
       "id": "se-lm-1201888819",
-      "name": "大堂区精品建筑 (1201888819)",
-      "nameEn": "Sé Parish Urban Landmark (1201888819)",
+      "name": "se 建筑 (1201888819)",
+      "nameEn": "Building 1201888819",
       "file": "landmarks/se-lm-1201888819.glb",
       "wgs84": {
-        "lon": 113.545632,
-        "lat": 22.190091,
+        "lon": 113.5456321,
+        "lat": 22.1900911,
         "baseAltM": 38.32
       },
       "threejs": {
         "positionM": [
-          116.738,
+          116.749,
           38.32,
-          -286.909
+          -286.92
         ],
         "rotationYDeg": -156.05,
         "scale": [
@@ -4872,14 +4872,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -116.738,
+          -116.749,
           38.32,
-          -286.909
+          -286.92
         ],
         "worldEnuPositionM": [
-          116.738,
+          116.749,
           38.32,
-          286.909
+          286.92
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4895,8 +4895,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          28690.87,
-          11673.85,
+          28691.98,
+          11674.88,
           3832.0
         ],
         "rotationPYRDeg": [
@@ -4917,15 +4917,15 @@
       "nameEn": "BNU Building",
       "file": "landmarks/se-lm-427432605.glb",
       "wgs84": {
-        "lon": 113.540769,
-        "lat": 22.192619,
+        "lon": 113.5407693,
+        "lat": 22.1926193,
         "baseAltM": 30.0
       },
       "threejs": {
         "positionM": [
-          -384.763,
+          -384.732,
           30.0,
-          -566.841
+          -566.874
         ],
         "rotationYDeg": 44.84,
         "scale": [
@@ -4937,14 +4937,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          384.763,
+          384.732,
           30.0,
-          -566.841
+          -566.874
         ],
         "worldEnuPositionM": [
-          -384.763,
+          -384.732,
           30.0,
-          566.841
+          566.874
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4960,8 +4960,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          56684.12,
-          -38476.26,
+          56687.44,
+          -38473.17,
           3000.0
         ],
         "rotationPYRDeg": [
@@ -4979,18 +4979,18 @@
     {
       "id": "se-lm-427432595",
       "name": "時代商業中心 Edifício Comercial Si Toi",
-      "nameEn": "Sé Parish Urban Landmark (427432595)",
+      "nameEn": "Building 427432595",
       "file": "landmarks/se-lm-427432595.glb",
       "wgs84": {
-        "lon": 113.541394,
-        "lat": 22.192804,
+        "lon": 113.5413941,
+        "lat": 22.1928039,
         "baseAltM": 27.05
       },
       "threejs": {
         "positionM": [
-          -320.309,
+          -320.299,
           27.05,
-          -587.327
+          -587.316
         ],
         "rotationYDeg": 75.6,
         "scale": [
@@ -5002,14 +5002,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          320.309,
+          320.299,
           27.05,
-          -587.327
+          -587.316
         ],
         "worldEnuPositionM": [
-          -320.309,
+          -320.299,
           27.05,
-          587.327
+          587.316
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5025,8 +5025,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          58732.68,
-          -32030.89,
+          58731.57,
+          -32029.86,
           2705.0
         ],
         "rotationPYRDeg": [
@@ -5044,16 +5044,16 @@
     {
       "id": "se-lm-403988863",
       "name": "內外科大樓 Edifício da Clínica Médico-Cirúrgica",
-      "nameEn": "Sé Parish Urban Landmark (403988863)",
+      "nameEn": "Building 403988863",
       "file": "landmarks/se-lm-403988863.glb",
       "wgs84": {
-        "lon": 113.54694,
+        "lon": 113.5469403,
         "lat": 22.194516,
         "baseAltM": 46.41
       },
       "threejs": {
         "positionM": [
-          251.627,
+          251.658,
           46.41,
           -776.901
         ],
@@ -5067,12 +5067,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -251.627,
+          -251.658,
           46.41,
           -776.901
         ],
         "worldEnuPositionM": [
-          251.627,
+          251.658,
           46.41,
           776.901
         ],
@@ -5091,7 +5091,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           77690.13,
-          25162.71,
+          25165.8,
           4641.0
         ],
         "rotationPYRDeg": [
@@ -5109,18 +5109,18 @@
     {
       "id": "se-lm-376509791",
       "name": "雙鑽 The Carat",
-      "nameEn": "Sé Parish Urban Landmark (376509791)",
+      "nameEn": "Building 376509791",
       "file": "landmarks/se-lm-376509791.glb",
       "wgs84": {
-        "lon": 113.552885,
-        "lat": 22.187586,
+        "lon": 113.5528853,
+        "lat": 22.1875859,
         "baseAltM": 8.58
       },
       "threejs": {
         "positionM": [
-          864.71,
+          864.741,
           8.58,
-          -9.523
+          -9.512
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -5132,14 +5132,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -864.71,
+          -864.741,
           8.58,
-          -9.523
+          -9.512
         ],
         "worldEnuPositionM": [
-          864.71,
+          864.741,
           8.58,
-          9.523
+          9.512
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5155,8 +5155,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          952.3,
-          86471.04,
+          951.19,
+          86474.13,
           858.0
         ],
         "rotationPYRDeg": [
@@ -5174,18 +5174,18 @@
     {
       "id": "se-lm-723823479",
       "name": "怡美大廈 Edifício Yi Mei",
-      "nameEn": "Sé Parish Urban Landmark (723823479)",
+      "nameEn": "Building 723823479",
       "file": "landmarks/se-lm-723823479.glb",
       "wgs84": {
-        "lon": 113.542549,
-        "lat": 22.193384,
+        "lon": 113.5425489,
+        "lat": 22.1933844,
         "baseAltM": 27.04
       },
       "threejs": {
         "positionM": [
-          -201.199,
+          -201.209,
           27.04,
-          -651.552
+          -651.596
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -5197,14 +5197,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          201.199,
+          201.209,
           27.04,
-          -651.552
+          -651.596
         ],
         "worldEnuPositionM": [
-          -201.199,
+          -201.209,
           27.04,
-          651.552
+          651.596
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5220,8 +5220,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          65155.18,
-          -20119.86,
+          65159.61,
+          -20120.89,
           2704.0
         ],
         "rotationPYRDeg": [
@@ -5239,18 +5239,18 @@
     {
       "id": "se-lm-377732398",
       "name": "群禧閣 Edifício Jubilee Court",
-      "nameEn": "Sé Parish Urban Landmark (377732398)",
+      "nameEn": "Building 377732398",
       "file": "landmarks/se-lm-377732398.glb",
       "wgs84": {
-        "lon": 113.548025,
-        "lat": 22.190644,
+        "lon": 113.5480251,
+        "lat": 22.1906435,
         "baseAltM": 23.14
       },
       "threejs": {
         "positionM": [
-          363.519,
+          363.529,
           23.14,
-          -348.144
+          -348.089
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -5262,14 +5262,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -363.519,
+          -363.529,
           23.14,
-          -348.144
+          -348.089
         ],
         "worldEnuPositionM": [
-          363.519,
+          363.529,
           23.14,
-          348.144
+          348.089
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5285,8 +5285,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          34814.39,
-          36351.87,
+          34808.86,
+          36352.9,
           2314.0
         ],
         "rotationPYRDeg": [
@@ -5304,18 +5304,18 @@
     {
       "id": "se-lm-457931709",
       "name": "大華大廈 Edifício Tai Wah",
-      "nameEn": "Sé Parish Urban Landmark (457931709)",
+      "nameEn": "Building 457931709",
       "file": "landmarks/se-lm-457931709.glb",
       "wgs84": {
-        "lon": 113.542067,
-        "lat": 22.192978,
+        "lon": 113.5420673,
+        "lat": 22.1929779,
         "baseAltM": 27.01
       },
       "threejs": {
         "positionM": [
-          -250.905,
+          -250.874,
           27.01,
-          -606.594
+          -606.583
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -5327,14 +5327,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          250.905,
+          250.874,
           27.01,
-          -606.594
+          -606.583
         ],
         "worldEnuPositionM": [
-          -250.905,
+          -250.874,
           27.01,
-          606.594
+          606.583
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5350,8 +5350,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          60659.43,
-          -25090.52,
+          60658.32,
+          -25087.43,
           2701.0
         ],
         "rotationPYRDeg": [
@@ -5369,18 +5369,18 @@
     {
       "id": "se-lm-457934356",
       "name": "中建商業大廈 Edifício Comercial Chong Kin",
-      "nameEn": "Sé Parish Urban Landmark (457934356)",
+      "nameEn": "Building 457934356",
       "file": "landmarks/se-lm-457934356.glb",
       "wgs84": {
-        "lon": 113.543654,
-        "lat": 22.193544,
+        "lon": 113.5436542,
+        "lat": 22.1935443,
         "baseAltM": 25.47
       },
       "threejs": {
         "positionM": [
-          -87.244,
+          -87.224,
           25.47,
-          -669.269
+          -669.302
         ],
         "rotationYDeg": -104.53,
         "scale": [
@@ -5392,14 +5392,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          87.244,
+          87.224,
           25.47,
-          -669.269
+          -669.302
         ],
         "worldEnuPositionM": [
-          -87.244,
+          -87.224,
           25.47,
-          669.269
+          669.302
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5415,8 +5415,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          66926.9,
-          -8724.45,
+          66930.23,
+          -8722.39,
           2547.0
         ],
         "rotationPYRDeg": [
@@ -5437,13 +5437,13 @@
       "nameEn": "Hotel Fortuna",
       "file": "landmarks/se-lm-347053192.glb",
       "wgs84": {
-        "lon": 113.546104,
+        "lon": 113.5461043,
         "lat": 22.190477,
         "baseAltM": 44.16
       },
       "threejs": {
         "positionM": [
-          165.414,
+          165.445,
           44.16,
           -329.652
         ],
@@ -5457,12 +5457,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -165.414,
+          -165.445,
           44.16,
           -329.652
         ],
         "worldEnuPositionM": [
-          165.414,
+          165.445,
           44.16,
           329.652
         ],
@@ -5481,7 +5481,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           32965.15,
-          16541.39,
+          16544.48,
           4416.0
         ],
         "rotationPYRDeg": [
@@ -5499,18 +5499,18 @@
     {
       "id": "se-lm-427420966",
       "name": "海冠中心 Edifício Marina Plaza",
-      "nameEn": "Sé Parish Urban Landmark (427420966)",
+      "nameEn": "Building 427420966",
       "file": "landmarks/se-lm-427420966.glb",
       "wgs84": {
-        "lon": 113.547931,
-        "lat": 22.19208,
+        "lon": 113.5479312,
+        "lat": 22.1920802,
         "baseAltM": 51.54
       },
       "threejs": {
         "positionM": [
-          353.825,
+          353.845,
           51.54,
-          -507.156
+          -507.178
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -5522,14 +5522,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -353.825,
+          -353.845,
           51.54,
-          -507.156
+          -507.178
         ],
         "worldEnuPositionM": [
-          353.825,
+          353.845,
           51.54,
-          507.156
+          507.178
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5545,8 +5545,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          50715.62,
-          35382.48,
+          50717.84,
+          35384.55,
           5154.0
         ],
         "rotationPYRDeg": [
@@ -5564,18 +5564,18 @@
     {
       "id": "se-lm-205784513",
       "name": "澳門中華總商會大廈 Edifício da Associação Comercial de Macau",
-      "nameEn": "Sé Parish Urban Landmark (205784513)",
+      "nameEn": "Building 205784513",
       "file": "landmarks/se-lm-205784513.glb",
       "wgs84": {
-        "lon": 113.547492,
-        "lat": 22.192035,
+        "lon": 113.5474918,
+        "lat": 22.1920346,
         "baseAltM": 49.54
       },
       "threejs": {
         "positionM": [
-          308.553,
+          308.532,
           49.54,
-          -502.173
+          -502.129
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -5587,14 +5587,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -308.553,
+          -308.532,
           49.54,
-          -502.173
+          -502.129
         ],
         "worldEnuPositionM": [
-          308.553,
+          308.532,
           49.54,
-          502.173
+          502.129
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5610,8 +5610,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          50217.32,
-          30855.26,
+          50212.89,
+          30853.2,
           4954.0
         ],
         "rotationPYRDeg": [
@@ -5629,18 +5629,18 @@
     {
       "id": "se-lm-347053232",
       "name": "金輝閣 Edifício Kam Fai Kok",
-      "nameEn": "Sé Parish Urban Landmark (347053232)",
+      "nameEn": "Building 347053232",
       "file": "landmarks/se-lm-347053232.glb",
       "wgs84": {
-        "lon": 113.546096,
-        "lat": 22.189961,
+        "lon": 113.5460962,
+        "lat": 22.1899613,
         "baseAltM": 26.15
       },
       "threejs": {
         "positionM": [
-          164.589,
+          164.61,
           26.15,
-          -272.513
+          -272.547
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -5652,14 +5652,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -164.589,
+          -164.61,
           26.15,
-          -272.513
+          -272.547
         ],
         "worldEnuPositionM": [
-          164.589,
+          164.61,
           26.15,
-          272.513
+          272.547
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5675,8 +5675,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          27251.34,
-          16458.89,
+          27254.66,
+          16460.95,
           2615.0
         ],
         "rotationPYRDeg": [
@@ -5693,19 +5693,19 @@
     },
     {
       "id": "se-lm-335249720",
-      "name": "大堂区精品建筑 (335249720)",
-      "nameEn": "Sé Parish Urban Landmark (335249720)",
+      "name": "se 建筑 (335249720)",
+      "nameEn": "Building 335249720",
       "file": "landmarks/se-lm-335249720.glb",
       "wgs84": {
-        "lon": 113.548455,
-        "lat": 22.192736,
+        "lon": 113.5484549,
+        "lat": 22.1927361,
         "baseAltM": 19.33
       },
       "threejs": {
         "positionM": [
-          407.863,
+          407.852,
           19.33,
-          -579.797
+          -579.808
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -5717,14 +5717,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -407.863,
+          -407.852,
           19.33,
-          -579.797
+          -579.808
         ],
         "worldEnuPositionM": [
-          407.863,
+          407.852,
           19.33,
-          579.797
+          579.808
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5740,8 +5740,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          57979.69,
-          40786.28,
+          57980.8,
+          40785.25,
           1933.0
         ],
         "rotationPYRDeg": [
@@ -5759,18 +5759,18 @@
     {
       "id": "se-lm-347053230",
       "name": "金碧閣 Edifício Kam Pek Kok",
-      "nameEn": "Sé Parish Urban Landmark (347053230)",
+      "nameEn": "Building 347053230",
       "file": "landmarks/se-lm-347053230.glb",
       "wgs84": {
-        "lon": 113.546237,
-        "lat": 22.190233,
+        "lon": 113.5462367,
+        "lat": 22.1902333,
         "baseAltM": 36.3
       },
       "threejs": {
         "positionM": [
-          179.13,
+          179.099,
           36.3,
-          -302.633
+          -302.666
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -5782,14 +5782,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -179.13,
+          -179.099,
           36.3,
-          -302.633
+          -302.666
         ],
         "worldEnuPositionM": [
-          179.13,
+          179.099,
           36.3,
-          302.633
+          302.666
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5805,8 +5805,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          30263.27,
-          17912.96,
+          30266.6,
+          17909.87,
           3630.0
         ],
         "rotationPYRDeg": [
@@ -5824,18 +5824,18 @@
     {
       "id": "se-lm-422643401",
       "name": "皇子商業大廈 Edifício Comercial Infante",
-      "nameEn": "Sé Parish Urban Landmark (422643401)",
+      "nameEn": "Building 422643401",
       "file": "landmarks/se-lm-422643401.glb",
       "wgs84": {
-        "lon": 113.541413,
-        "lat": 22.192067,
+        "lon": 113.5414131,
+        "lat": 22.1920674,
         "baseAltM": 23.07
       },
       "threejs": {
         "positionM": [
-          -318.35,
+          -318.339,
           23.07,
-          -505.717
+          -505.761
         ],
         "rotationYDeg": 133.33,
         "scale": [
@@ -5847,14 +5847,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          318.35,
+          318.339,
           23.07,
-          -505.717
+          -505.761
         ],
         "worldEnuPositionM": [
-          -318.35,
+          -318.339,
           23.07,
-          505.717
+          505.761
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5870,8 +5870,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          50571.67,
-          -31834.95,
+          50576.1,
+          -31833.92,
           2307.0
         ],
         "rotationPYRDeg": [
@@ -5889,18 +5889,18 @@
     {
       "id": "se-lm-347053182",
       "name": "嶺南中學 Escola Leng Nam",
-      "nameEn": "Sé Parish Urban Landmark (347053182)",
+      "nameEn": "Building 347053182",
       "file": "landmarks/se-lm-347053182.glb",
       "wgs84": {
-        "lon": 113.547755,
-        "lat": 22.195421,
+        "lon": 113.5477546,
+        "lat": 22.1954212,
         "baseAltM": 42.94
       },
       "threejs": {
         "positionM": [
-          335.675,
+          335.633,
           42.94,
-          -877.114
+          -877.137
         ],
         "rotationYDeg": 124.84,
         "scale": [
@@ -5912,14 +5912,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -335.675,
+          -335.633,
           42.94,
-          -877.114
+          -877.137
         ],
         "worldEnuPositionM": [
-          335.675,
+          335.633,
           42.94,
-          877.114
+          877.137
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5935,8 +5935,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          87711.45,
-          33567.47,
+          87713.66,
+          33563.34,
           4294.0
         ],
         "rotationPYRDeg": [
@@ -5954,18 +5954,18 @@
     {
       "id": "se-lm-347053228",
       "name": "金寶閣 Edifício Kam Pou Kok",
-      "nameEn": "Sé Parish Urban Landmark (347053228)",
+      "nameEn": "Building 347053228",
       "file": "landmarks/se-lm-347053228.glb",
       "wgs84": {
         "lon": 113.546007,
-        "lat": 22.190143,
+        "lat": 22.1901428,
         "baseAltM": 36.41
       },
       "threejs": {
         "positionM": [
           155.411,
           36.41,
-          -292.667
+          -292.645
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -5979,12 +5979,12 @@
         "positionM": [
           -155.411,
           36.41,
-          -292.667
+          -292.645
         ],
         "worldEnuPositionM": [
           155.411,
           36.41,
-          292.667
+          292.645
         ],
         "rotationEulerDeg": [
           0.0,
@@ -6000,7 +6000,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          29266.68,
+          29264.46,
           15541.07,
           3641.0
         ],
@@ -6019,18 +6019,18 @@
     {
       "id": "se-lm-205784528",
       "name": "廣發商業中心 Centro Comercial Kuong Fat",
-      "nameEn": "Sé Parish Urban Landmark (205784528)",
+      "nameEn": "Building 205784528",
       "file": "landmarks/se-lm-205784528.glb",
       "wgs84": {
-        "lon": 113.548128,
-        "lat": 22.191647,
+        "lon": 113.5481277,
+        "lat": 22.1916468,
         "baseAltM": 67.35
       },
       "threejs": {
         "positionM": [
-          374.141,
+          374.11,
           67.35,
-          -459.209
+          -459.187
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -6042,14 +6042,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -374.141,
+          -374.11,
           67.35,
-          -459.209
+          -459.187
         ],
         "worldEnuPositionM": [
-          374.141,
+          374.11,
           67.35,
-          459.209
+          459.187
         ],
         "rotationEulerDeg": [
           0.0,
@@ -6065,8 +6065,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          45920.89,
-          37414.06,
+          45918.68,
+          37410.97,
           6735.0
         ],
         "rotationPYRDeg": [
@@ -6084,18 +6084,18 @@
     {
       "id": "se-lm-422643399",
       "name": "澳門商業銀行大廈 Edifício B.C.M.",
-      "nameEn": "Sé Parish Urban Landmark (422643399)",
+      "nameEn": "Building 422643399",
       "file": "landmarks/se-lm-422643399.glb",
       "wgs84": {
-        "lon": 113.541223,
-        "lat": 22.192256,
+        "lon": 113.5412232,
+        "lat": 22.1922565,
         "baseAltM": 26.43
       },
       "threejs": {
         "positionM": [
-          -337.943,
+          -337.923,
           26.43,
-          -526.645
+          -526.701
         ],
         "rotationYDeg": 134.15,
         "scale": [
@@ -6107,14 +6107,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          337.943,
+          337.923,
           26.43,
-          -526.645
+          -526.701
         ],
         "worldEnuPositionM": [
-          -337.943,
+          -337.923,
           26.43,
-          526.645
+          526.701
         ],
         "rotationEulerDeg": [
           0.0,
@@ -6130,8 +6130,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          52664.52,
-          -33794.35,
+          52670.06,
+          -33792.28,
           2643.0
         ],
         "rotationPYRDeg": [
@@ -6149,18 +6149,18 @@
     {
       "id": "se-lm-422643340",
       "name": "中央商業中心 Centro Comercial Central",
-      "nameEn": "Sé Parish Urban Landmark (422643340)",
+      "nameEn": "Building 422643340",
       "file": "landmarks/se-lm-422643340.glb",
       "wgs84": {
-        "lon": 113.54133,
-        "lat": 22.192143,
+        "lon": 113.5413302,
+        "lat": 22.1921429,
         "baseAltM": 24.52
       },
       "threejs": {
         "positionM": [
-          -326.909,
+          -326.888,
           24.52,
-          -514.132
+          -514.121
         ],
         "rotationYDeg": -45.44,
         "scale": [
@@ -6172,14 +6172,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          326.909,
+          326.888,
           24.52,
-          -514.132
+          -514.121
         ],
         "worldEnuPositionM": [
-          -326.909,
+          -326.888,
           24.52,
-          514.132
+          514.121
         ],
         "rotationEulerDeg": [
           0.0,
@@ -6195,8 +6195,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          51413.24,
-          -32690.9,
+          51412.13,
+          -32688.84,
           2452.0
         ],
         "rotationPYRDeg": [
@@ -6218,14 +6218,14 @@
       "file": "landmarks/se-lm-404191639.glb",
       "wgs84": {
         "lon": 113.556242,
-        "lat": 22.195193,
+        "lat": 22.1951928,
         "baseAltM": 8.86
       },
       "threejs": {
         "positionM": [
           1210.904,
           8.86,
-          -851.867
+          -851.845
         ],
         "rotationYDeg": -84.05,
         "scale": [
@@ -6239,12 +6239,12 @@
         "positionM": [
           -1210.904,
           8.86,
-          -851.867
+          -851.845
         ],
         "worldEnuPositionM": [
           1210.904,
           8.86,
-          851.867
+          851.845
         ],
         "rotationEulerDeg": [
           0.0,
@@ -6260,7 +6260,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          85186.74,
+          85184.53,
           121090.39,
           886.0
         ],
@@ -6279,18 +6279,18 @@
     {
       "id": "se-lm-457934354",
       "name": "建輝大廈 Edifício Kin Fai",
-      "nameEn": "Sé Parish Urban Landmark (457934354)",
+      "nameEn": "Building 457934354",
       "file": "landmarks/se-lm-457934354.glb",
       "wgs84": {
-        "lon": 113.543866,
-        "lat": 22.193844,
+        "lon": 113.5438661,
+        "lat": 22.1938444,
         "baseAltM": 29.04
       },
       "threejs": {
         "positionM": [
-          -65.382,
+          -65.371,
           29.04,
-          -702.489
+          -702.533
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -6302,14 +6302,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          65.382,
+          65.371,
           29.04,
-          -702.489
+          -702.533
         ],
         "worldEnuPositionM": [
-          -65.382,
+          -65.371,
           29.04,
-          702.489
+          702.533
         ],
         "rotationEulerDeg": [
           0.0,
@@ -6325,8 +6325,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          70248.89,
-          -6538.18,
+          70253.32,
+          -6537.15,
           2904.0
         ],
         "rotationPYRDeg": [
@@ -6344,18 +6344,18 @@
     {
       "id": "se-lm-422643369",
       "name": "廠商會大廈 Edifício Associação Industrial de Macau",
-      "nameEn": "Sé Parish Urban Landmark (422643369)",
+      "nameEn": "Building 422643369",
       "file": "landmarks/se-lm-422643369.glb",
       "wgs84": {
         "lon": 113.542168,
-        "lat": 22.192405,
+        "lat": 22.1924053,
         "baseAltM": 26.53
       },
       "threejs": {
         "positionM": [
           -240.49,
           26.53,
-          -543.144
+          -543.178
         ],
         "rotationYDeg": 134.48,
         "scale": [
@@ -6369,12 +6369,12 @@
         "positionM": [
           240.49,
           26.53,
-          -543.144
+          -543.178
         ],
         "worldEnuPositionM": [
           -240.49,
           26.53,
-          543.144
+          543.178
         ],
         "rotationEulerDeg": [
           0.0,
@@ -6390,7 +6390,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          54314.44,
+          54317.76,
           -24048.95,
           2653.0
         ],
@@ -6412,15 +6412,15 @@
       "nameEn": "Nam Kwong Building",
       "file": "landmarks/se-lm-347053171.glb",
       "wgs84": {
-        "lon": 113.546539,
-        "lat": 22.192324,
+        "lon": 113.5465389,
+        "lat": 22.1923244,
         "baseAltM": 28.74
       },
       "threejs": {
         "positionM": [
-          210.274,
+          210.263,
           28.74,
-          -534.175
+          -534.219
         ],
         "rotationYDeg": -41.18,
         "scale": [
@@ -6432,14 +6432,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -210.274,
+          -210.263,
           28.74,
-          -534.175
+          -534.219
         ],
         "worldEnuPositionM": [
-          210.274,
+          210.263,
           28.74,
-          534.175
+          534.219
         ],
         "rotationEulerDeg": [
           0.0,
@@ -6455,8 +6455,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          53417.5,
-          21027.36,
+          53421.93,
+          21026.33,
           2874.0
         ],
         "rotationPYRDeg": [
@@ -6474,18 +6474,18 @@
     {
       "id": "se-lm-377733288",
       "name": "興富閣 Edifício Highfield Court",
-      "nameEn": "Sé Parish Urban Landmark (377733288)",
+      "nameEn": "Building 377733288",
       "file": "landmarks/se-lm-377733288.glb",
       "wgs84": {
-        "lon": 113.546146,
-        "lat": 22.191433,
+        "lon": 113.5461457,
+        "lat": 22.1914326,
         "baseAltM": 31.76
       },
       "threejs": {
         "positionM": [
-          169.745,
+          169.714,
           31.76,
-          -435.512
+          -435.468
         ],
         "rotationYDeg": 124.23,
         "scale": [
@@ -6497,14 +6497,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -169.745,
+          -169.714,
           31.76,
-          -435.512
+          -435.468
         ],
         "worldEnuPositionM": [
-          169.745,
+          169.714,
           31.76,
-          435.512
+          435.468
         ],
         "rotationEulerDeg": [
           0.0,
@@ -6520,8 +6520,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          43551.21,
-          16974.52,
+          43546.78,
+          16971.42,
           3176.0
         ],
         "rotationPYRDeg": [
@@ -6538,19 +6538,19 @@
     },
     {
       "id": "se-lm-1201888821",
-      "name": "大堂区精品建筑 (1201888821)",
-      "nameEn": "Sé Parish Urban Landmark (1201888821)",
+      "name": "se 建筑 (1201888821)",
+      "nameEn": "Building 1201888821",
       "file": "landmarks/se-lm-1201888821.glb",
       "wgs84": {
-        "lon": 113.545593,
-        "lat": 22.191016,
+        "lon": 113.5455927,
+        "lat": 22.1910159,
         "baseAltM": 36.74
       },
       "threejs": {
         "positionM": [
-          112.717,
+          112.686,
           36.74,
-          -389.337
+          -389.325
         ],
         "rotationYDeg": -58.01,
         "scale": [
@@ -6562,14 +6562,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -112.717,
+          -112.686,
           36.74,
-          -389.337
+          -389.325
         ],
         "worldEnuPositionM": [
-          112.717,
+          112.686,
           36.74,
-          389.337
+          389.325
         ],
         "rotationEulerDeg": [
           0.0,
@@ -6585,8 +6585,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          38933.65,
-          11271.66,
+          38932.54,
+          11268.56,
           3674.0
         ],
         "rotationPYRDeg": [
@@ -6603,19 +6603,19 @@
     },
     {
       "id": "se-lm-1201888822",
-      "name": "大堂区精品建筑 (1201888822)",
-      "nameEn": "Sé Parish Urban Landmark (1201888822)",
+      "name": "se 建筑 (1201888822)",
+      "nameEn": "Building 1201888822",
       "file": "landmarks/se-lm-1201888822.glb",
       "wgs84": {
-        "lon": 113.545833,
-        "lat": 22.191114,
+        "lon": 113.5458334,
+        "lat": 22.1911135,
         "baseAltM": 36.38
       },
       "threejs": {
         "positionM": [
-          137.467,
+          137.508,
           36.38,
-          -400.188
+          -400.133
         ],
         "rotationYDeg": 212.24,
         "scale": [
@@ -6627,14 +6627,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -137.467,
+          -137.508,
           36.38,
-          -400.188
+          -400.133
         ],
         "worldEnuPositionM": [
-          137.467,
+          137.508,
           36.38,
-          400.188
+          400.133
         ],
         "rotationEulerDeg": [
           0.0,
@@ -6650,8 +6650,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          40018.83,
-          13746.68,
+          40013.3,
+          13750.8,
           3638.0
         ],
         "rotationPYRDeg": [
@@ -6669,18 +6669,18 @@
     {
       "id": "se-lm-391338474",
       "name": "方圓廣場 Praça Vicky",
-      "nameEn": "Sé Parish Urban Landmark (391338474)",
+      "nameEn": "Building 391338474",
       "file": "landmarks/se-lm-391338474.glb",
       "wgs84": {
-        "lon": 113.544076,
-        "lat": 22.194312,
+        "lon": 113.5440756,
+        "lat": 22.1943116,
         "baseAltM": 35.9
       },
       "threejs": {
         "positionM": [
-          -43.725,
+          -43.767,
           35.9,
-          -754.312
+          -754.268
         ],
         "rotationYDeg": 58.05,
         "scale": [
@@ -6692,14 +6692,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          43.725,
+          43.767,
           35.9,
-          -754.312
+          -754.268
         ],
         "worldEnuPositionM": [
-          -43.725,
+          -43.767,
           35.9,
-          754.312
+          754.268
         ],
         "rotationEulerDeg": [
           0.0,
@@ -6715,8 +6715,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          75431.18,
-          -4372.54,
+          75426.75,
+          -4376.66,
           3590.0
         ],
         "rotationPYRDeg": [
@@ -6734,18 +6734,18 @@
     {
       "id": "se-lm-335249719",
       "name": "富澤園 Edifício Fu Chat Yuen",
-      "nameEn": "Sé Parish Urban Landmark (335249719)",
+      "nameEn": "Building 335249719",
       "file": "landmarks/se-lm-335249719.glb",
       "wgs84": {
-        "lon": 113.548648,
-        "lat": 22.192352,
+        "lon": 113.5486481,
+        "lat": 22.1923524,
         "baseAltM": 24.09
       },
       "threejs": {
         "positionM": [
-          427.766,
+          427.776,
           24.09,
-          -537.276
+          -537.32
         ],
         "rotationYDeg": 50.91,
         "scale": [
@@ -6757,14 +6757,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -427.766,
+          -427.776,
           24.09,
-          -537.276
+          -537.32
         ],
         "worldEnuPositionM": [
-          427.766,
+          427.776,
           24.09,
-          537.276
+          537.32
         ],
         "rotationEulerDeg": [
           0.0,
@@ -6780,8 +6780,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          53727.55,
-          42776.61,
+          53731.98,
+          42777.64,
           2409.0
         ],
         "rotationPYRDeg": [
@@ -6802,15 +6802,15 @@
       "nameEn": "World Trade Centre Macau",
       "file": "landmarks/se-lm-330914496.glb",
       "wgs84": {
-        "lon": 113.552158,
-        "lat": 22.191787,
+        "lon": 113.5521582,
+        "lat": 22.1917866,
         "baseAltM": 19.15
       },
       "threejs": {
         "positionM": [
-          789.738,
+          789.758,
           19.15,
-          -474.712
+          -474.667
         ],
         "rotationYDeg": -32.71,
         "scale": [
@@ -6822,14 +6822,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -789.738,
+          -789.758,
           19.15,
-          -474.712
+          -474.667
         ],
         "worldEnuPositionM": [
-          789.738,
+          789.758,
           19.15,
-          474.712
+          474.667
         ],
         "rotationEulerDeg": [
           0.0,
@@ -6845,8 +6845,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          47471.15,
-          78973.79,
+          47466.72,
+          78975.85,
           1915.0
         ],
         "rotationPYRDeg": [
@@ -6864,18 +6864,18 @@
     {
       "id": "se-lm-544278014",
       "name": "銀輝大廈 Edifício Ngan Fai",
-      "nameEn": "Sé Parish Urban Landmark (544278014)",
+      "nameEn": "Building 544278014",
       "file": "landmarks/se-lm-544278014.glb",
       "wgs84": {
-        "lon": 113.543328,
-        "lat": 22.194129,
+        "lon": 113.5433279,
+        "lat": 22.1941286,
         "baseAltM": 29.86
       },
       "threejs": {
         "positionM": [
-          -120.864,
+          -120.874,
           29.86,
-          -734.048
+          -734.003
         ],
         "rotationYDeg": 191.09,
         "scale": [
@@ -6887,14 +6887,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          120.864,
+          120.874,
           29.86,
-          -734.048
+          -734.003
         ],
         "worldEnuPositionM": [
-          -120.864,
+          -120.874,
           29.86,
-          734.048
+          734.003
         ],
         "rotationEulerDeg": [
           0.0,
@@ -6910,8 +6910,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          73404.77,
-          -12086.35,
+          73400.34,
+          -12087.38,
           2986.0
         ],
         "rotationPYRDeg": [
@@ -6932,13 +6932,13 @@
       "nameEn": "City Viva Hotel (Macau)",
       "file": "landmarks/se-lm-347579947.glb",
       "wgs84": {
-        "lon": 113.551997,
+        "lon": 113.5519974,
         "lat": 22.193059,
         "baseAltM": 19.23
       },
       "threejs": {
         "positionM": [
-          773.135,
+          773.176,
           19.23,
           -615.564
         ],
@@ -6952,12 +6952,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -773.135,
+          -773.176,
           19.23,
           -615.564
         ],
         "worldEnuPositionM": [
-          773.135,
+          773.176,
           19.23,
           615.564
         ],
@@ -6976,7 +6976,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           61556.36,
-          77313.46,
+          77317.58,
           1923.0
         ],
         "rotationPYRDeg": [
@@ -6994,18 +6994,18 @@
     {
       "id": "se-lm-347053231",
       "name": "金華閣 Edifício Kam Wa Kok",
-      "nameEn": "Sé Parish Urban Landmark (347053231)",
+      "nameEn": "Building 347053231",
       "file": "landmarks/se-lm-347053231.glb",
       "wgs84": {
-        "lon": 113.546258,
-        "lat": 22.190018,
+        "lon": 113.5462577,
+        "lat": 22.1900181,
         "baseAltM": 26.14
       },
       "threejs": {
         "positionM": [
-          181.295,
+          181.264,
           26.14,
-          -278.825
+          -278.836
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -7017,14 +7017,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -181.295,
+          -181.264,
           26.14,
-          -278.825
+          -278.836
         ],
         "worldEnuPositionM": [
-          181.295,
+          181.264,
           26.14,
-          278.825
+          278.836
         ],
         "rotationEulerDeg": [
           0.0,
@@ -7040,8 +7040,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          27882.52,
-          18129.53,
+          27883.63,
+          18126.43,
           2614.0
         ],
         "rotationPYRDeg": [
@@ -7063,14 +7063,14 @@
       "file": "landmarks/se-lm-205784540.glb",
       "wgs84": {
         "lon": 113.552185,
-        "lat": 22.193973,
+        "lat": 22.1939733,
         "baseAltM": 9.25
       },
       "threejs": {
         "positionM": [
           792.522,
           9.25,
-          -716.773
+          -716.807
         ],
         "rotationYDeg": -37.02,
         "scale": [
@@ -7084,12 +7084,12 @@
         "positionM": [
           -792.522,
           9.25,
-          -716.773
+          -716.807
         ],
         "worldEnuPositionM": [
           792.522,
           9.25,
-          716.773
+          716.807
         ],
         "rotationEulerDeg": [
           0.0,
@@ -7105,7 +7105,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          71677.34,
+          71680.66,
           79252.23,
           925.0
         ],
@@ -7123,19 +7123,19 @@
     },
     {
       "id": "se-lm-330914500",
-      "name": "大堂区精品建筑 (330914500)",
-      "nameEn": "Sé Parish Urban Landmark (330914500)",
+      "name": "se 建筑 (330914500)",
+      "nameEn": "Building 330914500",
       "file": "landmarks/se-lm-330914500.glb",
       "wgs84": {
-        "lon": 113.55355,
-        "lat": 22.192431,
+        "lon": 113.5535496,
+        "lat": 22.1924309,
         "baseAltM": 16.97
       },
       "threejs": {
         "positionM": [
-          933.289,
+          933.248,
           16.97,
-          -546.023
+          -546.012
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -7147,14 +7147,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -933.289,
+          -933.248,
           16.97,
-          -546.023
+          -546.012
         ],
         "worldEnuPositionM": [
-          933.289,
+          933.248,
           16.97,
-          546.023
+          546.012
         ],
         "rotationEulerDeg": [
           0.0,
@@ -7170,8 +7170,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          54602.34,
-          93328.91,
+          54601.24,
+          93324.78,
           1697.0
         ],
         "rotationPYRDeg": [
@@ -7189,18 +7189,18 @@
     {
       "id": "se-lm-205784482",
       "name": "成和閣 Edifício Seng Vo",
-      "nameEn": "Sé Parish Urban Landmark (205784482)",
+      "nameEn": "Building 205784482",
       "file": "landmarks/se-lm-205784482.glb",
       "wgs84": {
-        "lon": 113.547439,
-        "lat": 22.190417,
+        "lon": 113.5474394,
+        "lat": 22.1904174,
         "baseAltM": 22.02
       },
       "threejs": {
         "positionM": [
-          303.087,
+          303.128,
           22.02,
-          -323.008
+          -323.052
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -7212,14 +7212,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -303.087,
+          -303.128,
           22.02,
-          -323.008
+          -323.052
         ],
         "worldEnuPositionM": [
-          303.087,
+          303.128,
           22.02,
-          323.008
+          323.052
         ],
         "rotationEulerDeg": [
           0.0,
@@ -7235,8 +7235,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          32300.76,
-          30308.69,
+          32305.19,
+          30312.82,
           2202.0
         ],
         "rotationPYRDeg": [
@@ -7253,19 +7253,19 @@
     },
     {
       "id": "se-lm-205784505",
-      "name": "大堂区精品建筑 (205784505)",
-      "nameEn": "Sé Parish Urban Landmark (205784505)",
+      "name": "se 建筑 (205784505)",
+      "nameEn": "Building 205784505",
       "file": "landmarks/se-lm-205784505.glb",
       "wgs84": {
-        "lon": 113.546419,
-        "lat": 22.193715,
+        "lon": 113.5464193,
+        "lat": 22.1937149,
         "baseAltM": 43.14
       },
       "threejs": {
         "positionM": [
-          197.899,
+          197.929,
           43.14,
-          -688.204
+          -688.193
         ],
         "rotationYDeg": -32.56,
         "scale": [
@@ -7277,14 +7277,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -197.899,
+          -197.929,
           43.14,
-          -688.204
+          -688.193
         ],
         "worldEnuPositionM": [
-          197.899,
+          197.929,
           43.14,
-          688.204
+          688.193
         ],
         "rotationEulerDeg": [
           0.0,
@@ -7300,8 +7300,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          68820.43,
-          19789.85,
+          68819.33,
+          19792.95,
           4314.0
         ],
         "rotationPYRDeg": [
@@ -7318,19 +7318,19 @@
     },
     {
       "id": "se-lm-1418312721",
-      "name": "大堂区精品建筑 (1418312721)",
-      "nameEn": "Sé Parish Urban Landmark (1418312721)",
+      "name": "se 建筑 (1418312721)",
+      "nameEn": "Building 1418312721",
       "file": "landmarks/se-lm-1418312721.glb",
       "wgs84": {
-        "lon": 113.554871,
-        "lat": 22.192671,
+        "lon": 113.5548707,
+        "lat": 22.1926708,
         "baseAltM": 5.59
       },
       "threejs": {
         "positionM": [
-          1069.518,
+          1069.487,
           5.59,
-          -572.599
+          -572.577
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -7342,14 +7342,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -1069.518,
+          -1069.487,
           5.59,
-          -572.599
+          -572.577
         ],
         "worldEnuPositionM": [
-          1069.518,
+          1069.487,
           5.59,
-          572.599
+          572.577
         ],
         "rotationEulerDeg": [
           0.0,
@@ -7365,8 +7365,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          57259.93,
-          106951.83,
+          57257.72,
+          106948.74,
           559.0
         ],
         "rotationPYRDeg": [
@@ -7384,18 +7384,18 @@
     {
       "id": "se-lm-403988864",
       "name": "門診大樓 Edifício de Consultas Externas",
-      "nameEn": "Sé Parish Urban Landmark (403988864)",
+      "nameEn": "Building 403988864",
       "file": "landmarks/se-lm-403988864.glb",
       "wgs84": {
-        "lon": 113.547504,
-        "lat": 22.1948,
+        "lon": 113.5475039,
+        "lat": 22.1947997,
         "baseAltM": 46.29
       },
       "threejs": {
         "positionM": [
-          309.79,
+          309.78,
           46.29,
-          -808.349
+          -808.316
         ],
         "rotationYDeg": -122.56,
         "scale": [
@@ -7407,14 +7407,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -309.79,
+          -309.78,
           46.29,
-          -808.349
+          -808.316
         ],
         "worldEnuPositionM": [
-          309.79,
+          309.78,
           46.29,
-          808.349
+          808.316
         ],
         "rotationEulerDeg": [
           0.0,
@@ -7430,8 +7430,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          80834.94,
-          30979.01,
+          80831.62,
+          30977.98,
           4629.0
         ],
         "rotationPYRDeg": [
@@ -7452,15 +7452,15 @@
       "nameEn": "One Central",
       "file": "landmarks/se-lm-192179923.glb",
       "wgs84": {
-        "lon": 113.546801,
-        "lat": 22.185337,
+        "lon": 113.5468013,
+        "lat": 22.1853374,
         "baseAltM": 4.65
       },
       "threejs": {
         "positionM": [
-          237.293,
+          237.324,
           4.65,
-          239.515
+          239.471
         ],
         "rotationYDeg": -108.74,
         "scale": [
@@ -7472,14 +7472,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -237.293,
+          -237.324,
           4.65,
-          239.515
+          239.471
         ],
         "worldEnuPositionM": [
-          237.293,
+          237.324,
           4.65,
-          -239.515
+          -239.471
         ],
         "rotationEulerDeg": [
           0.0,
@@ -7495,8 +7495,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -23951.5,
-          23729.26,
+          -23947.08,
+          23732.35,
           465.0
         ],
         "rotationPYRDeg": [
@@ -7517,15 +7517,15 @@
       "nameEn": "The Complex of Commerce and Trade Co-operation Platform for China and Portuguese-speaking Countries",
       "file": "landmarks/se-lm-552850820.glb",
       "wgs84": {
-        "lon": 113.539487,
-        "lat": 22.182433,
+        "lon": 113.5394868,
+        "lat": 22.1824326,
         "baseAltM": 4.62
       },
       "threejs": {
         "positionM": [
-          -516.97,
+          -516.991,
           4.62,
-          561.083
+          561.127
         ],
         "rotationYDeg": 158.14,
         "scale": [
@@ -7537,14 +7537,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          516.97,
+          516.991,
           4.62,
-          561.083
+          561.127
         ],
         "worldEnuPositionM": [
-          -516.97,
+          -516.991,
           4.62,
-          -561.083
+          -561.127
         ],
         "rotationEulerDeg": [
           0.0,
@@ -7560,8 +7560,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -56108.31,
-          -51697.0,
+          -56112.74,
+          -51699.06,
           462.0
         ],
         "rotationPYRDeg": [
@@ -7579,18 +7579,18 @@
     {
       "id": "se-lm-305387963",
       "name": "澳門國際中心 Centro Internacional de Macau",
-      "nameEn": "Sé Parish Urban Landmark (305387963)",
+      "nameEn": "Building 305387963",
       "file": "landmarks/se-lm-305387963.glb",
       "wgs84": {
-        "lon": 113.554564,
-        "lat": 22.196292,
+        "lon": 113.5545638,
+        "lat": 22.1962919,
         "baseAltM": 18.47
       },
       "threejs": {
         "positionM": [
-          1037.859,
+          1037.838,
           18.47,
-          -973.563
+          -973.552
         ],
         "rotationYDeg": -125.16,
         "scale": [
@@ -7602,14 +7602,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -1037.859,
+          -1037.838,
           18.47,
-          -973.563
+          -973.552
         ],
         "worldEnuPositionM": [
-          1037.859,
+          1037.838,
           18.47,
-          973.563
+          973.552
         ],
         "rotationEulerDeg": [
           0.0,
@@ -7625,8 +7625,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          97356.28,
-          103785.87,
+          97355.17,
+          103783.81,
           1847.0
         ],
         "rotationPYRDeg": [
@@ -7647,15 +7647,15 @@
       "nameEn": "Sands Macau",
       "file": "landmarks/se-lm-164195448.glb",
       "wgs84": {
-        "lon": 113.554862,
-        "lat": 22.191688,
+        "lon": 113.5548615,
+        "lat": 22.1916882,
         "baseAltM": 5.43
       },
       "threejs": {
         "positionM": [
-          1068.59,
+          1068.539,
           5.43,
-          -463.749
+          -463.771
         ],
         "rotationYDeg": -102.33,
         "scale": [
@@ -7667,14 +7667,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -1068.59,
+          -1068.539,
           5.43,
-          -463.749
+          -463.771
         ],
         "worldEnuPositionM": [
-          1068.59,
+          1068.539,
           5.43,
-          463.749
+          463.771
         ],
         "rotationEulerDeg": [
           0.0,
@@ -7690,8 +7690,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          46374.9,
-          106859.02,
+          46377.11,
+          106853.86,
           543.0
         ],
         "rotationPYRDeg": [
@@ -7708,17 +7708,17 @@
     },
     {
       "id": "se-lm-13857747",
-      "name": "大堂区精品建筑 (13857747)",
-      "nameEn": "Sé Parish Urban Landmark (13857747)",
+      "name": "se 建筑 (13857747)",
+      "nameEn": "Building 13857747",
       "file": "landmarks/se-lm-13857747.glb",
       "wgs84": {
-        "lon": 113.544452,
+        "lon": 113.5444518,
         "lat": 22.189853,
         "baseAltM": 24.36
       },
       "threejs": {
         "positionM": [
-          -4.95,
+          -4.971,
           24.36,
           -260.554
         ],
@@ -7732,12 +7732,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          4.95,
+          4.971,
           24.36,
           -260.554
         ],
         "worldEnuPositionM": [
-          -4.95,
+          -4.971,
           24.36,
           260.554
         ],
@@ -7756,7 +7756,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           26055.43,
-          -495.0,
+          -497.07,
           2436.0
         ],
         "rotationPYRDeg": [
@@ -7777,15 +7777,15 @@
       "nameEn": "Macau Outer Harbour Ferry Terminal",
       "file": "landmarks/se-lm-709236761.glb",
       "wgs84": {
-        "lon": 113.559092,
-        "lat": 22.196996,
+        "lon": 113.5590921,
+        "lat": 22.1969963,
         "baseAltM": 6.3
       },
       "threejs": {
         "positionM": [
-          1504.813,
+          1504.823,
           6.3,
-          -1051.519
+          -1051.552
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -7797,14 +7797,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -1504.813,
+          -1504.823,
           6.3,
-          -1051.519
+          -1051.552
         ],
         "worldEnuPositionM": [
-          1504.813,
+          1504.823,
           6.3,
-          1051.519
+          1051.552
         ],
         "rotationEulerDeg": [
           0.0,
@@ -7820,8 +7820,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          105151.87,
-          150481.26,
+          105155.19,
+          150482.29,
           630.0
         ],
         "rotationPYRDeg": [
@@ -7842,15 +7842,15 @@
       "nameEn": "Wynn Macau",
       "file": "landmarks/se-lm-6279959.glb",
       "wgs84": {
-        "lon": 113.546743,
-        "lat": 22.187993,
+        "lon": 113.5467426,
+        "lat": 22.1879932,
         "baseAltM": 6.19
       },
       "threejs": {
         "positionM": [
-          231.311,
+          231.27,
           6.19,
-          -54.591
+          -54.613
         ],
         "rotationYDeg": 160.51,
         "scale": [
@@ -7862,14 +7862,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -231.311,
+          -231.27,
           6.19,
-          -54.591
+          -54.613
         ],
         "worldEnuPositionM": [
-          231.311,
+          231.27,
           6.19,
-          54.591
+          54.613
         ],
         "rotationEulerDeg": [
           0.0,
@@ -7885,8 +7885,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          5459.13,
-          23131.13,
+          5461.34,
+          23127.01,
           619.0
         ],
         "rotationPYRDeg": [
@@ -7908,14 +7908,14 @@
       "file": "landmarks/se-lm-192179915.glb",
       "wgs84": {
         "lon": 113.547862,
-        "lat": 22.186034,
+        "lat": 22.1860343,
         "baseAltM": 4.2
       },
       "threejs": {
         "positionM": [
           346.709,
           4.2,
-          162.334
+          162.301
         ],
         "rotationYDeg": 71.49,
         "scale": [
@@ -7929,12 +7929,12 @@
         "positionM": [
           -346.709,
           4.2,
-          162.334
+          162.301
         ],
         "worldEnuPositionM": [
           346.709,
           4.2,
-          -162.334
+          -162.301
         ],
         "rotationEulerDeg": [
           0.0,
@@ -7950,7 +7950,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -16233.43,
+          -16230.11,
           34670.92,
           420.0
         ],
@@ -7972,15 +7972,15 @@
       "nameEn": "Macau Forum",
       "file": "landmarks/se-lm-347579940.glb",
       "wgs84": {
-        "lon": 113.552213,
-        "lat": 22.195022,
+        "lon": 113.5522129,
+        "lat": 22.1950224,
         "baseAltM": 12.29
       },
       "threejs": {
         "positionM": [
-          795.41,
+          795.399,
           12.29,
-          -832.932
+          -832.976
         ],
         "rotationYDeg": 138.89,
         "scale": [
@@ -7992,14 +7992,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -795.41,
+          -795.399,
           12.29,
-          -832.932
+          -832.976
         ],
         "worldEnuPositionM": [
-          795.41,
+          795.399,
           12.29,
-          832.932
+          832.976
         ],
         "rotationEulerDeg": [
           0.0,
@@ -8015,8 +8015,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          83293.21,
-          79540.98,
+          83297.64,
+          79539.95,
           1229.0
         ],
         "rotationPYRDeg": [

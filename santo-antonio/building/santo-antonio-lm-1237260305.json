@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820002-santo-antonio-lm-1237260305",
   "slug": "santo-antonio-lm-1237260305",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/santo-antonio",
   "adcode": "820002",
-  "name": "圣安多尼堂区精品建筑 (1237260305)",
-  "nameEn": "Santo António Urban Landmark (1237260305)",
-  "category": "commercial_landmark",
+  "name": "santo-antonio 建筑 (1237260305)",
+  "nameEn": "Building 1237260305",
+  "category": "masonry_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.541584,
-    "lat": 22.204363,
+    "lon": 113.5415836,
+    "lat": 22.2043631,
     "baseAltM": 11.27,
     "yawDeg": 0.0,
     "cutoutRadiusM": 0.0,
@@ -20,19 +21,18 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "圣安多尼堂区精品建筑 (1237260305)",
-    "officialNameEn": "Santo António Urban Landmark (1237260305)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 59.5,
+    "officialName": "santo-antonio 建筑 (1237260305)",
+    "officialNameEn": "Building 1237260305",
+    "architect": "未核实",
     "architecturalHeightM": 62.6,
-    "floors": 16,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "The mapped OSM height tag; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "基于 OSM 实测基底（37.0m × 35.1m）与高度（62.6m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
-      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+      "OSM way/1237260305 mapped exterior outline and any courtyard holes retained; height 62.60m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 9/18). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,58 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/1237260305",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-      "https://www.skyscrapercenter.com/city/macau"
+      "https://www.openstreetmap.org/way/1237260305"
     ],
-    "photoReferences": [
-      {
-        "title": "圣安多尼堂区精品建筑 (1237260305) — Architectural & Footprint Verification (way/1237260305)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-        "sourceUrl": "https://www.openstreetmap.org/way/1237260305",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 圣安多尼堂区精品建筑 (1237260305) at (113.54158°E, 22.20436°N), height 62.6m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "圣安多尼堂区精品建筑 (1237260305) — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 圣安多尼堂区精品建筑 (1237260305).",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/santo-antonio-lm-1237260305.glb",
     "regionPath": "asia/china/macau/macau/santo-antonio/landmarks/santo-antonio-lm-1237260305.glb",
-    "sha256": "00dd6bebcf7433097a862a3fe93a47a61a37bfec7b115c9e8f2597e38aa1bd7f",
-    "bytes": 98516,
-    "vertices": 2118,
-    "triangles": 1146,
-    "primitives": 11,
+    "sha256": "eb2d01ca08a21be2f4567b7b247c6ceea99bebe3cf716423ff4cb2830d66b41c",
+    "bytes": 67544,
+    "vertices": 1584,
+    "triangles": 780,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_gold",
+      "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
-      "mat_metal_champagne_bronze",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Macau SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; masonry_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:21:16Z"
+    "verifiedAt": "2027-01-01T01:51:41Z"
   }
 }

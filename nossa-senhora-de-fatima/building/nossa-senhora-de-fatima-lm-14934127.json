@@ -2,15 +2,16 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820001-nossa-senhora-de-fatima-lm-14934127",
   "slug": "nossa-senhora-de-fatima-lm-14934127",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/nossa-senhora-de-fatima",
   "adcode": "820001",
-  "name": "花地玛堂区精品建筑 (14934127)",
-  "nameEn": "Fátima Parish Urban Landmark (14934127)",
-  "category": "residential_highrise",
+  "name": "nossa-senhora-de-fatima 建筑 (14934127)",
+  "nameEn": "Building 14934127",
+  "category": "residential_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.55686,
+    "lon": 113.5568603,
     "lat": 22.207416,
     "baseAltM": 18.69,
     "yawDeg": 137.04,
@@ -20,19 +21,18 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "花地玛堂区精品建筑 (14934127)",
-    "officialNameEn": "Fátima Parish Urban Landmark (14934127)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 22.8,
+    "officialName": "nossa-senhora-de-fatima 建筑 (14934127)",
+    "officialNameEn": "Building 14934127",
+    "architect": "未核实",
     "architecturalHeightM": 24.0,
-    "floors": 6,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "Retained previous compiler estimate; no mapped reliable architectural height.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "现代高层阳台住宅塔楼（高 24.0m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
-      "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+      "OSM relation/14934127 mapped exterior outline and any courtyard holes retained; height 24.00m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 8/8). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,58 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/relation/14934127",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-      "https://www.skyscrapercenter.com/city/macau"
+      "https://www.openstreetmap.org/relation/14934127"
     ],
-    "photoReferences": [
-      {
-        "title": "花地玛堂区精品建筑 (14934127) — Architectural & Footprint Verification (relation/14934127)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-        "sourceUrl": "https://www.openstreetmap.org/relation/14934127",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 花地玛堂区精品建筑 (14934127) at (113.55686°E, 22.20742°N), height 24.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "花地玛堂区精品建筑 (14934127) — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 花地玛堂区精品建筑 (14934127).",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/nossa-senhora-de-fatima-lm-14934127.glb",
     "regionPath": "asia/china/macau/macau/nossa-senhora-de-fatima/landmarks/nossa-senhora-de-fatima-lm-14934127.glb",
-    "sha256": "ce9bbab8e78b16f5910728678998c32fc76d9b66cdd16bd3ba3a004a4b8751be",
-    "bytes": 35632,
-    "vertices": 462,
-    "triangles": 318,
-    "primitives": 11,
+    "sha256": "a451d047aedb55b6760eee0a3309852f91629c39a47c8595c7bc6dcf04d3684e",
+    "bytes": 53828,
+    "vertices": 1224,
+    "triangles": 600,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_facade_residential_balcony",
-      "mat_glass_curtain_sky",
       "mat_metal_anodized_silver",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Macau SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; residential_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:21:16Z"
+    "verifiedAt": "2027-01-01T01:51:40Z"
   }
 }

@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820004-se-lm-654134260",
   "slug": "se-lm-654134260",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/se",
   "adcode": "820004",
   "name": "司法警察局大樓 Edificio da Polícia Judiciária",
   "nameEn": "Judiciary Police Building",
-  "category": "cylindrical_tower",
+  "category": "commercial_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.551265,
-    "lat": 22.192093,
+    "lon": 113.5512655,
+    "lat": 22.1920925,
     "baseAltM": 43.17,
     "yawDeg": 90.0,
     "cutoutRadiusM": 0.0,
@@ -22,17 +23,16 @@
   "architecturalAudit": {
     "officialName": "司法警察局大樓 Edificio da Polícia Judiciária",
     "officialNameEn": "Judiciary Police Building",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 70.2,
+    "architect": "未核实",
     "architecturalHeightM": 73.9,
-    "floors": 19,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "The mapped OSM height tag; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "360° 外向法线校验圆柱渐收玻璃幕墙摩天楼（直径 43.6m × 高 73.9m，绝无单侧背向剔除空洞）",
-      "环形商业裙房 + 多道金属避难层环箍 + 折面玻璃塔冠与夜景环形光晕"
+      "OSM way/654134260 mapped exterior outline and any courtyard holes retained; height 73.90m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 19/19). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,57 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/654134260",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-      "https://www.skyscrapercenter.com/city/macau"
+      "https://www.openstreetmap.org/way/654134260"
     ],
-    "photoReferences": [
-      {
-        "title": "司法警察局大樓 Edificio da Polícia Judiciária — Architectural & Footprint Verification (way/654134260)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-        "sourceUrl": "https://www.openstreetmap.org/way/654134260",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 司法警察局大樓 Edificio da Polícia Judiciária at (113.55127°E, 22.19209°N), height 73.9m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "司法警察局大樓 Edificio da Polícia Judiciária — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 司法警察局大樓 Edificio da Polícia Judiciária.",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/se-lm-654134260.glb",
     "regionPath": "asia/china/macau/macau/se/landmarks/se-lm-654134260.glb",
-    "sha256": "b99a74547738a8f084fe4c47a61cb6d75c4a381bdb4192812572bafbda6e0f6b",
-    "bytes": 79980,
-    "vertices": 1328,
-    "triangles": 1832,
-    "primitives": 10,
+    "sha256": "96d404a139b48c1189fc6343be5432d305d4d3bf388a6f46b438d20e93b50aed",
+    "bytes": 43732,
+    "vertices": 956,
+    "triangles": 476,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_gold",
+      "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
-      "mat_metal_champagne_bronze",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Macau SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (cylindrical_tower OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; commercial_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:21:16Z"
+    "verifiedAt": "2027-01-01T01:51:41Z"
   }
 }

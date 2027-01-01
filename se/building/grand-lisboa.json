@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820004-grand-lisboa",
   "slug": "grand-lisboa",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/macau/macau/se",
   "adcode": "820004",
   "name": "新葡京酒店",
@@ -46,7 +47,9 @@
       "https://commons.wikimedia.org/wiki/Category:Grand_Lisboa",
       "https://www.skyscrapercenter.com/building/grand-lisboa/909"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "新葡京酒店 — Architectural & Footprint Verification (way/192182404)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Grand_Lisboa",

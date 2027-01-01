@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820002-santo-antonio-lm-488185718",
   "slug": "santo-antonio-lm-488185718",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/santo-antonio",
   "adcode": "820002",
   "name": "大炮台迴廊 Acesso à Fortaleza do Monte",
   "nameEn": "Mount Fortress Corridor",
-  "category": "commercial_landmark",
+  "category": "masonry_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.543128,
-    "lat": 22.196905,
+    "lon": 113.5431285,
+    "lat": 22.1969051,
     "baseAltM": 45.39,
     "yawDeg": 50.6,
     "cutoutRadiusM": 0.0,
@@ -22,17 +23,16 @@
   "architecturalAudit": {
     "officialName": "大炮台迴廊 Acesso à Fortaleza do Monte",
     "officialNameEn": "Mount Fortress Corridor",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 41.1,
+    "architect": "未核实",
     "architecturalHeightM": 43.3,
-    "floors": 11,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "The mapped OSM height tag; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "基于 OSM 实测基底（70.3m × 11.7m）与高度（43.3m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
-      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+      "OSM way/488185718 mapped exterior outline and any courtyard holes retained; height 43.30m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 3/3). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,59 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/488185718",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-      "https://www.skyscrapercenter.com/city/macau"
+      "https://www.openstreetmap.org/way/488185718"
     ],
-    "photoReferences": [
-      {
-        "title": "大炮台迴廊 Acesso à Fortaleza do Monte — Architectural & Footprint Verification (way/488185718)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Macau",
-        "sourceUrl": "https://www.openstreetmap.org/way/488185718",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 大炮台迴廊 Acesso à Fortaleza do Monte at (113.54313°E, 22.19691°N), height 43.3m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "大炮台迴廊 Acesso à Fortaleza do Monte — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/macau",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 大炮台迴廊 Acesso à Fortaleza do Monte.",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/santo-antonio-lm-488185718.glb",
     "regionPath": "asia/china/macau/macau/santo-antonio/landmarks/santo-antonio-lm-488185718.glb",
-    "sha256": "43e4f71b31c1461daceefbc0ecff3ca85ebbe3213574b1fa174b86fcc0e697d9",
-    "bytes": 85732,
-    "vertices": 1758,
-    "triangles": 966,
-    "primitives": 12,
+    "sha256": "2a9468c856dc44d9a1cd65b25168894b89907f801c315c846170f3fba6aedab8",
+    "bytes": 35340,
+    "vertices": 736,
+    "triangles": 362,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_sky",
-      "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary",
-      "mat_led_accent_secondary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Macau SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; masonry_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:21:16Z"
+    "verifiedAt": "2027-01-01T01:51:41Z"
   }
 }

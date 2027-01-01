@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820007-morpheus-city-of-dreams",
   "slug": "morpheus-city-of-dreams",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/macau/macau/cotai",
   "adcode": "820007",
   "name": "摩珀斯酒店（新濠天地）",
@@ -45,7 +46,9 @@
       "https://commons.wikimedia.org/wiki/Category:Morpheus_Macau",
       "https://www.skyscrapercenter.com/building/city-of-dreams-tower-5/16429"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "摩珀斯酒店（新濠天地） — Architectural & Footprint Verification (way/609387455)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Morpheus_Macau",

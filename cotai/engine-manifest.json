@@ -298,19 +298,19 @@
     },
     {
       "id": "cotai-lm-424248230",
-      "name": "路氹城156米超高层地标 (424248230)",
-      "nameEn": "Cotai Strip 156m High-Rise (424248230)",
+      "name": "cotai 建筑 (424248230)",
+      "nameEn": "Building 424248230",
       "file": "landmarks/cotai-lm-424248230.glb",
       "wgs84": {
         "lon": 113.561856,
-        "lat": 22.146379,
+        "lat": 22.1463793,
         "baseAltM": 2.52
       },
       "threejs": {
         "positionM": [
           -448.109,
           2.52,
-          13.399
+          13.365
         ],
         "rotationYDeg": 7.49,
         "scale": [
@@ -324,12 +324,12 @@
         "positionM": [
           448.109,
           2.52,
-          13.399
+          13.365
         ],
         "worldEnuPositionM": [
           -448.109,
           2.52,
-          -13.399
+          -13.365
         ],
         "rotationEulerDeg": [
           0.0,
@@ -345,7 +345,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -1339.86,
+          -1336.54,
           -44810.86,
           252.0
         ],
@@ -364,18 +364,18 @@
     {
       "id": "cotai-lm-10335293702",
       "name": "大潭山壹號 One Grantai",
-      "nameEn": "Cotai Strip 153m High-Rise (10335293702)",
+      "nameEn": "Building 10335293702",
       "file": "landmarks/cotai-lm-10335293702.glb",
       "wgs84": {
         "lon": 113.563849,
-        "lat": 22.152854,
+        "lat": 22.1528543,
         "baseAltM": 17.05
       },
       "threejs": {
         "positionM": [
           -242.519,
           17.05,
-          -703.593
+          -703.626
         ],
         "rotationYDeg": 125.9,
         "scale": [
@@ -389,12 +389,12 @@
         "positionM": [
           242.519,
           17.05,
-          -703.593
+          -703.626
         ],
         "worldEnuPositionM": [
           -242.519,
           17.05,
-          703.593
+          703.626
         ],
         "rotationEulerDeg": [
           0.0,
@@ -410,7 +410,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          70359.27,
+          70362.59,
           -24251.92,
           1705.0
         ],
@@ -429,18 +429,18 @@
     {
       "id": "cotai-lm-10335293701",
       "name": "大潭山壹號 One Grantai",
-      "nameEn": "Cotai Strip 153m High-Rise (10335293701)",
+      "nameEn": "Building 10335293701",
       "file": "landmarks/cotai-lm-10335293701.glb",
       "wgs84": {
-        "lon": 113.564129,
-        "lat": 22.152605,
+        "lon": 113.5641292,
+        "lat": 22.1526046,
         "baseAltM": 14.3
       },
       "threejs": {
         "positionM": [
-          -213.636,
+          -213.615,
           14.3,
-          -676.02
+          -675.976
         ],
         "rotationYDeg": 152.81,
         "scale": [
@@ -452,14 +452,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          213.636,
+          213.615,
           14.3,
-          -676.02
+          -675.976
         ],
         "worldEnuPositionM": [
-          -213.636,
+          -213.615,
           14.3,
-          676.02
+          675.976
         ],
         "rotationEulerDeg": [
           0.0,
@@ -475,8 +475,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          67602.03,
-          -21363.56,
+          67597.6,
+          -21361.49,
           1430.0
         ],
         "rotationPYRDeg": [
@@ -493,19 +493,19 @@
     },
     {
       "id": "cotai-lm-10335293721",
-      "name": "路氹城151米超高层地标 (10335293721)",
-      "nameEn": "Cotai Strip 151m High-Rise (10335293721)",
+      "name": "cotai 建筑 (10335293721)",
+      "nameEn": "Building 10335293721",
       "file": "landmarks/cotai-lm-10335293721.glb",
       "wgs84": {
-        "lon": 113.564325,
-        "lat": 22.153106,
+        "lon": 113.5643253,
+        "lat": 22.1531063,
         "baseAltM": 25.65
       },
       "threejs": {
         "positionM": [
-          -193.417,
+          -193.386,
           25.65,
-          -731.497
+          -731.53
         ],
         "rotationYDeg": 38.3,
         "scale": [
@@ -517,14 +517,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          193.417,
+          193.386,
           25.65,
-          -731.497
+          -731.53
         ],
         "worldEnuPositionM": [
-          -193.417,
+          -193.386,
           25.65,
-          731.497
+          731.53
         ],
         "rotationEulerDeg": [
           0.0,
@@ -540,8 +540,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          73149.72,
-          -19341.71,
+          73153.04,
+          -19338.61,
           2565.0
         ],
         "rotationPYRDeg": [
@@ -558,19 +558,19 @@
     },
     {
       "id": "cotai-lm-10335293722",
-      "name": "路氹城151米超高层地标 (10335293722)",
-      "nameEn": "Cotai Strip 151m High-Rise (10335293722)",
+      "name": "cotai 建筑 (10335293722)",
+      "nameEn": "Building 10335293722",
       "file": "landmarks/cotai-lm-10335293722.glb",
       "wgs84": {
-        "lon": 113.564657,
-        "lat": 22.153319,
+        "lon": 113.5646568,
+        "lat": 22.1533194,
         "baseAltM": 31.41
       },
       "threejs": {
         "positionM": [
-          -159.169,
+          -159.19,
           31.41,
-          -755.083
+          -755.127
         ],
         "rotationYDeg": -52.3,
         "scale": [
@@ -582,14 +582,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          159.169,
+          159.19,
           31.41,
-          -755.083
+          -755.127
         ],
         "worldEnuPositionM": [
-          -159.169,
+          -159.19,
           31.41,
-          755.083
+          755.127
         ],
         "rotationEulerDeg": [
           0.0,
@@ -605,8 +605,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          75508.32,
-          -15916.93,
+          75512.75,
+          -15919.0,
           3141.0
         ],
         "rotationPYRDeg": [
@@ -623,17 +623,17 @@
     },
     {
       "id": "cotai-lm-378848866",
-      "name": "路氹城134米超高层地标 (378848866)",
-      "nameEn": "Cotai Strip 134m High-Rise (378848866)",
+      "name": "cotai 建筑 (378848866)",
+      "nameEn": "Building 378848866",
       "file": "landmarks/cotai-lm-378848866.glb",
       "wgs84": {
-        "lon": 113.567815,
+        "lon": 113.5678148,
         "lat": 22.149146,
         "baseAltM": 2.23
       },
       "threejs": {
         "positionM": [
-          166.597,
+          166.576,
           2.23,
           -292.998
         ],
@@ -647,12 +647,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -166.597,
+          -166.576,
           2.23,
           -292.998
         ],
         "worldEnuPositionM": [
-          166.597,
+          166.576,
           2.23,
           292.998
         ],
@@ -671,7 +671,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           29299.75,
-          16659.66,
+          16657.59,
           223.0
         ],
         "rotationPYRDeg": [
@@ -692,15 +692,15 @@
       "nameEn": "Wynn Palace",
       "file": "landmarks/cotai-lm-498346215.glb",
       "wgs84": {
-        "lon": 113.571685,
-        "lat": 22.148043,
+        "lon": 113.5716848,
+        "lat": 22.1480428,
         "baseAltM": 2.09
       },
       "threejs": {
         "positionM": [
-          565.809,
+          565.789,
           2.09,
-          -170.86
+          -170.838
         ],
         "rotationYDeg": 92.98,
         "scale": [
@@ -712,14 +712,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -565.809,
+          -565.789,
           2.09,
-          -170.86
+          -170.838
         ],
         "worldEnuPositionM": [
-          565.809,
+          565.789,
           2.09,
-          170.86
+          170.838
         ],
         "rotationEulerDeg": [
           0.0,
@@ -735,8 +735,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          17085.98,
-          56580.93,
+          17083.77,
+          56578.87,
           209.0
         ],
         "rotationPYRDeg": [
@@ -753,17 +753,17 @@
     },
     {
       "id": "cotai-lm-1374097083",
-      "name": "路氹城116米超高层地标 (1374097083)",
-      "nameEn": "Cotai Strip 116m High-Rise (1374097083)",
+      "name": "cotai 建筑 (1374097083)",
+      "nameEn": "Building 1374097083",
       "file": "landmarks/cotai-lm-1374097083.glb",
       "wgs84": {
-        "lon": 113.550471,
+        "lon": 113.5504713,
         "lat": 22.151041,
         "baseAltM": 2.07
       },
       "threejs": {
         "positionM": [
-          -1622.537,
+          -1622.506,
           2.07,
           -502.835
         ],
@@ -777,12 +777,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          1622.537,
+          1622.506,
           2.07,
           -502.835
         ],
         "worldEnuPositionM": [
-          -1622.537,
+          -1622.506,
           2.07,
           502.835
         ],
@@ -801,7 +801,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           50283.51,
-          -162253.7,
+          -162250.6,
           207.0
         ],
         "rotationPYRDeg": [
@@ -818,19 +818,19 @@
     },
     {
       "id": "cotai-lm-192095881",
-      "name": "路氹城精品建筑 (192095881)",
-      "nameEn": "Cotai Strip Urban Landmark (192095881)",
+      "name": "cotai 建筑 (192095881)",
+      "nameEn": "Building 192095881",
       "file": "landmarks/cotai-lm-192095881.glb",
       "wgs84": {
-        "lon": 113.566294,
-        "lat": 22.149163,
+        "lon": 113.5662937,
+        "lat": 22.1491626,
         "baseAltM": 2.44
       },
       "threejs": {
         "positionM": [
-          9.697,
+          9.666,
           2.44,
-          -294.88
+          -294.836
         ],
         "rotationYDeg": -13.55,
         "scale": [
@@ -842,14 +842,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -9.697,
+          -9.666,
           2.44,
-          -294.88
+          -294.836
         ],
         "worldEnuPositionM": [
-          9.697,
+          9.666,
           2.44,
-          294.88
+          294.836
         ],
         "rotationEulerDeg": [
           0.0,
@@ -865,8 +865,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          29488.0,
-          969.66,
+          29483.57,
+          966.57,
           244.0
         ],
         "rotationPYRDeg": [
@@ -884,18 +884,18 @@
     {
       "id": "cotai-lm-424248221",
       "name": "St. Mark's Bell Tower",
-      "nameEn": "Cotai Strip Urban Landmark (424248221)",
+      "nameEn": "Building 424248221",
       "file": "landmarks/cotai-lm-424248221.glb",
       "wgs84": {
-        "lon": 113.563205,
-        "lat": 22.147724,
+        "lon": 113.5632049,
+        "lat": 22.1477238,
         "baseAltM": 2.11
       },
       "threejs": {
         "positionM": [
-          -308.952,
+          -308.962,
           2.11,
-          -135.536
+          -135.514
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -907,14 +907,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          308.952,
+          308.962,
           2.11,
-          -135.536
+          -135.514
         ],
         "worldEnuPositionM": [
-          -308.952,
+          -308.962,
           2.11,
-          135.536
+          135.514
         ],
         "rotationEulerDeg": [
           0.0,
@@ -930,8 +930,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          13553.63,
-          -30895.15,
+          13551.41,
+          -30896.18,
           211.0
         ],
         "rotationPYRDeg": [
@@ -948,19 +948,19 @@
     },
     {
       "id": "cotai-lm-1374097084",
-      "name": "路氹城精品建筑 (1374097084)",
-      "nameEn": "Cotai Strip Urban Landmark (1374097084)",
+      "name": "cotai 建筑 (1374097084)",
+      "nameEn": "Building 1374097084",
       "file": "landmarks/cotai-lm-1374097084.glb",
       "wgs84": {
-        "lon": 113.550482,
-        "lat": 22.150584,
+        "lon": 113.5504821,
+        "lat": 22.1505843,
         "baseAltM": 1.75
       },
       "threejs": {
         "positionM": [
-          -1621.402,
+          -1621.392,
           1.75,
-          -452.23
+          -452.264
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -972,14 +972,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          1621.402,
+          1621.392,
           1.75,
-          -452.23
+          -452.264
         ],
         "worldEnuPositionM": [
-          -1621.402,
+          -1621.392,
           1.75,
-          452.23
+          452.264
         ],
         "rotationEulerDeg": [
           0.0,
@@ -995,8 +995,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          45223.05,
-          -162140.22,
+          45226.37,
+          -162139.19,
           175.0
         ],
         "rotationPYRDeg": [
@@ -1017,15 +1017,15 @@
       "nameEn": "Athlete Training and Development Centre",
       "file": "landmarks/cotai-lm-753019902.glb",
       "wgs84": {
-        "lon": 113.571339,
-        "lat": 22.142108,
+        "lon": 113.5713391,
+        "lat": 22.1421077,
         "baseAltM": 2.52
       },
       "threejs": {
         "positionM": [
-          530.117,
+          530.128,
           2.52,
-          486.336
+          486.369
         ],
         "rotationYDeg": 180.13,
         "scale": [
@@ -1037,14 +1037,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -530.117,
+          -530.128,
           2.52,
-          486.336
+          486.369
         ],
         "worldEnuPositionM": [
-          530.117,
+          530.128,
           2.52,
-          -486.336
+          -486.369
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1060,8 +1060,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -48633.6,
-          53011.75,
+          -48636.92,
+          53012.78,
           252.0
         ],
         "rotationPYRDeg": [
@@ -1083,14 +1083,14 @@
       "file": "landmarks/cotai-lm-289598416.glb",
       "wgs84": {
         "lon": 113.544141,
-        "lat": 22.135617,
+        "lat": 22.1356166,
         "baseAltM": 1.87
       },
       "threejs": {
         "positionM": [
           -2275.513,
           1.87,
-          1205.099
+          1205.143
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -1104,12 +1104,12 @@
         "positionM": [
           2275.513,
           1.87,
-          1205.099
+          1205.143
         ],
         "worldEnuPositionM": [
           -2275.513,
           1.87,
-          -1205.099
+          -1205.143
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1125,7 +1125,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -120509.9,
+          -120514.33,
           -227551.29,
           187.0
         ],
@@ -1147,15 +1147,15 @@
       "nameEn": "Block G Dormitory",
       "file": "landmarks/cotai-lm-402077170.glb",
       "wgs84": {
-        "lon": 113.570147,
-        "lat": 22.15211,
+        "lon": 113.5701465,
+        "lat": 22.1521096,
         "baseAltM": 2.52
       },
       "threejs": {
         "positionM": [
-          407.156,
+          407.104,
           2.52,
-          -621.208
+          -621.164
         ],
         "rotationYDeg": 121.6,
         "scale": [
@@ -1167,14 +1167,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -407.156,
+          -407.104,
           2.52,
-          -621.208
+          -621.164
         ],
         "worldEnuPositionM": [
-          407.156,
+          407.104,
           2.52,
-          621.208
+          621.164
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1190,8 +1190,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          62120.79,
-          40715.58,
+          62116.36,
+          40710.42,
           252.0
         ],
         "rotationPYRDeg": [
@@ -1212,15 +1212,15 @@
       "nameEn": "Research Building (N22)",
       "file": "landmarks/cotai-lm-289598415.glb",
       "wgs84": {
-        "lon": 113.543241,
-        "lat": 22.135075,
+        "lon": 113.5432415,
+        "lat": 22.1350747,
         "baseAltM": 2.89
       },
       "threejs": {
         "positionM": [
-          -2368.353,
+          -2368.302,
           2.89,
-          1265.116
+          1265.149
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -1232,14 +1232,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          2368.353,
+          2368.302,
           2.89,
-          1265.116
+          1265.149
         ],
         "worldEnuPositionM": [
-          -2368.353,
+          -2368.302,
           2.89,
-          -1265.116
+          -1265.149
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1255,8 +1255,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -126511.59,
-          -236835.31,
+          -126514.91,
+          -236830.15,
           289.0
         ],
         "rotationPYRDeg": [
@@ -1274,18 +1274,18 @@
     {
       "id": "cotai-lm-389178769",
       "name": "Studio City",
-      "nameEn": "Cotai Strip Urban Landmark (389178769)",
+      "nameEn": "Building 389178769",
       "file": "landmarks/cotai-lm-389178769.glb",
       "wgs84": {
-        "lon": 113.56086,
-        "lat": 22.141171,
+        "lon": 113.5608595,
+        "lat": 22.1411714,
         "baseAltM": 2.55
       },
       "threejs": {
         "positionM": [
-          -550.852,
+          -550.903,
           2.55,
-          590.092
+          590.048
         ],
         "rotationYDeg": 5.16,
         "scale": [
@@ -1297,14 +1297,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          550.852,
+          550.903,
           2.55,
-          590.092
+          590.048
         ],
         "worldEnuPositionM": [
-          -550.852,
+          -550.903,
           2.55,
-          -590.092
+          -590.048
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1320,8 +1320,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -59009.21,
-          -55085.18,
+          -59004.78,
+          -55090.33,
           255.0
         ],
         "rotationPYRDeg": [
@@ -1339,18 +1339,18 @@
     {
       "id": "cotai-lm-908131558",
       "name": "上葡京 Palácio Grande Lisboa",
-      "nameEn": "Cotai Strip Urban Landmark (908131558)",
+      "nameEn": "Building 908131558",
       "file": "landmarks/cotai-lm-908131558.glb",
       "wgs84": {
         "lon": 113.574023,
-        "lat": 22.144191,
+        "lat": 22.1441913,
         "baseAltM": 2.52
       },
       "threejs": {
         "positionM": [
           806.988,
           2.52,
-          255.681
+          255.648
         ],
         "rotationYDeg": 157.83,
         "scale": [
@@ -1364,12 +1364,12 @@
         "positionM": [
           -806.988,
           2.52,
-          255.681
+          255.648
         ],
         "worldEnuPositionM": [
           806.988,
           2.52,
-          -255.681
+          -255.648
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1385,7 +1385,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -25568.07,
+          -25564.75,
           80698.75,
           252.0
         ],
@@ -1404,18 +1404,18 @@
     {
       "id": "cotai-lm-865218250",
       "name": "葡京人 Lisboeta",
-      "nameEn": "Cotai Strip Urban Landmark (865218250)",
+      "nameEn": "Building 865218250",
       "file": "landmarks/cotai-lm-865218250.glb",
       "wgs84": {
-        "lon": 113.573439,
-        "lat": 22.140215,
+        "lon": 113.5734387,
+        "lat": 22.1402149,
         "baseAltM": 2.55
       },
       "threejs": {
         "positionM": [
-          746.745,
+          746.714,
           2.55,
-          695.952
+          695.963
         ],
         "rotationYDeg": 255.1,
         "scale": [
@@ -1427,14 +1427,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -746.745,
+          -746.714,
           2.55,
-          695.952
+          695.963
         ],
         "worldEnuPositionM": [
-          746.745,
+          746.714,
           2.55,
-          -695.952
+          -695.963
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1450,8 +1450,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -69595.21,
-          74674.45,
+          -69596.32,
+          74671.36,
           255.0
         ],
         "rotationPYRDeg": [
@@ -1472,15 +1472,15 @@
       "nameEn": "Galaxy International Convention Center",
       "file": "landmarks/cotai-lm-1050168782.glb",
       "wgs84": {
-        "lon": 113.556841,
-        "lat": 22.144569,
+        "lon": 113.5568405,
+        "lat": 22.1445695,
         "baseAltM": 2.52
       },
       "threejs": {
         "positionM": [
-          -965.435,
+          -965.486,
           2.52,
-          213.824
+          213.769
         ],
         "rotationYDeg": 90.8,
         "scale": [
@@ -1492,14 +1492,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          965.435,
+          965.486,
           2.52,
-          213.824
+          213.769
         ],
         "worldEnuPositionM": [
-          -965.435,
+          -965.486,
           2.52,
-          -213.824
+          -213.769
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1515,8 +1515,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -21382.4,
-          -96543.48,
+          -21376.86,
+          -96548.63,
           252.0
         ],
         "rotationPYRDeg": [
@@ -1537,15 +1537,15 @@
       "nameEn": "Central Teaching Building (E3,E4,E5,E6,E7)",
       "file": "landmarks/cotai-lm-7786319.glb",
       "wgs84": {
-        "lon": 113.545517,
-        "lat": 22.128593,
+        "lon": 113.5455173,
+        "lat": 22.1285927,
         "baseAltM": 2.13
       },
       "threejs": {
         "positionM": [
-          -2133.571,
+          -2133.54,
           2.13,
-          1982.882
+          1982.915
         ],
         "rotationYDeg": 180.18,
         "scale": [
@@ -1557,14 +1557,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          2133.571,
+          2133.54,
           2.13,
-          1982.882
+          1982.915
         ],
         "worldEnuPositionM": [
-          -2133.571,
+          -2133.54,
           2.13,
-          -1982.882
+          -1982.915
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1580,8 +1580,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -198288.23,
-          -213357.06,
+          -198291.55,
+          -213353.96,
           213.0
         ],
         "rotationPYRDeg": [
@@ -1602,15 +1602,15 @@
       "nameEn": "General Hospital Building",
       "file": "landmarks/cotai-lm-548048629.glb",
       "wgs84": {
-        "lon": 113.565204,
-        "lat": 22.136439,
+        "lon": 113.5652037,
+        "lat": 22.1364387,
         "baseAltM": 2.63
       },
       "threejs": {
         "positionM": [
-          -102.743,
+          -102.774,
           2.63,
-          1114.077
+          1114.11
         ],
         "rotationYDeg": 3.32,
         "scale": [
@@ -1622,14 +1622,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          102.743,
+          102.774,
           2.63,
-          1114.077
+          1114.11
         ],
         "worldEnuPositionM": [
-          -102.743,
+          -102.774,
           2.63,
-          -1114.077
+          -1114.11
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1645,8 +1645,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -111407.71,
-          -10274.31,
+          -111411.03,
+          -10277.41,
           263.0
         ],
         "rotationPYRDeg": [
@@ -1667,15 +1667,15 @@
       "nameEn": "Cargo Terminal",
       "file": "landmarks/cotai-lm-192096018.glb",
       "wgs84": {
-        "lon": 113.571543,
-        "lat": 22.153298,
+        "lon": 113.5715426,
+        "lat": 22.1532982,
         "baseAltM": 3.5
       },
       "threejs": {
         "positionM": [
-          551.161,
+          551.12,
           3.5,
-          -752.758
+          -752.78
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -1687,14 +1687,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -551.161,
+          -551.12,
           3.5,
-          -752.758
+          -752.78
         ],
         "worldEnuPositionM": [
-          551.161,
+          551.12,
           3.5,
-          752.758
+          752.78
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1710,8 +1710,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          75275.78,
-          55116.12,
+          75277.99,
+          55112.0,
           350.0
         ],
         "rotationPYRDeg": [
@@ -1732,15 +1732,15 @@
       "nameEn": "Wu Yee Sun Library of the University of Macau (E2)",
       "file": "landmarks/cotai-lm-241702236.glb",
       "wgs84": {
-        "lon": 113.544888,
-        "lat": 22.130019,
+        "lon": 113.5448885,
+        "lat": 22.1300193,
         "baseAltM": 2.25
       },
       "threejs": {
         "positionM": [
-          -2198.456,
+          -2198.404,
           2.25,
-          1824.978
+          1824.945
         ],
         "rotationYDeg": -90.35,
         "scale": [
@@ -1752,14 +1752,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          2198.456,
+          2198.404,
           2.25,
-          1824.978
+          1824.945
         ],
         "worldEnuPositionM": [
-          -2198.456,
+          -2198.404,
           2.25,
-          -1824.978
+          -1824.945
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1775,8 +1775,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -182497.81,
-          -219845.56,
+          -182494.49,
+          -219840.4,
           225.0
         ],
         "rotationPYRDeg": [
@@ -1797,15 +1797,15 @@
       "nameEn": "E11",
       "file": "landmarks/cotai-lm-289598411.glb",
       "wgs84": {
-        "lon": 113.543313,
-        "lat": 22.132389,
+        "lon": 113.5433126,
+        "lat": 22.1323893,
         "baseAltM": 2.4
       },
       "threejs": {
         "positionM": [
-          -2360.926,
+          -2360.967,
           2.4,
-          1562.543
+          1562.509
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -1817,14 +1817,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          2360.926,
+          2360.967,
           2.4,
-          1562.543
+          1562.509
         ],
         "worldEnuPositionM": [
-          -2360.926,
+          -2360.967,
           2.4,
-          -1562.543
+          -1562.509
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1840,8 +1840,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -156254.27,
-          -236092.59,
+          -156250.94,
+          -236096.71,
           240.0
         ],
         "rotationPYRDeg": [
@@ -1862,15 +1862,15 @@
       "nameEn": "Faculty of Arts and Humanities (E21A) Faculty of Social Sciences (E21B)",
       "file": "landmarks/cotai-lm-7786320.glb",
       "wgs84": {
-        "lon": 113.543021,
-        "lat": 22.12928,
+        "lon": 113.5430208,
+        "lat": 22.1292798,
         "baseAltM": 2.51
       },
       "threejs": {
         "positionM": [
-          -2391.047,
+          -2391.068,
           2.51,
-          1906.809
+          1906.831
         ],
         "rotationYDeg": 179.7,
         "scale": [
@@ -1882,14 +1882,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          2391.047,
+          2391.068,
           2.51,
-          1906.809
+          1906.831
         ],
         "worldEnuPositionM": [
-          -2391.047,
+          -2391.068,
           2.51,
-          -1906.809
+          -1906.831
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1905,8 +1905,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -190680.92,
-          -239104.74,
+          -190683.14,
+          -239106.8,
           251.0
         ],
         "rotationPYRDeg": [
@@ -1927,15 +1927,15 @@
       "nameEn": "E12",
       "file": "landmarks/cotai-lm-289598366.glb",
       "wgs84": {
-        "lon": 113.543188,
-        "lat": 22.130886,
+        "lon": 113.5431882,
+        "lat": 22.1308864,
         "baseAltM": 3.22
       },
       "threejs": {
         "positionM": [
-          -2373.82,
+          -2373.8,
           3.22,
-          1728.973
+          1728.929
         ],
         "rotationYDeg": -1.16,
         "scale": [
@@ -1947,14 +1947,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          2373.82,
+          2373.8,
           3.22,
-          1728.973
+          1728.929
         ],
         "worldEnuPositionM": [
-          -2373.82,
+          -2373.8,
           3.22,
-          -1728.973
+          -1728.929
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1970,8 +1970,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -172897.32,
-          -237382.04,
+          -172892.89,
+          -237379.97,
           322.0
         ],
         "rotationPYRDeg": [
@@ -1992,15 +1992,15 @@
       "nameEn": "Ballroom",
       "file": "landmarks/cotai-lm-424248210.glb",
       "wgs84": {
-        "lon": 113.559253,
-        "lat": 22.146454,
+        "lon": 113.5592533,
+        "lat": 22.1464538,
         "baseAltM": 2.52
       },
       "threejs": {
         "positionM": [
-          -716.623,
+          -716.592,
           2.52,
-          5.094
+          5.116
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -2012,14 +2012,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          716.623,
+          716.592,
           2.52,
-          5.094
+          5.116
         ],
         "worldEnuPositionM": [
-          -716.623,
+          -716.592,
           2.52,
-          -5.094
+          -5.116
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2035,8 +2035,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -509.37,
-          -71662.31,
+          -511.58,
+          -71659.21,
           252.0
         ],
         "rotationPYRDeg": [
@@ -2053,19 +2053,19 @@
     },
     {
       "id": "cotai-lm-747484359",
-      "name": "路氹城精品建筑 (747484359)",
-      "nameEn": "Cotai Strip Urban Landmark (747484359)",
+      "name": "cotai 建筑 (747484359)",
+      "nameEn": "Building 747484359",
       "file": "landmarks/cotai-lm-747484359.glb",
       "wgs84": {
-        "lon": 113.567848,
-        "lat": 22.145945,
+        "lon": 113.5678485,
+        "lat": 22.1459455,
         "baseAltM": 2.5
       },
       "threejs": {
         "positionM": [
-          170.001,
+          170.052,
           2.5,
-          61.456
+          61.401
         ],
         "rotationYDeg": -80.62,
         "scale": [
@@ -2077,14 +2077,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -170.001,
+          -170.052,
           2.5,
-          61.456
+          61.401
         ],
         "worldEnuPositionM": [
-          170.001,
+          170.052,
           2.5,
-          -61.456
+          -61.401
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2100,8 +2100,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -6145.64,
-          17000.07,
+          -6140.1,
+          17005.23,
           250.0
         ],
         "rotationPYRDeg": [
@@ -2118,19 +2118,19 @@
     },
     {
       "id": "cotai-lm-498346230",
-      "name": "路氹城精品建筑 (498346230)",
-      "nameEn": "Cotai Strip Urban Landmark (498346230)",
+      "name": "cotai 建筑 (498346230)",
+      "nameEn": "Building 498346230",
       "file": "landmarks/cotai-lm-498346230.glb",
       "wgs84": {
-        "lon": 113.578119,
-        "lat": 22.151424,
+        "lon": 113.5781193,
+        "lat": 22.1514239,
         "baseAltM": 2.51
       },
       "threejs": {
         "positionM": [
-          1229.514,
+          1229.544,
           2.51,
-          -545.246
+          -545.234
         ],
         "rotationYDeg": 120.87,
         "scale": [
@@ -2142,14 +2142,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -1229.514,
+          -1229.544,
           2.51,
-          -545.246
+          -545.234
         ],
         "worldEnuPositionM": [
-          1229.514,
+          1229.544,
           2.51,
-          545.246
+          545.234
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2165,8 +2165,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          54524.56,
-          122951.35,
+          54523.45,
+          122954.45,
           251.0
         ],
         "rotationPYRDeg": [
@@ -2183,19 +2183,19 @@
     },
     {
       "id": "cotai-lm-498346228",
-      "name": "路氹城精品建筑 (498346228)",
-      "nameEn": "Cotai Strip Urban Landmark (498346228)",
+      "name": "cotai 建筑 (498346228)",
+      "nameEn": "Building 498346228",
       "file": "landmarks/cotai-lm-498346228.glb",
       "wgs84": {
-        "lon": 113.579009,
-        "lat": 22.150176,
+        "lon": 113.5790086,
+        "lat": 22.1501757,
         "baseAltM": 2.52
       },
       "threejs": {
         "positionM": [
-          1321.322,
+          1321.281,
           2.52,
-          -407.052
+          -407.019
         ],
         "rotationYDeg": 72.77,
         "scale": [
@@ -2207,14 +2207,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -1321.322,
+          -1321.281,
           2.52,
-          -407.052
+          -407.019
         ],
         "worldEnuPositionM": [
-          1321.322,
+          1321.281,
           2.52,
-          407.052
+          407.019
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2230,8 +2230,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          40705.17,
-          132132.21,
+          40701.85,
+          132128.09,
           252.0
         ],
         "rotationPYRDeg": [
@@ -2248,17 +2248,17 @@
     },
     {
       "id": "cotai-lm-1026916180",
-      "name": "路氹城精品建筑 (1026916180)",
-      "nameEn": "Cotai Strip Urban Landmark (1026916180)",
+      "name": "cotai 建筑 (1026916180)",
+      "nameEn": "Building 1026916180",
       "file": "landmarks/cotai-lm-1026916180.glb",
       "wgs84": {
-        "lon": 113.579595,
+        "lon": 113.5795947,
         "lat": 22.149028,
         "baseAltM": 2.52
       },
       "threejs": {
         "positionM": [
-          1381.771,
+          1381.74,
           2.52,
           -279.931
         ],
@@ -2272,12 +2272,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -1381.771,
+          -1381.74,
           2.52,
           -279.931
         ],
         "worldEnuPositionM": [
-          1381.771,
+          1381.74,
           2.52,
           279.931
         ],
@@ -2296,7 +2296,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           27993.11,
-          138177.14,
+          138174.05,
           252.0
         ],
         "rotationPYRDeg": [
@@ -2313,19 +2313,19 @@
     },
     {
       "id": "cotai-lm-498346240",
-      "name": "路氹城精品建筑 (498346240)",
-      "nameEn": "Cotai Strip Urban Landmark (498346240)",
+      "name": "cotai 建筑 (498346240)",
+      "nameEn": "Building 498346240",
       "file": "landmarks/cotai-lm-498346240.glb",
       "wgs84": {
-        "lon": 113.577608,
-        "lat": 22.15198,
+        "lon": 113.5776082,
+        "lat": 22.1519804,
         "baseAltM": 2.5
       },
       "threejs": {
         "positionM": [
-          1176.801,
+          1176.822,
           2.5,
-          -606.813
+          -606.857
         ],
         "rotationYDeg": -59.77,
         "scale": [
@@ -2337,14 +2337,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -1176.801,
+          -1176.822,
           2.5,
-          -606.813
+          -606.857
         ],
         "worldEnuPositionM": [
-          1176.801,
+          1176.822,
           2.5,
-          606.813
+          606.857
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2360,8 +2360,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          60681.27,
-          117680.09,
+          60685.7,
+          117682.15,
           250.0
         ],
         "rotationPYRDeg": [
@@ -2378,19 +2378,19 @@
     },
     {
       "id": "cotai-lm-498346229",
-      "name": "路氹城精品建筑 (498346229)",
-      "nameEn": "Cotai Strip Urban Landmark (498346229)",
+      "name": "cotai 建筑 (498346229)",
+      "nameEn": "Building 498346229",
       "file": "landmarks/cotai-lm-498346229.glb",
       "wgs84": {
-        "lon": 113.578347,
-        "lat": 22.149995,
+        "lon": 113.5783474,
+        "lat": 22.1499948,
         "baseAltM": 2.52
       },
       "threejs": {
         "positionM": [
-          1253.033,
+          1253.074,
           2.52,
-          -387.009
+          -386.987
         ],
         "rotationYDeg": 30.48,
         "scale": [
@@ -2402,14 +2402,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -1253.033,
+          -1253.074,
           2.52,
-          -387.009
+          -386.987
         ],
         "worldEnuPositionM": [
-          1253.033,
+          1253.074,
           2.52,
-          387.009
+          386.987
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2425,8 +2425,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          38700.92,
-          125303.3,
+          38698.7,
+          125307.43,
           252.0
         ],
         "rotationPYRDeg": [
@@ -2443,19 +2443,19 @@
     },
     {
       "id": "cotai-lm-924706597",
-      "name": "路氹城精品建筑 (924706597)",
-      "nameEn": "Cotai Strip Urban Landmark (924706597)",
+      "name": "cotai 建筑 (924706597)",
+      "nameEn": "Building 924706597",
       "file": "landmarks/cotai-lm-924706597.glb",
       "wgs84": {
-        "lon": 113.576751,
-        "lat": 22.152814,
+        "lon": 113.5767506,
+        "lat": 22.1528142,
         "baseAltM": 2.41
       },
       "threejs": {
         "positionM": [
-          1088.396,
+          1088.355,
           2.41,
-          -699.163
+          -699.186
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -2467,14 +2467,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -1088.396,
+          -1088.355,
           2.41,
-          -699.163
+          -699.186
         ],
         "worldEnuPositionM": [
-          1088.396,
+          1088.355,
           2.41,
-          699.163
+          699.186
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2490,8 +2490,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          69916.34,
-          108839.64,
+          69918.55,
+          108835.52,
           241.0
         ],
         "rotationPYRDeg": [
@@ -2508,19 +2508,19 @@
     },
     {
       "id": "cotai-lm-1026916181",
-      "name": "路氹城精品建筑 (1026916181)",
-      "nameEn": "Cotai Strip Urban Landmark (1026916181)",
+      "name": "cotai 建筑 (1026916181)",
+      "nameEn": "Building 1026916181",
       "file": "landmarks/cotai-lm-1026916181.glb",
       "wgs84": {
-        "lon": 113.579117,
-        "lat": 22.15111,
+        "lon": 113.5791167,
+        "lat": 22.1511097,
         "baseAltM": 2.49
       },
       "threejs": {
         "positionM": [
-          1332.463,
+          1332.432,
           2.49,
-          -510.476
+          -510.442
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -2532,14 +2532,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -1332.463,
+          -1332.432,
           2.49,
-          -510.476
+          -510.442
         ],
         "worldEnuPositionM": [
-          1332.463,
+          1332.432,
           2.49,
-          510.476
+          510.442
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2555,8 +2555,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          51047.56,
-          133246.3,
+          51044.24,
+          133243.2,
           249.0
         ],
         "rotationPYRDeg": [
@@ -2573,17 +2573,17 @@
     },
     {
       "id": "cotai-lm-424248213",
-      "name": "路氹城精品建筑 (424248213)",
-      "nameEn": "Cotai Strip Urban Landmark (424248213)",
+      "name": "cotai 建筑 (424248213)",
+      "nameEn": "Building 424248213",
       "file": "landmarks/cotai-lm-424248213.glb",
       "wgs84": {
-        "lon": 113.5596,
+        "lon": 113.5595997,
         "lat": 22.145106,
         "baseAltM": 2.52
       },
       "threejs": {
         "positionM": [
-          -680.828,
+          -680.859,
           2.52,
           154.361
         ],
@@ -2597,12 +2597,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          680.828,
+          680.859,
           2.52,
           154.361
         ],
         "worldEnuPositionM": [
-          -680.828,
+          -680.859,
           2.52,
           -154.361
         ],
@@ -2621,7 +2621,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           -15436.07,
-          -68082.8,
+          -68085.9,
           252.0
         ],
         "rotationPYRDeg": [
@@ -2638,17 +2638,17 @@
     },
     {
       "id": "cotai-lm-291592970",
-      "name": "路氹城精品建筑 (291592970)",
-      "nameEn": "Cotai Strip Urban Landmark (291592970)",
+      "name": "cotai 建筑 (291592970)",
+      "nameEn": "Building 291592970",
       "file": "landmarks/cotai-lm-291592970.glb",
       "wgs84": {
-        "lon": 113.554299,
+        "lon": 113.5542988,
         "lat": 22.131188,
         "baseAltM": 2.63
       },
       "threejs": {
         "positionM": [
-          -1227.657,
+          -1227.677,
           2.63,
           1695.532
         ],
@@ -2662,12 +2662,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          1227.657,
+          1227.677,
           2.63,
           1695.532
         ],
         "worldEnuPositionM": [
-          -1227.657,
+          -1227.677,
           2.63,
           -1695.532
         ],
@@ -2686,7 +2686,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           -169553.21,
-          -122765.67,
+          -122767.73,
           263.0
         ],
         "rotationPYRDeg": [
@@ -2703,19 +2703,19 @@
     },
     {
       "id": "cotai-lm-1242498482",
-      "name": "路氹城精品建筑 (1242498482)",
-      "nameEn": "Cotai Strip Urban Landmark (1242498482)",
+      "name": "cotai 建筑 (1242498482)",
+      "nameEn": "Building 1242498482",
       "file": "landmarks/cotai-lm-1242498482.glb",
       "wgs84": {
-        "lon": 113.577538,
-        "lat": 22.153113,
+        "lon": 113.5775382,
+        "lat": 22.1531126,
         "baseAltM": 1.75
       },
       "threejs": {
         "positionM": [
-          1169.58,
+          1169.601,
           1.75,
-          -732.272
+          -732.228
         ],
         "rotationYDeg": 237.29,
         "scale": [
@@ -2727,14 +2727,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -1169.58,
+          -1169.601,
           1.75,
-          -732.272
+          -732.228
         ],
         "worldEnuPositionM": [
-          1169.58,
+          1169.601,
           1.75,
-          732.272
+          732.228
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2750,8 +2750,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          73227.23,
-          116958.0,
+          73222.8,
+          116960.06,
           175.0
         ],
         "rotationPYRDeg": [
@@ -2768,17 +2768,17 @@
     },
     {
       "id": "cotai-lm-192095884",
-      "name": "路氹城精品建筑 (192095884)",
-      "nameEn": "Cotai Strip Urban Landmark (192095884)",
+      "name": "cotai 建筑 (192095884)",
+      "nameEn": "Building 192095884",
       "file": "landmarks/cotai-lm-192095884.glb",
       "wgs84": {
-        "lon": 113.55872,
+        "lon": 113.5587196,
         "lat": 22.146476,
         "baseAltM": 2.52
       },
       "threejs": {
         "positionM": [
-          -771.605,
+          -771.646,
           2.52,
           2.658
         ],
@@ -2792,12 +2792,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          771.605,
+          771.646,
           2.52,
           2.658
         ],
         "worldEnuPositionM": [
-          -771.605,
+          -771.646,
           2.52,
           -2.658
         ],
@@ -2816,7 +2816,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           -265.76,
-          -77160.51,
+          -77164.63,
           252.0
         ],
         "rotationPYRDeg": [
@@ -2837,15 +2837,15 @@
       "nameEn": "Faculty of Business Administration (E22)",
       "file": "landmarks/cotai-lm-414299098.glb",
       "wgs84": {
-        "lon": 113.543171,
-        "lat": 22.128177,
+        "lon": 113.5431712,
+        "lat": 22.1281768,
         "baseAltM": 2.5
       },
       "threejs": {
         "positionM": [
-          -2375.574,
+          -2375.553,
           2.5,
-          2028.947
+          2028.969
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -2857,14 +2857,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          2375.574,
+          2375.553,
           2.5,
-          2028.947
+          2028.969
         ],
         "worldEnuPositionM": [
-          -2375.574,
+          -2375.553,
           2.5,
-          -2028.947
+          -2028.969
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2880,8 +2880,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -202894.69,
-          -237557.4,
+          -202896.9,
+          -237555.34,
           250.0
         ],
         "rotationPYRDeg": [
@@ -2902,13 +2902,13 @@
       "nameEn": "Administration Building of the University of Macau (N6)",
       "file": "landmarks/cotai-lm-289598420.glb",
       "wgs84": {
-        "lon": 113.544206,
+        "lon": 113.5442063,
         "lat": 22.133854,
         "baseAltM": 2.46
       },
       "threejs": {
         "positionM": [
-          -2268.808,
+          -2268.777,
           2.46,
           1400.32
         ],
@@ -2922,12 +2922,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          2268.808,
+          2268.777,
           2.46,
           1400.32
         ],
         "worldEnuPositionM": [
-          -2268.808,
+          -2268.777,
           2.46,
           -1400.32
         ],
@@ -2946,7 +2946,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           -140031.99,
-          -226880.78,
+          -226877.68,
           246.0
         ],
         "rotationPYRDeg": [
@@ -2967,15 +2967,15 @@
       "nameEn": "University of Macau Grand Hall (N2)",
       "file": "landmarks/cotai-lm-289598378.glb",
       "wgs84": {
-        "lon": 113.545507,
-        "lat": 22.13422,
+        "lon": 113.5455071,
+        "lat": 22.1342204,
         "baseAltM": 2.47
       },
       "threejs": {
         "positionM": [
-          -2134.602,
+          -2134.592,
           2.47,
-          1359.792
+          1359.748
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -2987,14 +2987,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          2134.602,
+          2134.592,
           2.47,
-          1359.792
+          1359.748
         ],
         "worldEnuPositionM": [
-          -2134.602,
+          -2134.592,
           2.47,
-          -1359.792
+          -1359.748
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3010,8 +3010,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -135979.19,
-          -213460.21,
+          -135974.76,
+          -213459.18,
           247.0
         ],
         "rotationPYRDeg": [
@@ -3033,14 +3033,14 @@
       "file": "landmarks/cotai-lm-289598362.glb",
       "wgs84": {
         "lon": 113.54138,
-        "lat": 22.126355,
+        "lat": 22.1263553,
         "baseAltM": 2.66
       },
       "threejs": {
         "positionM": [
           -2560.326,
           2.66,
-          2230.701
+          2230.668
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -3054,12 +3054,12 @@
         "positionM": [
           2560.326,
           2.66,
-          2230.701
+          2230.668
         ],
         "worldEnuPositionM": [
           -2560.326,
           2.66,
-          -2230.701
+          -2230.668
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3075,7 +3075,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -223070.1,
+          -223066.78,
           -256032.6,
           266.0
         ],
@@ -3097,15 +3097,15 @@
       "nameEn": "UM Guest House (N1)",
       "file": "landmarks/cotai-lm-289598406.glb",
       "wgs84": {
-        "lon": 113.545511,
-        "lat": 22.133685,
+        "lon": 113.5455107,
+        "lat": 22.1336854,
         "baseAltM": 2.15
       },
       "threejs": {
         "positionM": [
-          -2134.19,
+          -2134.22,
           2.15,
-          1419.034
+          1418.989
         ],
         "rotationYDeg": 0.09,
         "scale": [
@@ -3117,14 +3117,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          2134.19,
+          2134.22,
           2.15,
-          1419.034
+          1418.989
         ],
         "worldEnuPositionM": [
-          -2134.19,
+          -2134.22,
           2.15,
-          -1419.034
+          -1418.989
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3140,8 +3140,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -141903.37,
-          -213418.95,
+          -141898.94,
+          -213422.05,
           215.0
         ],
         "rotationPYRDeg": [
@@ -3162,15 +3162,15 @@
       "nameEn": "Sports Complex of the University of Macau(N8)",
       "file": "landmarks/cotai-lm-262650944.glb",
       "wgs84": {
-        "lon": 113.542593,
-        "lat": 22.133967,
+        "lon": 113.5425926,
+        "lat": 22.1339673,
         "baseAltM": 3.3
       },
       "threejs": {
         "positionM": [
-          -2435.198,
+          -2435.239,
           3.3,
-          1387.807
+          1387.774
         ],
         "rotationYDeg": -90.0,
         "scale": [
@@ -3182,14 +3182,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          2435.198,
+          2435.239,
           3.3,
-          1387.807
+          1387.774
         ],
         "worldEnuPositionM": [
-          -2435.198,
+          -2435.239,
           3.3,
-          -1387.807
+          -1387.774
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3205,8 +3205,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -138780.72,
-          -243519.8,
+          -138777.4,
+          -243523.93,
           330.0
         ],
         "rotationPYRDeg": [
@@ -3227,15 +3227,15 @@
       "nameEn": "The Londoner",
       "file": "landmarks/cotai-lm-747481241.glb",
       "wgs84": {
-        "lon": 113.565551,
-        "lat": 22.145902,
+        "lon": 113.5655508,
+        "lat": 22.1459019,
         "baseAltM": 2.52
       },
       "threejs": {
         "positionM": [
-          -66.948,
+          -66.969,
           2.52,
-          66.218
+          66.229
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -3247,14 +3247,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          66.948,
+          66.969,
           2.52,
-          66.218
+          66.229
         ],
         "worldEnuPositionM": [
-          -66.948,
+          -66.969,
           2.52,
-          -66.218
+          -66.229
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3270,8 +3270,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -6621.79,
-          -6694.81,
+          -6622.9,
+          -6696.87,
           252.0
         ],
         "rotationPYRDeg": [
@@ -3292,15 +3292,15 @@
       "nameEn": "CotaiExpo™",
       "file": "landmarks/cotai-lm-192095887.glb",
       "wgs84": {
-        "lon": 113.558885,
-        "lat": 22.144498,
+        "lon": 113.5588847,
+        "lat": 22.1444978,
         "baseAltM": 2.52
       },
       "threejs": {
         "positionM": [
-          -754.584,
+          -754.615,
           2.52,
-          221.686
+          221.708
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -3312,14 +3312,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          754.584,
+          754.615,
           2.52,
-          221.686
+          221.708
         ],
         "worldEnuPositionM": [
-          -754.584,
+          -754.615,
           2.52,
-          -221.686
+          -221.708
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3335,8 +3335,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -22168.59,
-          -75458.44,
+          -22170.81,
+          -75461.53,
           252.0
         ],
         "rotationPYRDeg": [
@@ -3357,13 +3357,13 @@
       "nameEn": "Macau East Asian Games Dome",
       "file": "landmarks/cotai-lm-108771137.glb",
       "wgs84": {
-        "lon": 113.570505,
+        "lon": 113.5705049,
         "lat": 22.140383,
         "baseAltM": 2.52
       },
       "threejs": {
         "positionM": [
-          444.086,
+          444.075,
           2.52,
           677.349
         ],
@@ -3377,12 +3377,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -444.086,
+          -444.075,
           2.52,
           677.349
         ],
         "worldEnuPositionM": [
-          444.086,
+          444.075,
           2.52,
           -677.349
         ],
@@ -3401,7 +3401,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           -67734.91,
-          44408.55,
+          44407.52,
           252.0
         ],
         "rotationPYRDeg": [

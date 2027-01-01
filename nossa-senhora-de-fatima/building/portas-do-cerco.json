@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820001-portas-do-cerco",
   "slug": "portas-do-cerco",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/nossa-senhora-de-fatima",
   "adcode": "820001",
   "name": "关闸拱门（1871历史纪念拱门及广场）",
@@ -46,7 +47,9 @@
       "https://www.openstreetmap.org/way/173864406",
       "https://commons.wikimedia.org/wiki/Category:Portas_do_Cerco"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "关闸拱门（1871历史纪念拱门及广场） — Architectural & Footprint Verification (way/173864406)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Portas_do_Cerco",

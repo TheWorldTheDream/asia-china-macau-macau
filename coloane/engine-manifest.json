@@ -104,18 +104,18 @@
     {
       "id": "coloane-lm-1109685828",
       "name": "金峰名鑄(海曜) Grand Oasis (Residence Coast)",
-      "nameEn": "Coloane 156m High-Rise (1109685828)",
+      "nameEn": "Building 1109685828",
       "file": "landmarks/coloane-lm-1109685828.glb",
       "wgs84": {
-        "lon": 113.555103,
-        "lat": 22.12887,
+        "lon": 113.5551028,
+        "lat": 22.1288701,
         "baseAltM": 2.93
       },
       "threejs": {
         "positionM": [
-          -969.515,
+          -969.536,
           2.93,
-          -649.996
+          -650.007
         ],
         "rotationYDeg": -87.34,
         "scale": [
@@ -127,14 +127,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          969.515,
+          969.536,
           2.93,
-          -649.996
+          -650.007
         ],
         "worldEnuPositionM": [
-          -969.515,
+          -969.536,
           2.93,
-          649.996
+          650.007
         ],
         "rotationEulerDeg": [
           0.0,
@@ -150,8 +150,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          64999.64,
-          -96951.55,
+          65000.75,
+          -96953.61,
           293.0
         ],
         "rotationPYRDeg": [
@@ -172,15 +172,15 @@
       "nameEn": "Pena Tower",
       "file": "landmarks/coloane-lm-326771731.glb",
       "wgs84": {
-        "lon": 113.555677,
-        "lat": 22.126429,
+        "lon": 113.5556773,
+        "lat": 22.1264294,
         "baseAltM": 4.61
       },
       "threejs": {
         "positionM": [
-          -910.294,
+          -910.263,
           4.61,
-          -379.7
+          -379.744
         ],
         "rotationYDeg": -47.11,
         "scale": [
@@ -192,14 +192,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          910.294,
+          910.263,
           4.61,
-          -379.7
+          -379.744
         ],
         "worldEnuPositionM": [
-          -910.294,
+          -910.263,
           4.61,
-          379.7
+          379.744
         ],
         "rotationEulerDeg": [
           0.0,
@@ -215,8 +215,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          37969.98,
-          -91029.43,
+          37974.41,
+          -91026.33,
           461.0
         ],
         "rotationPYRDeg": [
@@ -238,14 +238,14 @@
       "file": "landmarks/coloane-lm-326771736.glb",
       "wgs84": {
         "lon": 113.555811,
-        "lat": 22.12738,
+        "lat": 22.1273798,
         "baseAltM": 3.92
       },
       "threejs": {
         "positionM": [
           -896.469,
           3.92,
-          -485.006
+          -484.984
         ],
         "rotationYDeg": 80.73,
         "scale": [
@@ -259,12 +259,12 @@
         "positionM": [
           896.469,
           3.92,
-          -485.006
+          -484.984
         ],
         "worldEnuPositionM": [
           -896.469,
           3.92,
-          485.006
+          484.984
         ],
         "rotationEulerDeg": [
           0.0,
@@ -280,7 +280,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          48500.58,
+          48498.37,
           -89646.91,
           392.0
         ],
@@ -302,15 +302,15 @@
       "nameEn": "Versailles Tower",
       "file": "landmarks/coloane-lm-326771734.glb",
       "wgs84": {
-        "lon": 113.555566,
-        "lat": 22.12607,
+        "lon": 113.5555662,
+        "lat": 22.1260703,
         "baseAltM": 5.44
       },
       "threejs": {
         "positionM": [
-          -921.746,
+          -921.726,
           5.44,
-          -339.947
+          -339.98
         ],
         "rotationYDeg": 133.3,
         "scale": [
@@ -322,14 +322,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          921.746,
+          921.726,
           5.44,
-          -339.947
+          -339.98
         ],
         "worldEnuPositionM": [
-          -921.746,
+          -921.726,
           5.44,
-          339.947
+          339.98
         ],
         "rotationEulerDeg": [
           0.0,
@@ -345,8 +345,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          33994.7,
-          -92174.64,
+          33998.02,
+          -92172.58,
           544.0
         ],
         "rotationPYRDeg": [
@@ -432,13 +432,13 @@
       "nameEn": "One Oasis Cotai South (Block I)",
       "file": "landmarks/coloane-lm-326771728.glb",
       "wgs84": {
-        "lon": 113.558213,
+        "lon": 113.5582132,
         "lat": 22.128507,
         "baseAltM": 4.32
       },
       "threejs": {
         "positionM": [
-          -648.648,
+          -648.627,
           4.32,
           -609.801
         ],
@@ -452,12 +452,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          648.648,
+          648.627,
           4.32,
           -609.801
         ],
         "worldEnuPositionM": [
-          -648.648,
+          -648.627,
           4.32,
           609.801
         ],
@@ -476,7 +476,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           60980.07,
-          -64864.78,
+          -64862.72,
           432.0
         ],
         "rotationPYRDeg": [
@@ -494,18 +494,18 @@
     {
       "id": "coloane-lm-1042005026",
       "name": "擎天匯(第1座) Praia Park",
-      "nameEn": "Coloane Urban Landmark (1042005026)",
+      "nameEn": "Building 1042005026",
       "file": "landmarks/coloane-lm-1042005026.glb",
       "wgs84": {
-        "lon": 113.560771,
-        "lat": 22.130858,
+        "lon": 113.5607707,
+        "lat": 22.1308582,
         "baseAltM": 5.86
       },
       "threejs": {
         "positionM": [
-          -384.732,
+          -384.763,
           5.86,
-          -870.131
+          -870.154
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -517,14 +517,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          384.732,
+          384.763,
           5.86,
-          -870.131
+          -870.154
         ],
         "worldEnuPositionM": [
-          -384.732,
+          -384.763,
           5.86,
-          870.131
+          870.154
         ],
         "rotationEulerDeg": [
           0.0,
@@ -540,8 +540,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          87013.15,
-          -38473.16,
+          87015.36,
+          -38476.26,
           586.0
         ],
         "rotationPYRDeg": [
@@ -559,18 +559,18 @@
     {
       "id": "coloane-lm-1042005020",
       "name": "擎天匯(第7座) Praia Park",
-      "nameEn": "Coloane Urban Landmark (1042005020)",
+      "nameEn": "Building 1042005020",
       "file": "landmarks/coloane-lm-1042005020.glb",
       "wgs84": {
-        "lon": 113.559302,
-        "lat": 22.130444,
+        "lon": 113.5593022,
+        "lat": 22.1304437,
         "baseAltM": 4.4
       },
       "threejs": {
         "positionM": [
-          -536.293,
+          -536.272,
           4.4,
-          -824.288
+          -824.255
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -582,14 +582,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          536.293,
+          536.272,
           4.4,
-          -824.288
+          -824.255
         ],
         "worldEnuPositionM": [
-          -536.293,
+          -536.272,
           4.4,
-          824.288
+          824.255
         ],
         "rotationEulerDeg": [
           0.0,
@@ -605,8 +605,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          82428.84,
-          -53629.26,
+          82425.52,
+          -53627.2,
           440.0
         ],
         "rotationPYRDeg": [
@@ -624,18 +624,18 @@
     {
       "id": "coloane-lm-1042005019",
       "name": "擎天匯(第6座) Praia Park",
-      "nameEn": "Coloane Urban Landmark (1042005019)",
+      "nameEn": "Building 1042005019",
       "file": "landmarks/coloane-lm-1042005019.glb",
       "wgs84": {
         "lon": 113.559472,
-        "lat": 22.130828,
+        "lat": 22.1308279,
         "baseAltM": 4.46
       },
       "threejs": {
         "positionM": [
           -518.753,
           4.46,
-          -866.809
+          -866.798
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -649,12 +649,12 @@
         "positionM": [
           518.753,
           4.46,
-          -866.809
+          -866.798
         ],
         "worldEnuPositionM": [
           -518.753,
           4.46,
-          866.809
+          866.798
         ],
         "rotationEulerDeg": [
           0.0,
@@ -670,7 +670,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          86680.95,
+          86679.84,
           -51875.32,
           446.0
         ],
@@ -689,18 +689,18 @@
     {
       "id": "coloane-lm-1042005016",
       "name": "擎天匯(第3座) Praia Park",
-      "nameEn": "Coloane Urban Landmark (1042005016)",
+      "nameEn": "Building 1042005016",
       "file": "landmarks/coloane-lm-1042005016.glb",
       "wgs84": {
-        "lon": 113.56031,
-        "lat": 22.13118,
+        "lon": 113.5603103,
+        "lat": 22.1311805,
         "baseAltM": 4.93
       },
       "threejs": {
         "positionM": [
-          -432.294,
+          -432.263,
           4.93,
-          -905.787
+          -905.843
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -712,14 +712,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          432.294,
+          432.263,
           4.93,
-          -905.787
+          -905.843
         ],
         "worldEnuPositionM": [
-          -432.294,
+          -432.263,
           4.93,
-          905.787
+          905.843
         ],
         "rotationEulerDeg": [
           0.0,
@@ -735,8 +735,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          90578.71,
-          -43229.43,
+          90584.25,
+          -43226.34,
           493.0
         ],
         "rotationPYRDeg": [
@@ -754,18 +754,18 @@
     {
       "id": "coloane-lm-1042005017",
       "name": "擎天匯(第4座) Praia Park",
-      "nameEn": "Coloane Urban Landmark (1042005017)",
+      "nameEn": "Building 1042005017",
       "file": "landmarks/coloane-lm-1042005017.glb",
       "wgs84": {
-        "lon": 113.559952,
-        "lat": 22.131189,
+        "lon": 113.5599524,
+        "lat": 22.1311891,
         "baseAltM": 4.54
       },
       "threejs": {
         "positionM": [
-          -469.23,
+          -469.189,
           4.54,
-          -906.784
+          -906.795
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -777,14 +777,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          469.23,
+          469.189,
           4.54,
-          -906.784
+          -906.795
         ],
         "worldEnuPositionM": [
-          -469.23,
+          -469.189,
           4.54,
-          906.784
+          906.795
         ],
         "rotationEulerDeg": [
           0.0,
@@ -800,8 +800,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          90678.37,
-          -46923.02,
+          90679.48,
+          -46918.9,
           454.0
         ],
         "rotationPYRDeg": [
@@ -819,16 +819,16 @@
     {
       "id": "coloane-lm-1042005015",
       "name": "擎天匯(第2座) Praia Park",
-      "nameEn": "Coloane Urban Landmark (1042005015)",
+      "nameEn": "Building 1042005015",
       "file": "landmarks/coloane-lm-1042005015.glb",
       "wgs84": {
-        "lon": 113.5607,
+        "lon": 113.5607002,
         "lat": 22.131162,
         "baseAltM": 4.97
       },
       "threejs": {
         "positionM": [
-          -392.057,
+          -392.036,
           4.97,
           -903.794
         ],
@@ -842,12 +842,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          392.057,
+          392.036,
           4.97,
           -903.794
         ],
         "worldEnuPositionM": [
-          -392.057,
+          -392.036,
           4.97,
           903.794
         ],
@@ -866,7 +866,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           90379.4,
-          -39205.69,
+          -39203.63,
           497.0
         ],
         "rotationPYRDeg": [
@@ -884,18 +884,18 @@
     {
       "id": "coloane-lm-1042005018",
       "name": "擎天匯(第5座) Praia Park",
-      "nameEn": "Coloane Urban Landmark (1042005018)",
+      "nameEn": "Building 1042005018",
       "file": "landmarks/coloane-lm-1042005018.glb",
       "wgs84": {
-        "lon": 113.559597,
-        "lat": 22.131098,
+        "lon": 113.5595967,
+        "lat": 22.1310982,
         "baseAltM": 4.1
       },
       "threejs": {
         "positionM": [
-          -505.857,
+          -505.888,
           4.1,
-          -896.707
+          -896.729
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -907,14 +907,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          505.857,
+          505.888,
           4.1,
-          -896.707
+          -896.729
         ],
         "worldEnuPositionM": [
-          -505.857,
+          -505.888,
           4.1,
-          896.707
+          896.729
         ],
         "rotationEulerDeg": [
           0.0,
@@ -930,8 +930,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          89670.71,
-          -50585.66,
+          89672.93,
+          -50588.75,
           410.0
         ],
         "rotationPYRDeg": [
@@ -949,18 +949,18 @@
     {
       "id": "coloane-lm-1042005025",
       "name": "擎天匯(第12座) Praia Park",
-      "nameEn": "Coloane Urban Landmark (1042005025)",
+      "nameEn": "Building 1042005025",
       "file": "landmarks/coloane-lm-1042005025.glb",
       "wgs84": {
-        "lon": 113.560439,
-        "lat": 22.130728,
+        "lon": 113.5604388,
+        "lat": 22.1307283,
         "baseAltM": 6.3
       },
       "threejs": {
         "positionM": [
-          -418.985,
+          -419.006,
           6.3,
-          -855.736
+          -855.77
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -972,14 +972,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          418.985,
+          419.006,
           6.3,
-          -855.736
+          -855.77
         ],
         "worldEnuPositionM": [
-          -418.985,
+          -419.006,
           6.3,
-          855.736
+          855.77
         ],
         "rotationEulerDeg": [
           0.0,
@@ -995,8 +995,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          85573.63,
-          -41898.5,
+          85576.95,
+          -41900.57,
           630.0
         ],
         "rotationPYRDeg": [
@@ -1014,18 +1014,18 @@
     {
       "id": "coloane-lm-1042005024",
       "name": "擎天匯(第11座) Praia Park",
-      "nameEn": "Coloane Urban Landmark (1042005024)",
+      "nameEn": "Building 1042005024",
       "file": "landmarks/coloane-lm-1042005024.glb",
       "wgs84": {
-        "lon": 113.560027,
-        "lat": 22.130695,
+        "lon": 113.5600269,
+        "lat": 22.1306947,
         "baseAltM": 6.08
       },
       "threejs": {
         "positionM": [
-          -461.492,
+          -461.503,
           6.08,
-          -852.082
+          -852.049
         ],
         "rotationYDeg": -43.08,
         "scale": [
@@ -1037,14 +1037,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          461.492,
+          461.503,
           6.08,
-          -852.082
+          -852.049
         ],
         "worldEnuPositionM": [
-          -461.492,
+          -461.503,
           6.08,
-          852.082
+          852.049
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1060,8 +1060,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          85208.22,
-          -46149.23,
+          85204.89,
+          -46150.26,
           608.0
         ],
         "rotationPYRDeg": [
@@ -1079,18 +1079,18 @@
     {
       "id": "coloane-lm-1042005023",
       "name": "擎天匯(第10座) Praia Park",
-      "nameEn": "Coloane Urban Landmark (1042005023)",
+      "nameEn": "Building 1042005023",
       "file": "landmarks/coloane-lm-1042005023.glb",
       "wgs84": {
-        "lon": 113.559822,
-        "lat": 22.130495,
+        "lon": 113.5598221,
+        "lat": 22.1304954,
         "baseAltM": 6.01
       },
       "threejs": {
         "positionM": [
-          -482.643,
+          -482.632,
           6.01,
-          -829.936
+          -829.98
         ],
         "rotationYDeg": 137.25,
         "scale": [
@@ -1102,14 +1102,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          482.643,
+          482.632,
           6.01,
-          -829.936
+          -829.98
         ],
         "worldEnuPositionM": [
-          -482.643,
+          -482.632,
           6.01,
-          829.936
+          829.98
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1125,8 +1125,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          82993.58,
-          -48264.27,
+          82998.01,
+          -48263.24,
           601.0
         ],
         "rotationPYRDeg": [
@@ -1147,15 +1147,15 @@
       "nameEn": "The 13 Palace",
       "file": "landmarks/coloane-lm-548518807.glb",
       "wgs84": {
-        "lon": 113.558265,
-        "lat": 22.1292,
+        "lon": 113.5582646,
+        "lat": 22.1291998,
         "baseAltM": 3.61
       },
       "threejs": {
         "positionM": [
-          -643.283,
+          -643.324,
           3.61,
-          -686.538
+          -686.516
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -1167,14 +1167,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          643.283,
+          643.324,
           3.61,
-          -686.538
+          -686.516
         ],
         "worldEnuPositionM": [
-          -643.283,
+          -643.324,
           3.61,
-          686.538
+          686.516
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1190,8 +1190,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          68653.79,
-          -64328.29,
+          68651.58,
+          -64332.41,
           361.0
         ],
         "rotationPYRDeg": [
@@ -1213,14 +1213,14 @@
       "file": "landmarks/coloane-lm-1042005022.glb",
       "wgs84": {
         "lon": 113.55903,
-        "lat": 22.129798,
+        "lat": 22.1297982,
         "baseAltM": 4.55
       },
       "threejs": {
         "positionM": [
           -564.356,
           4.55,
-          -752.756
+          -752.778
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -1234,12 +1234,12 @@
         "positionM": [
           564.356,
           4.55,
-          -752.756
+          -752.778
         ],
         "worldEnuPositionM": [
           -564.356,
           4.55,
-          752.756
+          752.778
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1255,7 +1255,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          75275.56,
+          75277.78,
           -56435.56,
           455.0
         ],
@@ -1274,18 +1274,18 @@
     {
       "id": "coloane-lm-1042005021",
       "name": "擎天匯(第8座) Praia Park",
-      "nameEn": "Coloane Urban Landmark (1042005021)",
+      "nameEn": "Building 1042005021",
       "file": "landmarks/coloane-lm-1042005021.glb",
       "wgs84": {
-        "lon": 113.559156,
-        "lat": 22.130125,
+        "lon": 113.5591558,
+        "lat": 22.1301255,
         "baseAltM": 4.28
       },
       "threejs": {
         "positionM": [
-          -551.356,
+          -551.376,
           4.28,
-          -788.965
+          -789.02
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -1297,14 +1297,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          551.356,
+          551.376,
           4.28,
-          -788.965
+          -789.02
         ],
         "worldEnuPositionM": [
-          -551.356,
+          -551.376,
           4.28,
-          788.965
+          789.02
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1320,8 +1320,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          78896.5,
-          -55135.58,
+          78902.03,
+          -55137.65,
           428.0
         ],
         "rotationPYRDeg": [
@@ -1339,18 +1339,18 @@
     {
       "id": "coloane-lm-291592962",
       "name": "第一座水仙苑 Bloco I Edifício Narciso",
-      "nameEn": "Coloane Urban Landmark (291592962)",
+      "nameEn": "Building 291592962",
       "file": "landmarks/coloane-lm-291592962.glb",
       "wgs84": {
-        "lon": 113.560751,
-        "lat": 22.129908,
+        "lon": 113.5607513,
+        "lat": 22.1299075,
         "baseAltM": 7.62
       },
       "threejs": {
         "positionM": [
-          -386.795,
+          -386.764,
           7.62,
-          -764.936
+          -764.881
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -1362,14 +1362,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          386.795,
+          386.764,
           7.62,
-          -764.936
+          -764.881
         ],
         "worldEnuPositionM": [
-          -386.795,
+          -386.764,
           7.62,
-          764.936
+          764.881
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1385,8 +1385,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          76493.61,
-          -38679.51,
+          76488.08,
+          -38676.41,
           762.0
         ],
         "rotationPYRDeg": [
@@ -1404,16 +1404,16 @@
     {
       "id": "coloane-lm-291592965",
       "name": "第二座木棉苑 Bloco II Edifício Sumaúma",
-      "nameEn": "Coloane Urban Landmark (291592965)",
+      "nameEn": "Building 291592965",
       "file": "landmarks/coloane-lm-291592965.glb",
       "wgs84": {
-        "lon": 113.56075,
+        "lon": 113.5607501,
         "lat": 22.130269,
         "baseAltM": 7.61
       },
       "threejs": {
         "positionM": [
-          -386.898,
+          -386.888,
           7.61,
           -804.91
         ],
@@ -1427,12 +1427,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          386.898,
+          386.888,
           7.61,
           -804.91
         ],
         "worldEnuPositionM": [
-          -386.898,
+          -386.888,
           7.61,
           804.91
         ],
@@ -1451,7 +1451,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           80491.04,
-          -38689.83,
+          -38688.8,
           761.0
         ],
         "rotationPYRDeg": [
@@ -1469,18 +1469,18 @@
     {
       "id": "coloane-lm-291592964",
       "name": "第三座松苑 Bloco III Edifício Pinheiro",
-      "nameEn": "Coloane Urban Landmark (291592964)",
+      "nameEn": "Building 291592964",
       "file": "landmarks/coloane-lm-291592964.glb",
       "wgs84": {
-        "lon": 113.560266,
-        "lat": 22.129905,
+        "lon": 113.5602661,
+        "lat": 22.1299051,
         "baseAltM": 7.47
       },
       "threejs": {
         "positionM": [
-          -436.834,
+          -436.824,
           7.47,
-          -764.604
+          -764.615
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -1492,14 +1492,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          436.834,
+          436.824,
           7.47,
-          -764.604
+          -764.615
         ],
         "worldEnuPositionM": [
-          -436.834,
+          -436.824,
           7.47,
-          764.604
+          764.615
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1515,8 +1515,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          76460.39,
-          -43683.39,
+          76461.5,
+          -43682.36,
           747.0
         ],
         "rotationPYRDeg": [
@@ -1534,18 +1534,18 @@
     {
       "id": "coloane-lm-291592968",
       "name": "第六座蘭苑 Bloco VI Edifício Orquídea",
-      "nameEn": "Coloane Urban Landmark (291592968)",
+      "nameEn": "Building 291592968",
       "file": "landmarks/coloane-lm-291592968.glb",
       "wgs84": {
-        "lon": 113.560753,
-        "lat": 22.129531,
+        "lon": 113.5607526,
+        "lat": 22.1295311,
         "baseAltM": 7.79
       },
       "threejs": {
         "positionM": [
-          -386.589,
+          -386.63,
           7.79,
-          -723.19
+          -723.201
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -1557,14 +1557,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          386.589,
+          386.63,
           7.79,
-          -723.19
+          -723.201
         ],
         "worldEnuPositionM": [
-          -386.589,
+          -386.63,
           7.79,
-          723.19
+          723.201
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1580,8 +1580,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          72319.02,
-          -38658.88,
+          72320.13,
+          -38663.0,
           779.0
         ],
         "rotationPYRDeg": [
@@ -1599,18 +1599,18 @@
     {
       "id": "coloane-lm-291592966",
       "name": "第五座梅苑 Bloco V Edifício Ameixa",
-      "nameEn": "Coloane Urban Landmark (291592966)",
+      "nameEn": "Building 291592966",
       "file": "landmarks/coloane-lm-291592966.glb",
       "wgs84": {
-        "lon": 113.560189,
-        "lat": 22.12953,
+        "lon": 113.5601889,
+        "lat": 22.1295301,
         "baseAltM": 7.62
       },
       "threejs": {
         "positionM": [
-          -444.778,
+          -444.789,
           7.62,
-          -723.079
+          -723.091
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -1622,14 +1622,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          444.778,
+          444.789,
           7.62,
-          -723.079
+          -723.091
         ],
         "worldEnuPositionM": [
-          -444.778,
+          -444.789,
           7.62,
-          723.079
+          723.091
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1645,8 +1645,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          72307.95,
-          -44477.83,
+          72309.05,
+          -44478.86,
           762.0
         ],
         "rotationPYRDeg": [
@@ -1664,18 +1664,18 @@
     {
       "id": "coloane-lm-291592967",
       "name": "第八座竹苑 Bloco VIII Edifício Bambu",
-      "nameEn": "Coloane Urban Landmark (291592967)",
+      "nameEn": "Building 291592967",
       "file": "landmarks/coloane-lm-291592967.glb",
       "wgs84": {
         "lon": 113.56024,
-        "lat": 22.129162,
+        "lat": 22.1291624,
         "baseAltM": 8.35
       },
       "threejs": {
         "positionM": [
           -439.516,
           8.35,
-          -682.33
+          -682.374
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -1689,12 +1689,12 @@
         "positionM": [
           439.516,
           8.35,
-          -682.33
+          -682.374
         ],
         "worldEnuPositionM": [
           -439.516,
           8.35,
-          682.33
+          682.374
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1710,7 +1710,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          68233.01,
+          68237.44,
           -43951.64,
           835.0
         ],
@@ -1729,18 +1729,18 @@
     {
       "id": "coloane-lm-291592969",
       "name": "第四座柏苑 Bloco IV Edifício Cipreste",
-      "nameEn": "Coloane Urban Landmark (291592969)",
+      "nameEn": "Building 291592969",
       "file": "landmarks/coloane-lm-291592969.glb",
       "wgs84": {
-        "lon": 113.560266,
-        "lat": 22.13027,
+        "lon": 113.5602659,
+        "lat": 22.1302702,
         "baseAltM": 7.29
       },
       "threejs": {
         "positionM": [
-          -436.834,
+          -436.844,
           7.29,
-          -805.021
+          -805.043
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -1752,14 +1752,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          436.834,
+          436.844,
           7.29,
-          -805.021
+          -805.043
         ],
         "worldEnuPositionM": [
-          -436.834,
+          -436.844,
           7.29,
-          805.021
+          805.043
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1775,8 +1775,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          80502.11,
-          -43683.39,
+          80504.32,
+          -43684.43,
           729.0
         ],
         "rotationPYRDeg": [
@@ -1794,18 +1794,18 @@
     {
       "id": "coloane-lm-291592963",
       "name": "第七座菊苑 Bloco VII Edifício Crisântemo",
-      "nameEn": "Coloane Urban Landmark (291592963)",
+      "nameEn": "Building 291592963",
       "file": "landmarks/coloane-lm-291592963.glb",
       "wgs84": {
-        "lon": 113.560752,
-        "lat": 22.129162,
+        "lon": 113.5607518,
+        "lat": 22.1291619,
         "baseAltM": 8.87
       },
       "threejs": {
         "positionM": [
-          -386.692,
+          -386.713,
           8.87,
-          -682.33
+          -682.319
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -1817,14 +1817,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          386.692,
+          386.713,
           8.87,
-          -682.33
+          -682.319
         ],
         "worldEnuPositionM": [
-          -386.692,
+          -386.713,
           8.87,
-          682.33
+          682.319
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1840,8 +1840,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          68233.01,
-          -38669.19,
+          68231.9,
+          -38671.26,
           887.0
         ],
         "rotationPYRDeg": [
@@ -1859,18 +1859,18 @@
     {
       "id": "coloane-lm-291592978",
       "name": "業興大廈 (第II座) Edifício Ip Heng (Bloco II)",
-      "nameEn": "Coloane Urban Landmark (291592978)",
+      "nameEn": "Building 291592978",
       "file": "landmarks/coloane-lm-291592978.glb",
       "wgs84": {
-        "lon": 113.563861,
-        "lat": 22.13028,
+        "lon": 113.5638614,
+        "lat": 22.1302802,
         "baseAltM": 17.86
       },
       "threejs": {
         "positionM": [
-          -65.927,
+          -65.886,
           17.86,
-          -806.128
+          -806.151
         ],
         "rotationYDeg": -180.0,
         "scale": [
@@ -1882,14 +1882,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          65.927,
+          65.886,
           17.86,
-          -806.128
+          -806.151
         ],
         "worldEnuPositionM": [
-          -65.927,
+          -65.886,
           17.86,
-          806.128
+          806.151
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1905,8 +1905,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          80612.84,
-          -6592.75,
+          80615.05,
+          -6588.62,
           1786.0
         ],
         "rotationPYRDeg": [
@@ -1924,18 +1924,18 @@
     {
       "id": "coloane-lm-291592979",
       "name": "業興大廈 (第V座) Edifício Ip Heng (Bloco V)",
-      "nameEn": "Coloane Urban Landmark (291592979)",
+      "nameEn": "Building 291592979",
       "file": "landmarks/coloane-lm-291592979.glb",
       "wgs84": {
-        "lon": 113.563863,
-        "lat": 22.129917,
+        "lon": 113.5638628,
+        "lat": 22.1299173,
         "baseAltM": 19.31
       },
       "threejs": {
         "positionM": [
-          -65.721,
+          -65.742,
           19.31,
-          -765.933
+          -765.966
         ],
         "rotationYDeg": -180.0,
         "scale": [
@@ -1947,14 +1947,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          65.721,
+          65.742,
           19.31,
-          -765.933
+          -765.966
         ],
         "worldEnuPositionM": [
-          -65.721,
+          -65.742,
           19.31,
-          765.933
+          765.966
         ],
         "rotationEulerDeg": [
           0.0,
@@ -1970,8 +1970,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          76593.27,
-          -6572.11,
+          76596.59,
+          -6574.18,
           1931.0
         ],
         "rotationPYRDeg": [
@@ -1989,18 +1989,18 @@
     {
       "id": "coloane-lm-291592981",
       "name": "業興大廈 (第VI座) Edifício Ip Heng (Bloco VI)",
-      "nameEn": "Coloane Urban Landmark (291592981)",
+      "nameEn": "Building 291592981",
       "file": "landmarks/coloane-lm-291592981.glb",
       "wgs84": {
-        "lon": 113.564372,
-        "lat": 22.129863,
+        "lon": 113.5643721,
+        "lat": 22.1298626,
         "baseAltM": 18.2
       },
       "threejs": {
         "positionM": [
-          -13.206,
+          -13.196,
           18.2,
-          -759.953
+          -759.909
         ],
         "rotationYDeg": 91.09,
         "scale": [
@@ -2012,14 +2012,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          13.206,
+          13.196,
           18.2,
-          -759.953
+          -759.909
         ],
         "worldEnuPositionM": [
-          -13.206,
+          -13.196,
           18.2,
-          759.953
+          759.909
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2035,8 +2035,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          75995.32,
-          -1320.61,
+          75990.89,
+          -1319.58,
           1820.0
         ],
         "rotationPYRDeg": [
@@ -2054,16 +2054,16 @@
     {
       "id": "coloane-lm-291592983",
       "name": "業興大廈 (第IV座) Edifício Ip Heng (Bloco IV)",
-      "nameEn": "Coloane Urban Landmark (291592983)",
+      "nameEn": "Building 291592983",
       "file": "landmarks/coloane-lm-291592983.glb",
       "wgs84": {
-        "lon": 113.563435,
+        "lon": 113.5634348,
         "lat": 22.129917,
         "baseAltM": 19.87
       },
       "threejs": {
         "positionM": [
-          -109.879,
+          -109.9,
           19.87,
           -765.933
         ],
@@ -2077,12 +2077,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          109.879,
+          109.9,
           19.87,
           -765.933
         ],
         "worldEnuPositionM": [
-          -109.879,
+          -109.9,
           19.87,
           765.933
         ],
@@ -2101,7 +2101,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           76593.27,
-          -10987.91,
+          -10989.97,
           1987.0
         ],
         "rotationPYRDeg": [
@@ -2119,18 +2119,18 @@
     {
       "id": "coloane-lm-291592974",
       "name": "業興大廈 (第I座) Edifício Ip Heng (Bloco I)",
-      "nameEn": "Coloane Urban Landmark (291592974)",
+      "nameEn": "Building 291592974",
       "file": "landmarks/coloane-lm-291592974.glb",
       "wgs84": {
-        "lon": 113.563434,
-        "lat": 22.13028,
+        "lon": 113.5634342,
+        "lat": 22.1302798,
         "baseAltM": 18.37
       },
       "threejs": {
         "positionM": [
-          -109.982,
+          -109.962,
           18.37,
-          -806.128
+          -806.106
         ],
         "rotationYDeg": -180.0,
         "scale": [
@@ -2142,14 +2142,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          109.982,
+          109.962,
           18.37,
-          -806.128
+          -806.106
         ],
         "worldEnuPositionM": [
-          -109.982,
+          -109.962,
           18.37,
-          806.128
+          806.106
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2165,8 +2165,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          80612.84,
-          -10998.23,
+          80610.63,
+          -10996.16,
           1837.0
         ],
         "rotationPYRDeg": [
@@ -2184,18 +2184,18 @@
     {
       "id": "coloane-lm-291592976",
       "name": "業興大廈 (第III座) Edifício Ip Heng (Bloco III)",
-      "nameEn": "Coloane Urban Landmark (291592976)",
+      "nameEn": "Building 291592976",
       "file": "landmarks/coloane-lm-291592976.glb",
       "wgs84": {
-        "lon": 113.56449,
-        "lat": 22.130282,
+        "lon": 113.5644904,
+        "lat": 22.1302822,
         "baseAltM": 16.17
       },
       "threejs": {
         "positionM": [
-          -1.032,
+          -0.99,
           16.17,
-          -806.35
+          -806.372
         ],
         "rotationYDeg": -179.27,
         "scale": [
@@ -2207,14 +2207,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          1.032,
+          0.99,
           16.17,
-          -806.35
+          -806.372
         ],
         "worldEnuPositionM": [
-          -1.032,
+          -0.99,
           16.17,
-          806.35
+          806.372
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2230,8 +2230,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          80634.99,
-          -103.17,
+          80637.2,
+          -99.05,
           1617.0
         ],
         "rotationPYRDeg": [
@@ -2249,18 +2249,18 @@
     {
       "id": "coloane-lm-291592982",
       "name": "業興大廈 (第X座) Edifício Ip Heng (Bloco X)",
-      "nameEn": "Coloane Urban Landmark (291592982)",
+      "nameEn": "Building 291592982",
       "file": "landmarks/coloane-lm-291592982.glb",
       "wgs84": {
-        "lon": 113.563867,
-        "lat": 22.129189,
+        "lon": 113.5638665,
+        "lat": 22.1291888,
         "baseAltM": 22.58
       },
       "threejs": {
         "positionM": [
-          -65.308,
+          -65.36,
           22.58,
-          -685.32
+          -685.298
         ],
         "rotationYDeg": -180.0,
         "scale": [
@@ -2272,14 +2272,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          65.308,
+          65.36,
           22.58,
-          -685.32
+          -685.298
         ],
         "worldEnuPositionM": [
-          -65.308,
+          -65.36,
           22.58,
-          685.32
+          685.298
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2295,8 +2295,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          68531.99,
-          -6530.84,
+          68529.77,
+          -6536.0,
           2258.0
         ],
         "rotationPYRDeg": [
@@ -2314,16 +2314,16 @@
     {
       "id": "coloane-lm-291592980",
       "name": "業興大廈 (第VIII座) Edifício Ip Heng (Bloco VIII)",
-      "nameEn": "Coloane Urban Landmark (291592980)",
+      "nameEn": "Building 291592980",
       "file": "landmarks/coloane-lm-291592980.glb",
       "wgs84": {
-        "lon": 113.563865,
+        "lon": 113.5638647,
         "lat": 22.129556,
         "baseAltM": 20.94
       },
       "threejs": {
         "positionM": [
-          -65.515,
+          -65.546,
           20.94,
           -725.958
         ],
@@ -2337,12 +2337,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          65.515,
+          65.546,
           20.94,
           -725.958
         ],
         "worldEnuPositionM": [
-          -65.515,
+          -65.546,
           20.94,
           725.958
         ],
@@ -2361,7 +2361,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           72595.85,
-          -6551.48,
+          -6554.57,
           2094.0
         ],
         "rotationPYRDeg": [
@@ -2379,18 +2379,18 @@
     {
       "id": "coloane-lm-291592975",
       "name": "業興大廈 (第VII座) Edifício Ip Heng (Bloco VII)",
-      "nameEn": "Coloane Urban Landmark (291592975)",
+      "nameEn": "Building 291592975",
       "file": "landmarks/coloane-lm-291592975.glb",
       "wgs84": {
-        "lon": 113.563435,
-        "lat": 22.129554,
+        "lon": 113.5634349,
+        "lat": 22.1295535,
         "baseAltM": 20.65
       },
       "threejs": {
         "positionM": [
-          -109.879,
+          -109.889,
           20.65,
-          -725.737
+          -725.682
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -2402,14 +2402,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          109.879,
+          109.889,
           20.65,
-          -725.737
+          -725.682
         ],
         "worldEnuPositionM": [
-          -109.879,
+          -109.889,
           20.65,
-          725.737
+          725.682
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2425,8 +2425,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          72573.7,
-          -10987.91,
+          72568.17,
+          -10988.94,
           2065.0
         ],
         "rotationPYRDeg": [
@@ -2444,18 +2444,18 @@
     {
       "id": "coloane-lm-291592977",
       "name": "業興大廈 (第IX座) Edifício Ip Heng (Bloco IX)",
-      "nameEn": "Coloane Urban Landmark (291592977)",
+      "nameEn": "Building 291592977",
       "file": "landmarks/coloane-lm-291592977.glb",
       "wgs84": {
-        "lon": 113.563432,
-        "lat": 22.129189,
+        "lon": 113.5634323,
+        "lat": 22.1291889,
         "baseAltM": 21.85
       },
       "threejs": {
         "positionM": [
-          -110.189,
+          -110.158,
           21.85,
-          -685.32
+          -685.309
         ],
         "rotationYDeg": -180.0,
         "scale": [
@@ -2467,14 +2467,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          110.189,
+          110.158,
           21.85,
-          -685.32
+          -685.309
         ],
         "worldEnuPositionM": [
-          -110.189,
+          -110.158,
           21.85,
-          685.32
+          685.309
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2490,8 +2490,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          68531.99,
-          -11018.86,
+          68530.88,
+          -11015.77,
           2185.0
         ],
         "rotationPYRDeg": [
@@ -2509,18 +2509,18 @@
     {
       "id": "coloane-lm-291592988",
       "name": "樂群樓第5座 Edifício Lok Kuan Bloco V",
-      "nameEn": "Coloane Urban Landmark (291592988)",
+      "nameEn": "Building 291592988",
       "file": "landmarks/coloane-lm-291592988.glb",
       "wgs84": {
-        "lon": 113.561489,
-        "lat": 22.129696,
+        "lon": 113.5614894,
+        "lat": 22.1296964,
         "baseAltM": 9.31
       },
       "threejs": {
         "positionM": [
-          -310.654,
+          -310.612,
           9.31,
-          -741.461
+          -741.505
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -2532,14 +2532,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          310.654,
+          310.612,
           9.31,
-          -741.461
+          -741.505
         ],
         "worldEnuPositionM": [
-          -310.654,
+          -310.612,
           9.31,
-          741.461
+          741.505
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2555,8 +2555,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          74146.1,
-          -31065.35,
+          74150.53,
+          -31061.23,
           931.0
         ],
         "rotationPYRDeg": [
@@ -2574,18 +2574,18 @@
     {
       "id": "coloane-lm-291592987",
       "name": "樂群樓第2座 Edifício Lok Kuan Bloco II",
-      "nameEn": "Coloane Urban Landmark (291592987)",
+      "nameEn": "Building 291592987",
       "file": "landmarks/coloane-lm-291592987.glb",
       "wgs84": {
-        "lon": 113.562304,
-        "lat": 22.129695,
+        "lon": 113.5623045,
+        "lat": 22.1296947,
         "baseAltM": 13.9
       },
       "threejs": {
         "positionM": [
-          -226.568,
+          -226.516,
           13.9,
-          -741.35
+          -741.317
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -2597,14 +2597,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          226.568,
+          226.516,
           13.9,
-          -741.35
+          -741.317
         ],
         "worldEnuPositionM": [
-          -226.568,
+          -226.516,
           13.9,
-          741.35
+          741.317
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2620,8 +2620,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          74135.02,
-          -22656.76,
+          74131.7,
+          -22651.6,
           1390.0
         ],
         "rotationPYRDeg": [
@@ -2639,18 +2639,18 @@
     {
       "id": "coloane-lm-291592989",
       "name": "樂群樓第6座 Edifício Lok Kuan Bloco VI",
-      "nameEn": "Coloane Urban Landmark (291592989)",
+      "nameEn": "Building 291592989",
       "file": "landmarks/coloane-lm-291592989.glb",
       "wgs84": {
-        "lon": 113.561491,
-        "lat": 22.130213,
+        "lon": 113.5614908,
+        "lat": 22.1302135,
         "baseAltM": 9.12
       },
       "threejs": {
         "positionM": [
-          -310.447,
+          -310.468,
           9.12,
-          -798.709
+          -798.765
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -2662,14 +2662,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          310.447,
+          310.468,
           9.12,
-          -798.709
+          -798.765
         ],
         "worldEnuPositionM": [
-          -310.447,
+          -310.468,
           9.12,
-          798.709
+          798.765
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2685,8 +2685,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          79870.94,
-          -31044.72,
+          79876.47,
+          -31046.78,
           912.0
         ],
         "rotationPYRDeg": [
@@ -2704,18 +2704,18 @@
     {
       "id": "coloane-lm-291592985",
       "name": "樂群樓第1座 Edifício Lok Kuan Bloco I",
-      "nameEn": "Coloane Urban Landmark (291592985)",
+      "nameEn": "Building 291592985",
       "file": "landmarks/coloane-lm-291592985.glb",
       "wgs84": {
-        "lon": 113.562306,
-        "lat": 22.130212,
+        "lon": 113.5623058,
+        "lat": 22.1302122,
         "baseAltM": 13.76
       },
       "threejs": {
         "positionM": [
-          -226.361,
+          -226.382,
           13.76,
-          -798.599
+          -798.621
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -2727,14 +2727,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          226.361,
+          226.382,
           13.76,
-          -798.599
+          -798.621
         ],
         "worldEnuPositionM": [
-          -226.361,
+          -226.382,
           13.76,
-          798.599
+          798.621
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2750,8 +2750,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          79859.86,
-          -22636.13,
+          79862.08,
+          -22638.19,
           1376.0
         ],
         "rotationPYRDeg": [
@@ -2769,18 +2769,18 @@
     {
       "id": "coloane-lm-291592986",
       "name": "樂群樓第3座 Edifício Lok Kuan Bloco III",
-      "nameEn": "Coloane Urban Landmark (291592986)",
+      "nameEn": "Building 291592986",
       "file": "landmarks/coloane-lm-291592986.glb",
       "wgs84": {
-        "lon": 113.562304,
-        "lat": 22.129255,
+        "lon": 113.5623037,
+        "lat": 22.1292548,
         "baseAltM": 14.08
       },
       "threejs": {
         "positionM": [
-          -226.568,
+          -226.599,
           14.08,
-          -692.628
+          -692.606
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -2792,14 +2792,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          226.568,
+          226.599,
           14.08,
-          -692.628
+          -692.606
         ],
         "worldEnuPositionM": [
-          -226.568,
+          -226.599,
           14.08,
-          692.628
+          692.606
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2815,8 +2815,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          69262.82,
-          -22656.76,
+          69260.6,
+          -22659.86,
           1408.0
         ],
         "rotationPYRDeg": [
@@ -2834,18 +2834,18 @@
     {
       "id": "coloane-lm-291592990",
       "name": "樂群樓第4座 Edifício Lok Kuan Bloco IV",
-      "nameEn": "Coloane Urban Landmark (291592990)",
+      "nameEn": "Building 291592990",
       "file": "landmarks/coloane-lm-291592990.glb",
       "wgs84": {
-        "lon": 113.561489,
-        "lat": 22.129259,
+        "lon": 113.5614887,
+        "lat": 22.1292595,
         "baseAltM": 10.51
       },
       "threejs": {
         "positionM": [
-          -310.654,
+          -310.684,
           10.51,
-          -693.071
+          -693.126
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -2857,14 +2857,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          310.654,
+          310.684,
           10.51,
-          -693.071
+          -693.126
         ],
         "worldEnuPositionM": [
-          -310.654,
+          -310.684,
           10.51,
-          693.071
+          693.126
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2880,8 +2880,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          69307.11,
-          -31065.35,
+          69312.65,
+          -31068.45,
           1051.0
         ],
         "rotationPYRDeg": [
@@ -2899,18 +2899,18 @@
     {
       "id": "coloane-lm-394107340",
       "name": "公共衛生臨床中心 Centro Clínico de Saúde Pública",
-      "nameEn": "Coloane Urban Landmark (394107340)",
+      "nameEn": "Building 394107340",
       "file": "landmarks/coloane-lm-394107340.glb",
       "wgs84": {
-        "lon": 113.556279,
-        "lat": 22.124288,
+        "lon": 113.5562793,
+        "lat": 22.1242877,
         "baseAltM": 40.61
       },
       "threejs": {
         "positionM": [
-          -848.184,
+          -848.153,
           40.61,
-          -142.623
+          -142.589
         ],
         "rotationYDeg": 19.8,
         "scale": [
@@ -2922,14 +2922,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          848.184,
+          848.153,
           40.61,
-          -142.623
+          -142.589
         ],
         "worldEnuPositionM": [
-          -848.184,
+          -848.153,
           40.61,
-          142.623
+          142.589
         ],
         "rotationEulerDeg": [
           0.0,
@@ -2945,8 +2945,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          14262.27,
-          -84818.42,
+          14258.95,
+          -84815.32,
           4061.0
         ],
         "rotationPYRDeg": [
@@ -2967,15 +2967,15 @@
       "nameEn": "Kensington Tower",
       "file": "landmarks/coloane-lm-326771729.glb",
       "wgs84": {
-        "lon": 113.556605,
-        "lat": 22.126515,
+        "lon": 113.5566047,
+        "lat": 22.1265149,
         "baseAltM": 5.19
       },
       "threejs": {
         "positionM": [
-          -814.55,
+          -814.581,
           5.19,
-          -389.223
+          -389.212
         ],
         "rotationYDeg": 92.87,
         "scale": [
@@ -2987,14 +2987,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          814.55,
+          814.581,
           5.19,
-          -389.223
+          -389.212
         ],
         "worldEnuPositionM": [
-          -814.55,
+          -814.581,
           5.19,
-          389.223
+          389.212
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3010,8 +3010,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          38922.27,
-          -81454.98,
+          38921.16,
+          -81458.08,
           519.0
         ],
         "rotationPYRDeg": [
@@ -3032,15 +3032,15 @@
       "nameEn": "One Oasis Cotal South (Block VI)",
       "file": "landmarks/coloane-lm-326771735.glb",
       "wgs84": {
-        "lon": 113.557042,
-        "lat": 22.126607,
+        "lon": 113.5570423,
+        "lat": 22.1266075,
         "baseAltM": 5.61
       },
       "threejs": {
         "positionM": [
-          -769.463,
+          -769.432,
           5.61,
-          -399.41
+          -399.465
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -3052,14 +3052,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          769.463,
+          769.432,
           5.61,
-          -399.41
+          -399.465
         ],
         "worldEnuPositionM": [
-          -769.463,
+          -769.432,
           5.61,
-          399.41
+          399.465
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3075,8 +3075,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          39941.0,
-          -76946.33,
+          39946.54,
+          -76943.23,
           561.0
         ],
         "rotationPYRDeg": [
@@ -3094,18 +3094,18 @@
     {
       "id": "coloane-lm-322642477",
       "name": "海蘭花園(四區 西苑 - 第一座 康馨樓) Hellene Garden (West Villa Lot 4 - Tower I Carnation Court)",
-      "nameEn": "Coloane Urban Landmark (322642477)",
+      "nameEn": "Building 322642477",
       "file": "landmarks/coloane-lm-322642477.glb",
       "wgs84": {
-        "lon": 113.567359,
-        "lat": 22.115761,
+        "lon": 113.5673586,
+        "lat": 22.1157607,
         "baseAltM": 24.98
       },
       "threejs": {
         "positionM": [
-          294.971,
+          294.93,
           24.98,
-          801.588
+          801.622
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -3117,14 +3117,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -294.971,
+          -294.93,
           24.98,
-          801.588
+          801.622
         ],
         "worldEnuPositionM": [
-          294.971,
+          294.93,
           24.98,
-          -801.588
+          -801.622
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3140,8 +3140,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -80158.84,
-          29497.12,
+          -80162.16,
+          29493.0,
           2498.0
         ],
         "rotationPYRDeg": [
@@ -3162,13 +3162,13 @@
       "nameEn": "One Oasis Cotal South (Block III)",
       "file": "landmarks/coloane-lm-326771730.glb",
       "wgs84": {
-        "lon": 113.558022,
+        "lon": 113.5580219,
         "lat": 22.127543,
         "baseAltM": 5.92
       },
       "threejs": {
         "positionM": [
-          -668.354,
+          -668.364,
           5.92,
           -503.055
         ],
@@ -3182,12 +3182,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          668.354,
+          668.364,
           5.92,
           -503.055
         ],
         "worldEnuPositionM": [
-          -668.354,
+          -668.364,
           5.92,
           503.055
         ],
@@ -3206,7 +3206,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           50305.51,
-          -66835.39,
+          -66836.42,
           592.0
         ],
         "rotationPYRDeg": [
@@ -3227,15 +3227,15 @@
       "nameEn": "One Oasis Cotal South (Block V)",
       "file": "landmarks/coloane-lm-326771733.glb",
       "wgs84": {
-        "lon": 113.557524,
-        "lat": 22.126897,
+        "lon": 113.5575242,
+        "lat": 22.1268966,
         "baseAltM": 6.02
       },
       "threejs": {
         "positionM": [
-          -719.734,
+          -719.713,
           6.02,
-          -431.522
+          -431.478
         ],
         "rotationYDeg": -6.58,
         "scale": [
@@ -3247,14 +3247,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          719.734,
+          719.713,
           6.02,
-          -431.522
+          -431.478
         ],
         "worldEnuPositionM": [
-          -719.734,
+          -719.713,
           6.02,
-          431.522
+          431.478
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3270,8 +3270,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          43152.23,
-          -71973.4,
+          43147.8,
+          -71971.33,
           602.0
         ],
         "rotationPYRDeg": [
@@ -3293,14 +3293,14 @@
       "file": "landmarks/coloane-lm-326771739.glb",
       "wgs84": {
         "lon": 113.557813,
-        "lat": 22.127192,
+        "lat": 22.1271916,
         "baseAltM": 6.18
       },
       "threejs": {
         "positionM": [
           -689.917,
           6.18,
-          -464.188
+          -464.144
         ],
         "rotationYDeg": 82.7,
         "scale": [
@@ -3314,12 +3314,12 @@
         "positionM": [
           689.917,
           6.18,
-          -464.188
+          -464.144
         ],
         "worldEnuPositionM": [
           -689.917,
           6.18,
-          464.188
+          464.144
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3335,7 +3335,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          46418.82,
+          46414.39,
           -68991.7,
           618.0
         ],
@@ -3353,19 +3353,19 @@
     },
     {
       "id": "coloane-lm-1371621756",
-      "name": "圣方济各堂区精品建筑 (1371621756)",
-      "nameEn": "Coloane Urban Landmark (1371621756)",
+      "name": "coloane 建筑 (1371621756)",
+      "nameEn": "Building 1371621756",
       "file": "landmarks/coloane-lm-1371621756.glb",
       "wgs84": {
-        "lon": 113.567297,
-        "lat": 22.130475,
+        "lon": 113.5672974,
+        "lat": 22.1304753,
         "baseAltM": 14.01
       },
       "threejs": {
         "positionM": [
-          288.575,
+          288.616,
           14.01,
-          -827.721
+          -827.754
         ],
         "rotationYDeg": 44.42,
         "scale": [
@@ -3377,14 +3377,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -288.575,
+          -288.616,
           14.01,
-          -827.721
+          -827.754
         ],
         "worldEnuPositionM": [
-          288.575,
+          288.616,
           14.01,
-          827.721
+          827.754
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3400,8 +3400,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          82772.11,
-          28857.45,
+          82775.43,
+          28861.58,
           1401.0
         ],
         "rotationPYRDeg": [
@@ -3422,15 +3422,15 @@
       "nameEn": "One Oasis Cotal South (Bloco II)",
       "file": "landmarks/coloane-lm-326771732.glb",
       "wgs84": {
-        "lon": 113.55816,
-        "lat": 22.128045,
+        "lon": 113.5581602,
+        "lat": 22.1280446,
         "baseAltM": 5.1
       },
       "threejs": {
         "positionM": [
-          -654.116,
+          -654.095,
           5.1,
-          -558.643
+          -558.598
         ],
         "rotationYDeg": -52.83,
         "scale": [
@@ -3442,14 +3442,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          654.116,
+          654.095,
           5.1,
-          -558.643
+          -558.598
         ],
         "worldEnuPositionM": [
-          -654.116,
+          -654.095,
           5.1,
-          558.643
+          558.598
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3465,8 +3465,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          55864.26,
-          -65411.6,
+          55859.83,
+          -65409.54,
           510.0
         ],
         "rotationPYRDeg": [
@@ -3484,18 +3484,18 @@
     {
       "id": "coloane-lm-377273672",
       "name": "安順大廈 (第一座) Edifício On Sun (Bloco I)",
-      "nameEn": "Coloane Urban Landmark (377273672)",
+      "nameEn": "Building 377273672",
       "file": "landmarks/coloane-lm-377273672.glb",
       "wgs84": {
-        "lon": 113.559064,
-        "lat": 22.128897,
+        "lon": 113.5590642,
+        "lat": 22.1288973,
         "baseAltM": 7.77
       },
       "threejs": {
         "positionM": [
-          -560.848,
+          -560.827,
           7.77,
-          -652.986
+          -653.019
         ],
         "rotationYDeg": 83.63,
         "scale": [
@@ -3507,14 +3507,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          560.848,
+          560.827,
           7.77,
-          -652.986
+          -653.019
         ],
         "worldEnuPositionM": [
-          -560.848,
+          -560.827,
           7.77,
-          652.986
+          653.019
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3530,8 +3530,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          65298.62,
-          -56084.77,
+          65301.94,
+          -56082.71,
           777.0
         ],
         "rotationPYRDeg": [
@@ -3549,18 +3549,18 @@
     {
       "id": "coloane-lm-377273673",
       "name": "安順大廈 (第二座) Edifício On Sun (Bloco II)",
-      "nameEn": "Coloane Urban Landmark (377273673)",
+      "nameEn": "Building 377273673",
       "file": "landmarks/coloane-lm-377273673.glb",
       "wgs84": {
-        "lon": 113.558975,
-        "lat": 22.128332,
+        "lon": 113.5589746,
+        "lat": 22.1283315,
         "baseAltM": 8.27
       },
       "threejs": {
         "positionM": [
-          -570.03,
+          -570.071,
           8.27,
-          -590.423
+          -590.367
         ],
         "rotationYDeg": 94.99,
         "scale": [
@@ -3572,14 +3572,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          570.03,
+          570.071,
           8.27,
-          -590.423
+          -590.367
         ],
         "worldEnuPositionM": [
-          -570.03,
+          -570.071,
           8.27,
-          590.423
+          590.367
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3595,8 +3595,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          59042.26,
-          -57003.01,
+          59036.73,
+          -57007.14,
           827.0
         ],
         "rotationPYRDeg": [
@@ -3613,19 +3613,19 @@
     },
     {
       "id": "coloane-lm-682950777",
-      "name": "圣方济各堂区精品建筑 (682950777)",
-      "nameEn": "Coloane Urban Landmark (682950777)",
+      "name": "coloane 建筑 (682950777)",
+      "nameEn": "Building 682950777",
       "file": "landmarks/coloane-lm-682950777.glb",
       "wgs84": {
-        "lon": 113.571613,
-        "lat": 22.113965,
+        "lon": 113.5716133,
+        "lat": 22.1139651,
         "baseAltM": 47.98
       },
       "threejs": {
         "positionM": [
-          733.869,
+          733.9,
           47.98,
-          1000.463
+          1000.452
         ],
         "rotationYDeg": 75.72,
         "scale": [
@@ -3637,14 +3637,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -733.869,
+          -733.9,
           47.98,
-          1000.463
+          1000.452
         ],
         "worldEnuPositionM": [
-          733.869,
+          733.9,
           47.98,
-          -1000.463
+          -1000.452
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3660,8 +3660,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -100046.29,
-          73386.86,
+          -100045.19,
+          73389.96,
           4798.0
         ],
         "rotationPYRDeg": [
@@ -3679,16 +3679,16 @@
     {
       "id": "coloane-lm-305387790",
       "name": "宇宙衛星通訊服務有限公司 Telesat-Satellite Communications Ltd.",
-      "nameEn": "Coloane Urban Landmark (305387790)",
+      "nameEn": "Building 305387790",
       "file": "landmarks/coloane-lm-305387790.glb",
       "wgs84": {
-        "lon": 113.571989,
+        "lon": 113.5719891,
         "lat": 22.113837,
         "baseAltM": 48.8
       },
       "threejs": {
         "positionM": [
-          772.662,
+          772.672,
           48.8,
           1014.637
         ],
@@ -3702,12 +3702,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -772.662,
+          -772.672,
           48.8,
           1014.637
         ],
         "worldEnuPositionM": [
-          772.662,
+          772.672,
           48.8,
           -1014.637
         ],
@@ -3726,7 +3726,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           -101463.66,
-          77266.16,
+          77267.2,
           4880.0
         ],
         "rotationPYRDeg": [
@@ -3744,18 +3744,18 @@
     {
       "id": "coloane-lm-322642476",
       "name": "海蘭花園(四區 西苑 - 第二座 金香樓) Hellene Garden (West Villa Lot 4 - Tower II Tulip Court)",
-      "nameEn": "Coloane Urban Landmark (322642476)",
+      "nameEn": "Building 322642476",
       "file": "landmarks/coloane-lm-322642476.glb",
       "wgs84": {
         "lon": 113.567346,
-        "lat": 22.115555,
+        "lat": 22.1155553,
         "baseAltM": 30.15
       },
       "threejs": {
         "positionM": [
           293.63,
           30.15,
-          824.399
+          824.366
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -3769,12 +3769,12 @@
         "positionM": [
           -293.63,
           30.15,
-          824.399
+          824.366
         ],
         "worldEnuPositionM": [
           293.63,
           30.15,
-          -824.399
+          -824.366
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3790,7 +3790,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -82439.92,
+          -82436.6,
           29363.0,
           3015.0
         ],
@@ -3809,18 +3809,18 @@
     {
       "id": "coloane-lm-322642485",
       "name": "海蘭花園(二區 菊苑 - 第二座 銀菊樓) Hellene Garden (Chrysanthemum Villa Lot 2 - Tower II Everlasting Court)",
-      "nameEn": "Coloane Urban Landmark (322642485)",
+      "nameEn": "Building 322642485",
       "file": "landmarks/coloane-lm-322642485.glb",
       "wgs84": {
-        "lon": 113.568063,
-        "lat": 22.116496,
+        "lon": 113.5680633,
+        "lat": 22.1164958,
         "baseAltM": 11.13
       },
       "threejs": {
         "positionM": [
-          367.605,
+          367.636,
           11.13,
-          720.2
+          720.223
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -3832,14 +3832,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -367.605,
+          -367.636,
           11.13,
-          720.2
+          720.223
         ],
         "worldEnuPositionM": [
-          367.605,
+          367.636,
           11.13,
-          -720.2
+          -720.223
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3855,8 +3855,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -72020.04,
-          36760.49,
+          -72022.26,
+          36763.59,
           1113.0
         ],
         "rotationPYRDeg": [
@@ -3873,19 +3873,19 @@
     },
     {
       "id": "coloane-lm-682950778",
-      "name": "圣方济各堂区精品建筑 (682950778)",
-      "nameEn": "Coloane Urban Landmark (682950778)",
+      "name": "coloane 建筑 (682950778)",
+      "nameEn": "Building 682950778",
       "file": "landmarks/coloane-lm-682950778.glb",
       "wgs84": {
-        "lon": 113.571746,
-        "lat": 22.11436,
+        "lon": 113.5717456,
+        "lat": 22.1143598,
         "baseAltM": 43.09
       },
       "threejs": {
         "positionM": [
-          747.591,
+          747.549,
           43.09,
-          956.724
+          956.746
         ],
         "rotationYDeg": -39.61,
         "scale": [
@@ -3897,14 +3897,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -747.591,
+          -747.549,
           43.09,
-          956.724
+          956.746
         ],
         "worldEnuPositionM": [
-          747.591,
+          747.549,
           43.09,
-          -956.724
+          -956.746
         ],
         "rotationEulerDeg": [
           0.0,
@@ -3920,8 +3920,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -95672.38,
-          74759.06,
+          -95674.6,
+          74754.94,
           4309.0
         ],
         "rotationPYRDeg": [
@@ -3938,17 +3938,17 @@
     },
     {
       "id": "coloane-lm-192095974",
-      "name": "圣方济各堂区精品建筑 (192095974)",
-      "nameEn": "Coloane Urban Landmark (192095974)",
+      "name": "coloane 建筑 (192095974)",
+      "nameEn": "Building 192095974",
       "file": "landmarks/coloane-lm-192095974.glb",
       "wgs84": {
-        "lon": 113.578278,
+        "lon": 113.5782778,
         "lat": 22.138088,
         "baseAltM": 8.83
       },
       "threejs": {
         "positionM": [
-          1421.516,
+          1421.495,
           8.83,
           -1670.723
         ],
@@ -3962,12 +3962,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -1421.516,
+          -1421.495,
           8.83,
           -1670.723
         ],
         "worldEnuPositionM": [
-          1421.516,
+          1421.495,
           8.83,
           1670.723
         ],
@@ -3986,7 +3986,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           167072.33,
-          142151.58,
+          142149.52,
           883.0
         ],
         "rotationPYRDeg": [
@@ -4004,18 +4004,18 @@
     {
       "id": "coloane-lm-322642486",
       "name": "海蘭花園(二區 菊苑 - 第三座 小菊樓) Hellene Garden (Chrysanthemum Villa Lot 2 - Tower III Daisy Court)",
-      "nameEn": "Coloane Urban Landmark (322642486)",
+      "nameEn": "Building 322642486",
       "file": "landmarks/coloane-lm-322642486.glb",
       "wgs84": {
-        "lon": 113.56787,
-        "lat": 22.116898,
+        "lon": 113.5678698,
+        "lat": 22.1168982,
         "baseAltM": 9.18
       },
       "threejs": {
         "positionM": [
-          347.693,
+          347.672,
           9.18,
-          675.686
+          675.664
         ],
         "rotationYDeg": -176.67,
         "scale": [
@@ -4027,14 +4027,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -347.693,
+          -347.672,
           9.18,
-          675.686
+          675.664
         ],
         "worldEnuPositionM": [
-          347.693,
+          347.672,
           9.18,
-          -675.686
+          -675.664
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4050,8 +4050,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -67568.62,
-          34769.26,
+          -67566.41,
+          34767.19,
           918.0
         ],
         "rotationPYRDeg": [
@@ -4068,19 +4068,19 @@
     },
     {
       "id": "coloane-lm-229290446",
-      "name": "圣方济各堂区精品建筑 (229290446)",
-      "nameEn": "Coloane Urban Landmark (229290446)",
+      "name": "coloane 建筑 (229290446)",
+      "nameEn": "Building 229290446",
       "file": "landmarks/coloane-lm-229290446.glb",
       "wgs84": {
-        "lon": 113.587341,
-        "lat": 22.132925,
+        "lon": 113.5873414,
+        "lat": 22.1329251,
         "baseAltM": 5.47
       },
       "threejs": {
         "positionM": [
-          2356.572,
+          2356.613,
           5.47,
-          -1099.014
+          -1099.025
         ],
         "rotationYDeg": -126.72,
         "scale": [
@@ -4092,14 +4092,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -2356.572,
+          -2356.613,
           5.47,
-          -1099.014
+          -1099.025
         ],
         "worldEnuPositionM": [
-          2356.572,
+          2356.613,
           5.47,
-          1099.014
+          1099.025
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4115,8 +4115,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          109901.43,
-          235657.16,
+          109902.54,
+          235661.29,
           547.0
         ],
         "rotationPYRDeg": [
@@ -4134,18 +4134,18 @@
     {
       "id": "coloane-lm-680715506",
       "name": "石排灣社會及衛生服務大樓 Edifício de Serviços Sociais e de Saúde de Seac Pai Van",
-      "nameEn": "Coloane Urban Landmark (680715506)",
+      "nameEn": "Building 680715506",
       "file": "landmarks/coloane-lm-680715506.glb",
       "wgs84": {
-        "lon": 113.563531,
-        "lat": 22.12863,
+        "lon": 113.5635315,
+        "lat": 22.1286304,
         "baseAltM": 26.79
       },
       "threejs": {
         "positionM": [
-          -99.975,
+          -99.923,
           26.79,
-          -623.421
+          -623.465
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -4157,14 +4157,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          99.975,
+          99.923,
           26.79,
-          -623.421
+          -623.465
         ],
         "worldEnuPositionM": [
-          -99.975,
+          -99.923,
           26.79,
-          623.421
+          623.465
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4180,8 +4180,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          62342.07,
-          -9997.45,
+          62346.5,
+          -9992.29,
           2679.0
         ],
         "rotationPYRDeg": [
@@ -4199,18 +4199,18 @@
     {
       "id": "coloane-lm-192095906",
       "name": "路環發電廠 Central Térmica de Coloane",
-      "nameEn": "Coloane Urban Landmark (192095906)",
+      "nameEn": "Building 192095906",
       "file": "landmarks/coloane-lm-192095906.glb",
       "wgs84": {
-        "lon": 113.579944,
-        "lat": 22.137235,
+        "lon": 113.5799442,
+        "lat": 22.1372349,
         "baseAltM": 10.66
       },
       "threejs": {
         "positionM": [
-          1593.402,
+          1593.422,
           10.66,
-          -1576.269
+          -1576.258
         ],
         "rotationYDeg": 90.64,
         "scale": [
@@ -4222,14 +4222,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -1593.402,
+          -1593.422,
           10.66,
-          -1576.269
+          -1576.258
         ],
         "worldEnuPositionM": [
-          1593.402,
+          1593.422,
           10.66,
-          1576.269
+          1576.258
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4245,8 +4245,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          157626.89,
-          159340.18,
+          157625.79,
+          159342.25,
           1066.0
         ],
         "rotationPYRDeg": [
@@ -4264,18 +4264,18 @@
     {
       "id": "coloane-lm-1371604868",
       "name": "Vila Sao Jose",
-      "nameEn": "Coloane Urban Landmark (1371604868)",
+      "nameEn": "Building 1371604868",
       "file": "landmarks/coloane-lm-1371604868.glb",
       "wgs84": {
-        "lon": 113.562956,
-        "lat": 22.112909,
+        "lon": 113.5629562,
+        "lat": 22.1129093,
         "baseAltM": 35.25
       },
       "threejs": {
         "positionM": [
-          -159.299,
+          -159.278,
           35.25,
-          1117.396
+          1117.363
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -4287,14 +4287,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          159.299,
+          159.278,
           35.25,
-          1117.396
+          1117.363
         ],
         "worldEnuPositionM": [
-          -159.299,
+          -159.278,
           35.25,
-          -1117.396
+          -1117.363
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4310,8 +4310,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -111739.58,
-          -15929.89,
+          -111736.26,
+          -15927.83,
           3525.0
         ],
         "rotationPYRDeg": [
@@ -4328,19 +4328,19 @@
     },
     {
       "id": "coloane-lm-1109685833",
-      "name": "圣方济各堂区精品建筑 (1109685833)",
-      "nameEn": "Coloane Urban Landmark (1109685833)",
+      "name": "coloane 建筑 (1109685833)",
+      "nameEn": "Building 1109685833",
       "file": "landmarks/coloane-lm-1109685833.glb",
       "wgs84": {
         "lon": 113.555105,
-        "lat": 22.127508,
+        "lat": 22.1275081,
         "baseAltM": 4.22
       },
       "threejs": {
         "positionM": [
           -969.309,
           4.22,
-          -499.18
+          -499.191
         ],
         "rotationYDeg": 104.3,
         "scale": [
@@ -4354,12 +4354,12 @@
         "positionM": [
           969.309,
           4.22,
-          -499.18
+          -499.191
         ],
         "worldEnuPositionM": [
           -969.309,
           4.22,
-          499.18
+          499.191
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4375,7 +4375,7 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          49917.95,
+          49919.06,
           -96930.91,
           422.0
         ],
@@ -4394,18 +4394,18 @@
     {
       "id": "coloane-lm-391312275",
       "name": "利瑪竇別墅 Vila D. Bosco",
-      "nameEn": "Coloane Urban Landmark (391312275)",
+      "nameEn": "Building 391312275",
       "file": "landmarks/coloane-lm-391312275.glb",
       "wgs84": {
-        "lon": 113.5577,
-        "lat": 22.11376,
+        "lon": 113.5577004,
+        "lat": 22.1137604,
         "baseAltM": 40.88
       },
       "threejs": {
         "positionM": [
-          -701.576,
+          -701.534,
           40.88,
-          1023.163
+          1023.119
         ],
         "rotationYDeg": -49.94,
         "scale": [
@@ -4417,14 +4417,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          701.576,
+          701.534,
           40.88,
-          1023.163
+          1023.119
         ],
         "worldEnuPositionM": [
-          -701.576,
+          -701.534,
           40.88,
-          -1023.163
+          -1023.119
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4440,8 +4440,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -102316.3,
-          -70157.55,
+          -102311.87,
+          -70153.43,
           4088.0
         ],
         "rotationPYRDeg": [
@@ -4459,18 +4459,18 @@
     {
       "id": "coloane-lm-874134059",
       "name": "石排灣公立學校、語言教學活動中心、職業技術教育活動中心 Escola Oficial de Seac Pai Van, Centro de Actividades Pedagógicas de Línguas, Centro de Actividades do Ensino Técnico-Profissional",
-      "nameEn": "Coloane Urban Landmark (874134059)",
+      "nameEn": "Building 874134059",
       "file": "landmarks/coloane-lm-874134059.glb",
       "wgs84": {
-        "lon": 113.560938,
-        "lat": 22.12865,
+        "lon": 113.5609382,
+        "lat": 22.1286496,
         "baseAltM": 12.25
       },
       "threejs": {
         "positionM": [
-          -367.502,
+          -367.481,
           12.25,
-          -625.635
+          -625.591
         ],
         "rotationYDeg": -0.2,
         "scale": [
@@ -4482,14 +4482,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          367.502,
+          367.481,
           12.25,
-          -625.635
+          -625.591
         ],
         "worldEnuPositionM": [
-          -367.502,
+          -367.481,
           12.25,
-          625.635
+          625.591
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4505,8 +4505,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          62563.54,
-          -36750.18,
+          62559.11,
+          -36748.11,
           1225.0
         ],
         "rotationPYRDeg": [
@@ -4523,19 +4523,19 @@
     },
     {
       "id": "coloane-lm-1371621774",
-      "name": "圣方济各堂区精品建筑 (1371621774)",
-      "nameEn": "Coloane Urban Landmark (1371621774)",
+      "name": "coloane 建筑 (1371621774)",
+      "nameEn": "Building 1371621774",
       "file": "landmarks/coloane-lm-1371621774.glb",
       "wgs84": {
-        "lon": 113.551837,
-        "lat": 22.119937,
+        "lon": 113.5518373,
+        "lat": 22.1199375,
         "baseAltM": 19.27
       },
       "threejs": {
         "positionM": [
-          -1306.478,
+          -1306.447,
           19.27,
-          339.172
+          339.117
         ],
         "rotationYDeg": 175.47,
         "scale": [
@@ -4547,14 +4547,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          1306.478,
+          1306.447,
           19.27,
-          339.172
+          339.117
         ],
         "worldEnuPositionM": [
-          -1306.478,
+          -1306.447,
           19.27,
-          -339.172
+          -339.117
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4570,8 +4570,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -33917.19,
-          -130647.81,
+          -33911.65,
+          -130644.71,
           1927.0
         ],
         "rotationPYRDeg": [
@@ -4588,19 +4588,19 @@
     },
     {
       "id": "coloane-lm-229290417",
-      "name": "圣方济各堂区精品建筑 (229290417)",
-      "nameEn": "Coloane Urban Landmark (229290417)",
+      "name": "coloane 建筑 (229290417)",
+      "nameEn": "Building 229290417",
       "file": "landmarks/coloane-lm-229290417.glb",
       "wgs84": {
-        "lon": 113.587998,
-        "lat": 22.132544,
+        "lon": 113.5879977,
+        "lat": 22.1325436,
         "baseAltM": 5.51
       },
       "threejs": {
         "positionM": [
-          2424.356,
+          2424.325,
           5.51,
-          -1056.825
+          -1056.781
         ],
         "rotationYDeg": -37.5,
         "scale": [
@@ -4612,14 +4612,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -2424.356,
+          -2424.325,
           5.51,
-          -1056.825
+          -1056.781
         ],
         "worldEnuPositionM": [
-          2424.356,
+          2424.325,
           5.51,
-          1056.825
+          1056.781
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4635,8 +4635,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          105682.55,
-          242435.62,
+          105678.12,
+          242432.52,
           551.0
         ],
         "rotationPYRDeg": [
@@ -4657,15 +4657,15 @@
       "nameEn": "Government Office Building (Coloane)",
       "file": "landmarks/coloane-lm-1109685834.glb",
       "wgs84": {
-        "lon": 113.554925,
-        "lat": 22.125781,
+        "lon": 113.5549246,
+        "lat": 22.1257814,
         "baseAltM": 5.69
       },
       "threejs": {
         "positionM": [
-          -987.88,
+          -987.922,
           5.69,
-          -307.945
+          -307.99
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -4677,14 +4677,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          987.88,
+          987.922,
           5.69,
-          -307.945
+          -307.99
         ],
         "worldEnuPositionM": [
-          -987.88,
+          -987.922,
           5.69,
-          307.945
+          307.99
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4700,8 +4700,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          30794.55,
-          -98788.03,
+          30798.98,
+          -98792.15,
           569.0
         ],
         "rotationPYRDeg": [
@@ -4722,15 +4722,15 @@
       "nameEn": "Seac Pai Van Community Complex",
       "file": "landmarks/coloane-lm-290884051.glb",
       "wgs84": {
-        "lon": 113.562057,
-        "lat": 22.128615,
+        "lon": 113.5620575,
+        "lat": 22.1286149,
         "baseAltM": 17.84
       },
       "threejs": {
         "positionM": [
-          -252.051,
+          -252.0,
           17.84,
-          -621.76
+          -621.749
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -4742,14 +4742,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          252.051,
+          252.0,
           17.84,
-          -621.76
+          -621.749
         ],
         "worldEnuPositionM": [
-          -252.051,
+          -252.0,
           17.84,
-          621.76
+          621.749
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4765,8 +4765,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          62175.98,
-          -25205.13,
+          62174.87,
+          -25199.97,
           1784.0
         ],
         "rotationPYRDeg": [
@@ -4783,19 +4783,19 @@
     },
     {
       "id": "coloane-lm-661789647",
-      "name": "圣方济各堂区精品建筑 (661789647)",
-      "nameEn": "Coloane Urban Landmark (661789647)",
+      "name": "coloane 建筑 (661789647)",
+      "nameEn": "Building 661789647",
       "file": "landmarks/coloane-lm-661789647.glb",
       "wgs84": {
-        "lon": 113.559172,
-        "lat": 22.113849,
+        "lon": 113.5591715,
+        "lat": 22.1138489,
         "baseAltM": 25.09
       },
       "threejs": {
         "positionM": [
-          -549.705,
+          -549.757,
           25.09,
-          1013.308
+          1013.319
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -4807,14 +4807,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          549.705,
+          549.757,
           25.09,
-          1013.308
+          1013.319
         ],
         "worldEnuPositionM": [
-          -549.705,
+          -549.757,
           25.09,
-          -1013.308
+          -1013.319
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4830,8 +4830,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -101330.78,
-          -54970.51,
+          -101331.89,
+          -54975.67,
           2509.0
         ],
         "rotationPYRDeg": [
@@ -4849,18 +4849,18 @@
     {
       "id": "coloane-lm-322642479",
       "name": "海蘭花園(四區 西苑 - 第三座 櫻花樓) Hellene Garden (West Villa Lot 4 - Tower III Sakura Court)",
-      "nameEn": "Coloane Urban Landmark (322642479)",
+      "nameEn": "Building 322642479",
       "file": "landmarks/coloane-lm-322642479.glb",
       "wgs84": {
-        "lon": 113.567404,
-        "lat": 22.115246,
+        "lon": 113.5674041,
+        "lat": 22.1152463,
         "baseAltM": 36.46
       },
       "threejs": {
         "positionM": [
-          299.614,
+          299.624,
           36.46,
-          858.615
+          858.582
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -4872,14 +4872,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -299.614,
+          -299.624,
           36.46,
-          858.615
+          858.582
         ],
         "worldEnuPositionM": [
-          299.614,
+          299.624,
           36.46,
-          -858.615
+          -858.582
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4895,8 +4895,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          -85861.53,
-          29961.4,
+          -85858.21,
+          29962.43,
           3646.0
         ],
         "rotationPYRDeg": [
@@ -4914,18 +4914,18 @@
     {
       "id": "coloane-lm-333975695",
       "name": "九澳社會及衛生服務大樓 Edifício de Serviços Sociais de Saúde de Ká-Hó",
-      "nameEn": "Coloane Urban Landmark (333975695)",
+      "nameEn": "Building 333975695",
       "file": "landmarks/coloane-lm-333975695.glb",
       "wgs84": {
-        "lon": 113.589025,
-        "lat": 22.130518,
+        "lon": 113.5890246,
+        "lat": 22.1305177,
         "baseAltM": 21.44
       },
       "threejs": {
         "positionM": [
-          2530.315,
+          2530.273,
           21.44,
-          -832.483
+          -832.449
         ],
         "rotationYDeg": 19.17,
         "scale": [
@@ -4937,14 +4937,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -2530.315,
+          -2530.273,
           21.44,
-          -832.483
+          -832.449
         ],
         "worldEnuPositionM": [
-          2530.315,
+          2530.273,
           21.44,
-          832.483
+          832.449
         ],
         "rotationEulerDeg": [
           0.0,
@@ -4960,8 +4960,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          83248.26,
-          253031.47,
+          83244.94,
+          253027.34,
           2144.0
         ],
         "rotationPYRDeg": [
@@ -4979,16 +4979,16 @@
     {
       "id": "coloane-lm-333975766",
       "name": "竹灣豪園 Cheoc Van Hao Yuan",
-      "nameEn": "Coloane Urban Landmark (333975766)",
+      "nameEn": "Building 333975766",
       "file": "landmarks/coloane-lm-333975766.glb",
       "wgs84": {
-        "lon": 113.566455,
+        "lon": 113.5664546,
         "lat": 22.113061,
         "baseAltM": 27.68
       },
       "threejs": {
         "positionM": [
-          201.703,
+          201.662,
           27.68,
           1100.565
         ],
@@ -5002,12 +5002,12 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -201.703,
+          -201.662,
           27.68,
           1100.565
         ],
         "worldEnuPositionM": [
-          201.703,
+          201.662,
           27.68,
           -1100.565
         ],
@@ -5026,7 +5026,7 @@
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
           -110056.46,
-          20170.3,
+          20166.17,
           2768.0
         ],
         "rotationPYRDeg": [
@@ -5047,15 +5047,15 @@
       "nameEn": "Grand Coloane Resort , Macau Golf & Country Club",
       "file": "landmarks/coloane-lm-229205169.glb",
       "wgs84": {
-        "lon": 113.577011,
-        "lat": 22.125672,
+        "lon": 113.5770114,
+        "lat": 22.1256723,
         "baseAltM": 16.39
       },
       "threejs": {
         "positionM": [
-          1290.796,
+          1290.837,
           16.39,
-          -295.876
+          -295.909
         ],
         "rotationYDeg": 84.3,
         "scale": [
@@ -5067,14 +5067,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          -1290.796,
+          -1290.837,
           16.39,
-          -295.876
+          -295.909
         ],
         "worldEnuPositionM": [
-          1290.796,
+          1290.837,
           16.39,
-          295.876
+          295.909
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5090,8 +5090,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          29587.57,
-          129079.58,
+          29590.89,
+          129083.71,
           1639.0
         ],
         "rotationPYRDeg": [
@@ -5108,19 +5108,19 @@
     },
     {
       "id": "coloane-lm-823025625",
-      "name": "圣方济各堂区精品建筑 (823025625)",
-      "nameEn": "Coloane Urban Landmark (823025625)",
+      "name": "coloane 建筑 (823025625)",
+      "nameEn": "Building 823025625",
       "file": "landmarks/coloane-lm-823025625.glb",
       "wgs84": {
-        "lon": 113.561896,
-        "lat": 22.129963,
+        "lon": 113.5618958,
+        "lat": 22.1299626,
         "baseAltM": 11.04
       },
       "threejs": {
         "positionM": [
-          -268.662,
+          -268.683,
           11.04,
-          -771.026
+          -770.982
         ],
         "rotationYDeg": 0.0,
         "scale": [
@@ -5132,14 +5132,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          268.662,
+          268.683,
           11.04,
-          -771.026
+          -770.982
         ],
         "worldEnuPositionM": [
-          -268.662,
+          -268.683,
           11.04,
-          771.026
+          770.982
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5155,8 +5155,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          77102.64,
-          -26866.22,
+          77098.21,
+          -26868.28,
           1104.0
         ],
         "rotationPYRDeg": [
@@ -5173,19 +5173,19 @@
     },
     {
       "id": "coloane-lm-1371621766",
-      "name": "圣方济各堂区精品建筑 (1371621766)",
-      "nameEn": "Coloane Urban Landmark (1371621766)",
+      "name": "coloane 建筑 (1371621766)",
+      "nameEn": "Building 1371621766",
       "file": "landmarks/coloane-lm-1371621766.glb",
       "wgs84": {
-        "lon": 113.557629,
-        "lat": 22.127376,
+        "lon": 113.5576286,
+        "lat": 22.1273758,
         "baseAltM": 5.32
       },
       "threejs": {
         "positionM": [
-          -708.901,
+          -708.942,
           5.32,
-          -484.563
+          -484.541
         ],
         "rotationYDeg": -55.52,
         "scale": [
@@ -5197,14 +5197,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          708.901,
+          708.942,
           5.32,
-          -484.563
+          -484.541
         ],
         "worldEnuPositionM": [
-          -708.901,
+          -708.942,
           5.32,
-          484.563
+          484.541
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5220,8 +5220,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          48456.29,
-          -70890.08,
+          48454.08,
+          -70894.21,
           532.0
         ],
         "rotationPYRDeg": [
@@ -5238,19 +5238,19 @@
     },
     {
       "id": "coloane-lm-326771721",
-      "name": "圣方济各堂区精品建筑 (326771721)",
-      "nameEn": "Coloane Urban Landmark (326771721)",
+      "name": "coloane 建筑 (326771721)",
+      "nameEn": "Building 326771721",
       "file": "landmarks/coloane-lm-326771721.glb",
       "wgs84": {
-        "lon": 113.552513,
-        "lat": 22.126096,
+        "lon": 113.5525128,
+        "lat": 22.1260965,
         "baseAltM": 4.44
       },
       "threejs": {
         "positionM": [
-          -1236.733,
+          -1236.754,
           4.44,
-          -342.826
+          -342.881
         ],
         "rotationYDeg": 90.0,
         "scale": [
@@ -5262,14 +5262,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          1236.733,
+          1236.754,
           4.44,
-          -342.826
+          -342.881
         ],
         "worldEnuPositionM": [
-          -1236.733,
+          -1236.754,
           4.44,
-          342.826
+          342.881
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5285,8 +5285,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          34282.6,
-          -123673.32,
+          34288.14,
+          -123675.39,
           444.0
         ],
         "rotationPYRDeg": [
@@ -5307,15 +5307,15 @@
       "nameEn": "Praia Park",
       "file": "landmarks/coloane-lm-291592945.glb",
       "wgs84": {
-        "lon": 113.55985,
-        "lat": 22.130689,
+        "lon": 113.5598502,
+        "lat": 22.1306895,
         "baseAltM": 5.78
       },
       "threejs": {
         "positionM": [
-          -479.754,
+          -479.733,
           5.78,
-          -851.418
+          -851.473
         ],
         "rotationYDeg": -36.97,
         "scale": [
@@ -5327,14 +5327,14 @@
       "unity": {
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
-          479.754,
+          479.733,
           5.78,
-          -851.418
+          -851.473
         ],
         "worldEnuPositionM": [
-          -479.754,
+          -479.733,
           5.78,
-          851.418
+          851.473
         ],
         "rotationEulerDeg": [
           0.0,
@@ -5350,8 +5350,8 @@
       "unreal": {
         "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
         "locationCm": [
-          85141.78,
-          -47975.39,
+          85147.31,
+          -47973.32,
           578.0
         ],
         "rotationPYRDeg": [

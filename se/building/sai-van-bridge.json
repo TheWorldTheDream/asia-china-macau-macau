@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820004-sai-van-bridge",
   "slug": "sai-van-bridge",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/se",
   "adcode": "820004",
   "name": "西湾大桥",
@@ -43,7 +44,9 @@
       "https://commons.wikimedia.org/wiki/Category:Sai_Van_Bridge",
       "https://www.openstreetmap.org/way/46510094"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "西湾大桥 — Architectural & Footprint Verification (way/100000)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Sai_Van_Bridge",

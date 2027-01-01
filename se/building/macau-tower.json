@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820004-macau-tower",
   "slug": "macau-tower",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/macau/macau/se",
   "adcode": "820004",
   "name": "澳门旅游塔及会展娱乐中心",
@@ -51,7 +52,9 @@
       "https://commons.wikimedia.org/wiki/Category:Macau_Tower",
       "https://www.skyscrapercenter.com/building/macau-tower/9271"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "澳门旅游塔及会展娱乐中心 — Architectural & Footprint Verification (way/21176879)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Macau_Tower",

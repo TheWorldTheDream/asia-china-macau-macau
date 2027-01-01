@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820002-ruins-of-st-pauls",
   "slug": "ruins-of-st-pauls",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/santo-antonio",
   "adcode": "820002",
   "name": "大三巴牌坊（圣保禄大教堂遗址）",
@@ -44,7 +45,9 @@
       "https://www.openstreetmap.org/way/192183185",
       "https://commons.wikimedia.org/wiki/Category:Ruins_of_St._Paul%27s"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "大三巴牌坊（圣保禄大教堂遗址） — Architectural & Footprint Verification (way/192183185)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Ruins_of_St._Paul%27s",

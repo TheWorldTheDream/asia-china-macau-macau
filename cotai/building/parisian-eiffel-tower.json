@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820007-parisian-eiffel-tower",
   "slug": "parisian-eiffel-tower",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/macau/macau/cotai",
   "adcode": "820007",
   "name": "澳门巴黎人铁塔与酒店",
@@ -47,7 +48,9 @@
       "https://commons.wikimedia.org/wiki/Category:The_Parisian_Macao",
       "https://www.openstreetmap.org/way/442462677"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "澳门巴黎人铁塔与酒店 — Architectural & Footprint Verification (way/442462674)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:The_Parisian_Macao",

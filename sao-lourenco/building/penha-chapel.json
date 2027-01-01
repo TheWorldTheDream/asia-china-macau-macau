@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820005-penha-chapel",
   "slug": "penha-chapel",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/sao-lourenco",
   "adcode": "820005",
   "name": "主教山小堂（西望洋圣堂）",
@@ -45,7 +46,9 @@
       "https://www.openstreetmap.org/way/655240811",
       "https://commons.wikimedia.org/wiki/Category:Chapel_of_Our_Lady_of_Penha_(Macau)"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "主教山小堂（西望洋圣堂） — Architectural & Footprint Verification (way/655240811)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Chapel_of_Our_Lady_of_Penha_(Macau)",

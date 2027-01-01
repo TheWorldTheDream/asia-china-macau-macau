@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-820008-chapel-of-st-francis-coloane",
   "slug": "chapel-of-st-francis-coloane",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/macau/macau/coloane",
   "adcode": "820008",
   "name": "路环圣方济各圣堂及前地",
@@ -48,7 +49,9 @@
       "https://www.openstreetmap.org/way/229184934",
       "https://commons.wikimedia.org/wiki/Category:Chapel_of_St._Francis_Xavier_(Coloane)"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "路环圣方济各圣堂及前地 — Architectural & Footprint Verification (way/229184934)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Chapel_of_St._Francis_Xavier_(Coloane)",
